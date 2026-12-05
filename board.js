@@ -41,15 +41,19 @@ function resize(){
   var bb0=cur();
   if(!bb0.w||!bb0.h){
     if(r.width>50&&r.height>50){bb0.w=1000;bb0.h=Math.max(400,Math.min(2600,Math.round(1000*h/w)));commit();}
-  } else {
-    var want=Math.max(400,Math.min(2600,Math.round(1000*h/w)));
-    if(Math.abs(want-bb0.h)>Math.max(140,Math.round(bb0.h*0.16))){bb0.h=want;commit();}
   }
   [cv,lv].forEach(function(c){c.width=Math.round(w*DPR);c.height=Math.round(h*DPR);c.style.width=w+'px';c.style.height=h+'px';});
   fit();
 }
 function fit(){
-  var W=world().w,H=world().h,r=wrapEl.getBoundingClientRect();
+  var bb=cur();
+  if(!bb.w)bb.w=1000;
+  var r=wrapEl.getBoundingClientRect();
+  if(r.width>50&&r.height>50){
+    var want=Math.max(400,Math.min(2600,Math.round(1000*r.height/r.width)));
+    if(bb.h!==want){bb.h=want;commit();}
+  }
+  var W=world().w,H=world().h;
   var s=Math.min(r.width/W,r.height/H);
   V.s=s;V.tx=(r.width-W*s)/2;V.ty=(r.height-H*s)/2;
   draw();

@@ -505,10 +505,12 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
  .bside{gap:4px!important;padding:5px 4px!important}
  .bside .bsb span{font-size:11px}
  .btb{bottom:96px}
+ .btb .bhandle{display:none}
  .bwrap{height:calc(100dvh - 264px)!important;min-height:280px;padding-bottom:0!important}
 }
 @media(max-width:700px){ .btb{position:fixed;left:0;right:0;bottom:96px;z-index:6} }
 @media(max-width:700px){
- .btb .bhandle{display:none}
  .btb{border-radius:14px 14px 0 0}
 }
+
+.btb .bhandle{display:none}
