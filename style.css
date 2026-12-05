@@ -514,3 +514,4 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 }
 
 .btb .bhandle{display:none}
+.btb:not(.open){background:none;border:0;box-shadow:none}
