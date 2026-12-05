@@ -56,12 +56,20 @@ function wordHtml(v,i,w,pr){
 function lineBlock(LN,d,sur,pr){
   var byN={},out='';
   LN.lines.forEach(function(l){byN[l.n]=l;});
-  var startsSurah=d.verses[0]&&(+d.verses[0].k.split(':')[1]===1);
+  /* a surah that begins mid-page takes the blank rows reserved for its banner: name, then basmala */
+  var banners={};
+  LN.lines.forEach(function(l){
+    var w0=l.w&&l.w[0];if(!w0)return;
+    var m=/^(\d+):1$/.exec(String(w0.v||''));
+    if(!m||w0.i!==0)return;
+    var S=+m[1];if(S===1)return;
+    if(byN[l.n-2]||byN[l.n-1])return;
+    banners[l.n-2]={t:'name',s:S};banners[l.n-1]={t:'bsm',s:S};
+  });
   for(var li=1;li<=15;li++){
-    var l=byN[li];
-    var isBsm=!l&&li===2&&startsSurah&&sur[0]!==1&&sur[0]!==9;
-    out+='<div class="mline'+(isBsm?' mid':'')+'">';
-    if(!l){if(li===1&&startsSurah){var c0=chap(sur[0]);out+='<span class="sname">'+esc(c0.ar)+'</span>';}else if(isBsm){out+='<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
+    var l=byN[li],bn=banners[li];
+    out+='<div class="mline'+(bn&&bn.t==='bsm'?' mid':'')+'">';
+    if(!l){if(bn&&bn.t==='name'){out+='<span class="sname">'+esc(chap(bn.s).ar)+'</span>';}else if(bn&&bn.t==='bsm'&&bn.s!==9){out+='<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
     out+=l.w.map(function(w){
       if(w.e)return '<span class="end">'+esc(w.t)+'</span> ';
       var cls='w';
