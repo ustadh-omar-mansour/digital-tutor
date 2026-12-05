@@ -4,18 +4,25 @@ on:
     branches: [main]
 permissions:
   contents: write
+concurrency:
+  group: move
 jobs:
   move:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Apply app.js.new
+      - name: Apply pending files
         run: |
-          if [ -f app.js.new ]; then
-            mv app.js.new app.js
+          shopt -s nullglob
+          found=0
+          for f in *.new; do
+            mv "$f" "${f%.new}"
+            found=1
+          done
+          if [ "$found" = "1" ]; then
             git config user.name publish-bot
             git config user.email publish-bot@users.noreply.github.com
             git add -A
-            git commit -m "Apply guest mode to app.js" || echo "nothing to commit"
+            git commit -m "Apply pending files" || echo "nothing to commit"
             git push
           fi
