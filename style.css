@@ -515,3 +515,14 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 
 .btb .bhandle{display:none}
 .btb:not(.open){background:none;border:0;box-shadow:none}
+
+/* board: full screen (button in the tool bar; header, nav, board picker hidden, tools stay) */
+body.bfs .top,body.bfs .foot,body.bfs .btopbar,body.bfs .bstrip{display:none!important}
+body.bfs .bwrap{position:fixed;inset:0;z-index:60;height:100dvh!important;min-height:0!important;padding:6px 6px 0!important;background:var(--cream);gap:4px}
+body.bfs .bmiddle{min-height:0}
+body.bfs .bcanvas{border-radius:10px}
+body.bfs #app{padding:0}
+@media(max-width:700px){
+  body.bfs .bwrap{padding:4px 4px 98px!important}
+  body.bfs .btb{bottom:96px}
+}
