@@ -44,6 +44,7 @@ function resize(){
   }
   [cv,lv].forEach(function(c){c.width=Math.round(w*DPR);c.height=Math.round(h*DPR);c.style.width=w+'px';c.style.height=h+'px';});
   fit();
+  draw();
 }
 function fit(){
   var bb=cur();
@@ -117,7 +118,7 @@ function draw(){
   cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);
   cx.setTransform(DPR*V.s,0,0,DPR*V.s,DPR*V.tx,DPR*V.ty);
   paintPage(cx,b,W,H);
-  b.objs.forEach(function(o){paintObj(cx,o);});
+  b.objs.forEach(function(o){try{paintObj(cx,o);}catch(e){}});
   if(T.sel){var so=b.objs.filter(function(o){return o.id===T.sel;})[0];if(so){var bb=bbox(so);cx.save();cx.strokeStyle=cssVar('--coral')||'#EA6113';cx.setLineDash([6,5]);cx.lineWidth=1.6/V.s;cx.strokeRect(bb.x-4,bb.y-4,bb.w+8,bb.h+8);cx.restore();}}
   drawLive();
 }
@@ -165,21 +166,28 @@ function brushW(base,speed,pressure){
 }
 function addText(p){
   var b=cur();snap();
-  var o={id:D.uid('o'),t:'text',x:p[0],y:p[1],text:'',size:T.size,color:col(),f:T.face};
+  var o={id:D.uid('o'),t:'text',x:p[0],y:p[1],text:'',size:Math.max(10,Math.round(T.size/(V.s||1))),color:col(),f:T.face};
   b.objs.push(o);T.sel=o.id;commit();draw();
   openEditor(o);
 }
 function openEditor(o){
   var ed=document.createElement('textarea');
   ed.className='bedit';ed.dir='rtl';ed.value=o.text||'';
+  ed.placeholder='اكتب هنا · Type here';
+  ed.setAttribute('aria-label','اكتب هنا · Type here');
+  if(!o.color)o.color=col();
   ed.rows=1;
-  ed.style.font=o.size+'px '+faceCss(o.f);
+  ed.style.font=Math.max(12,Math.round(o.size*(V.s||1)))+'px '+faceCss(o.f);
   ed.style.left=((o.x*V.s)+V.tx)+'px';ed.style.top=((o.y*V.s)+V.ty)+'px';
   ovEl.appendChild(ed);
+  try{cv.style.willChange='transform';lv.style.willChange='transform';}catch(e){}
+  requestAnimationFrame(function(){draw();});
+  setTimeout(function(){draw();},160);
   var closed=false;
   function close(save){
     if(closed)return;closed=true;
     var v=ed.value;ed.remove();
+    try{cv.style.willChange='';lv.style.willChange='';}catch(e){}
     if(!save||!v.trim()){cur().objs=cur().objs.filter(function(x){return x!==o;});T.sel=null;}
     else o.text=v;
     commit();draw();
@@ -300,7 +308,7 @@ function fsBtn(){
 function fsApply(on){
   document.body.classList.toggle('bfs',on);
   var s=D.S();s.extra=s.extra||{};s.extra.boardFs=on;D.save();
-  setTimeout(function(){resize();},90);
+  [0,90,240,500,900].forEach(function(t){setTimeout(function(){if(!wrapEl)return;resize();draw();},t);});
   renderToolbar();
 }
 function fsExitApi(){
