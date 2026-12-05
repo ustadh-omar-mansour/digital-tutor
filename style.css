@@ -526,3 +526,30 @@ body.bfs #app{padding:0}
   body.bfs .bwrap{padding:4px 4px 98px!important}
   body.bfs .btb{bottom:96px}
 }
+
+/* ===== tester fixes ===== */
+/* answer reveal on the card */
+.opt.right{border-color:#1F6B4F!important;background:#e8f4ee!important;box-shadow:inset 0 0 0 2px #1F6B4F}
+.opt.bad{border-color:#b3261e!important;background:#fdeceb!important;opacity:.82}
+.reveal{margin:10px 0 2px;background:#e8f4ee;border:1px solid #1F6B4F;border-radius:12px;padding:10px 12px;text-align:center;color:#0c3d22}
+.reveal .bi .ar{font-size:17px;font-weight:700}
+.reveal .bi .en{font-size:13px;font-weight:600}
+.gnote{background:#fdf3e3;border:1px solid #e8cfa8;border-radius:12px;padding:8px 10px;margin:0 0 10px;font-size:13px;line-height:1.5;color:#6b4a12}
+.draftlist{margin-top:6px}
+/* touch targets 44px and english text 13px under buttons and chips */
+.mini{min-height:44px;min-width:44px;font-size:14px;padding:6px 10px}
+.cmeta .mini{min-height:44px;padding:8px 14px}
+.btn small{font-size:13px}
+.pill small{font-size:13px}
+.hd a.muted{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-size:13px}
+/* mushaf zoom always on the page */
+.mushaf .mzoomrow{display:flex;gap:6px;align-items:center;margin:4px 0 2px}
+.mushaf .mzoomrow .sq{min-width:44px;min-height:44px;padding:0;font-size:17px}
+/* board text tool */
+.bedit{background:#fff;border:2px solid #EA6113;border-radius:8px;padding:4px 8px;color:#14213d;min-width:160px;min-height:2.2em;box-shadow:none;outline:none}
+.bedit::placeholder{color:#8a8674;font-size:15px;font-family:"DT Cairo",sans-serif;font-weight:400}
+/* no text selection on the board tool bars */
+.bwrap,.bside,.bsb,.btb,.bpanel,.btopbar,.bstrip,.bcanvas{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.bsb::selection,.btb::selection,.bside ::selection,.btopbar ::selection,.bstrip ::selection{background:transparent}
+.mushaf .mtop .row.mzoomrow>.btn.sq{min-width:44px!important;min-height:44px!important;padding:0!important;font-size:17px!important;flex:0 0 auto}
+.mushaf .mtop .row.mzoomrow{flex-wrap:nowrap}
