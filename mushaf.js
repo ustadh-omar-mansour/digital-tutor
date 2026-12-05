@@ -59,8 +59,9 @@ function lineBlock(LN,d,sur,pr){
   var startsSurah=d.verses[0]&&(+d.verses[0].k.split(':')[1]===1);
   for(var li=1;li<=15;li++){
     var l=byN[li];
-    out+='<div class="mline">';
-    if(!l){if(li===1&&startsSurah){var c0=chap(sur[0]);out+='<span class="sname">'+esc(c0.ar)+'</span>';}else if(li===2&&startsSurah&&sur[0]!==1&&sur[0]!==9){out='<div class="mline mid">'+'<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
+    var isBsm=!l&&li===2&&startsSurah&&sur[0]!==1&&sur[0]!==9;
+    out+='<div class="mline'+(isBsm?' mid':'')+'">';
+    if(!l){if(li===1&&startsSurah){var c0=chap(sur[0]);out+='<span class="sname">'+esc(c0.ar)+'</span>';}else if(isBsm){out+='<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
     out+=l.w.map(function(w){
       if(w.e)return '<span class="end">'+esc(w.t)+'</span> ';
       var cls='w';
