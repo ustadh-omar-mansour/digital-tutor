@@ -41,6 +41,9 @@ function resize(){
   var bb0=cur();
   if(!bb0.w||!bb0.h){
     if(r.width>50&&r.height>50){bb0.w=1000;bb0.h=Math.max(400,Math.min(2600,Math.round(1000*h/w)));commit();}
+  } else {
+    var want=Math.max(400,Math.min(2600,Math.round(1000*h/w)));
+    if(Math.abs(want-bb0.h)>Math.max(140,Math.round(bb0.h*0.16))){bb0.h=want;commit();}
   }
   [cv,lv].forEach(function(c){c.width=Math.round(w*DPR);c.height=Math.round(h*DPR);c.style.width=w+'px';c.style.height=h+'px';});
   fit();
