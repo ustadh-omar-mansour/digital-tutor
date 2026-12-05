@@ -24,6 +24,37 @@ function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===2){s
 var S=load();
 function save(){localStorage.setItem(KEY,JSON.stringify(S));}
 function active(){return S.students.filter(function(s){return s.id===S.activeId;})[0]||null;}
+function realStudents(){return S.students.filter(function(s){return !s.guest;});}
+function guestStudent(){
+  var g=S.students.filter(function(s){return s.guest;})[0];
+  if(!g){g=normStudent({id:'guest',name:'ضيف · Guest',guest:true,level:'kids',createdAt:new Date().toISOString()});S.students.push(g);save();}
+  return g;
+}
+function activeOrGuest(){var a=active();if(a)return a;var g=guestStudent();S.activeId=g.id;save();return g;}
+function absorbGuest(target){
+  if(!target||target.guest)return;
+  var g=S.students.filter(function(s){return s.guest;})[0];
+  if(!g||g.id===target.id)return;
+  var touched=g.g.totalStarsEarned>0||g.g.pointsBalance>0||g.reviews.length>0||g.progress.completed.length>0||S.sessions.some(function(x){return x.studentId===g.id;});
+  if(touched){
+    target.g.pointsBalance+=g.g.pointsBalance;
+    target.g.starsBalance+=g.g.starsBalance;
+    target.g.totalStarsEarned+=g.g.totalStarsEarned;
+    target.g.totalCorrectAnswers+=g.g.totalCorrectAnswers;
+    target.g.bestStreak=Math.max(target.g.bestStreak,g.g.bestStreak);
+    var have={};target.reviews.forEach(function(r){have[r.cardId]=1;});
+    g.reviews.forEach(function(r){if(!have[r.cardId])target.reviews.push(r);});
+    g.marks.forEach(function(m){target.marks.push(m);});
+    g.progress.completed.forEach(function(c){if(target.progress.completed.indexOf(c)<0)target.progress.completed.push(c);});
+    g.g.log.forEach(function(l){target.g.log.push(l);});
+    target.g.log.sort(function(a,b){return String(b.ts||'').localeCompare(String(a.ts||''));});
+    S.sessions.forEach(function(x){if(x.studentId===g.id)x.studentId=target.id;});
+    S.attempts.forEach(function(x){if(x.studentId===g.id)x.studentId=target.id;});
+  }
+  S.students=S.students.filter(function(s){return s.id!==g.id;});
+  if(S.activeId===g.id)S.activeId=target.id;
+  save();
+}
 function addLog(st,d){st.g.log.unshift({id:uid('lg'),ts:new Date().toISOString(),pts:d.pts||0,stars:d.stars||0,reason:d.reason,label:d.label||''});if(st.g.log.length>300)st.g.log.length=300;}
 function applyReward(st,pts,stars,reason,label){
   st.g.pointsBalance=Math.max(0,st.g.pointsBalance+pts);
@@ -160,10 +191,10 @@ function route(){
 function studentPicker(){
   var st=active();
   return '<div class="panel pick"><div class="grow"><b>'+(st?esc(st.name):'—')+'</b><div class="muted">'+(st?(st.g.pointsBalance+' pts · '+st.g.starsBalance+' ★'):'لا يوجد طالب نشط · No active student')+'</div></div>'+
-   (S.students.length?'<select id="pk" aria-label="student">'+S.students.map(function(s){return '<option value="'+s.id+'"'+(s.id===S.activeId?' selected':'')+'>'+esc(s.name)+'</option>';}).join('')+'</select>':'')+
+   (realStudents().length?'<select id="pk" aria-label="student">'+realStudents().map(function(s){return '<option value="'+s.id+'"'+(s.id===S.activeId?' selected':'')+'>'+esc(s.name)+'</option>';}).join('')+'</select>':'')+
    '<a class="btn alt" href="#/students"><span lang="ar" dir="rtl">إدارة الطلاب</span><small>Manage</small></a></div>';
 }
-function bindPicker(){var p=document.getElementById('pk');if(p)p.onchange=function(){S.activeId=p.value;save();route();};}
+function bindPicker(){var p=document.getElementById('pk');if(p)p.onchange=function(){var t=S.students.filter(function(x){return x.id===p.value;})[0];absorbGuest(t);S.activeId=p.value;save();route();};}
 function nextLesson(st){var all=allLessons();for(var i=0;i<all.length;i++){if(!st||st.progress.completed.indexOf(all[i].id)<0)return all[i];}return null;}
 function hcard(href,ic,ar,en,subAr,subEn,num,unitAr,unitEn){
   return '<a class="hcard" href="'+href+'"><span class="icon">'+ic+'</span><span class="tx"><b lang="ar" dir="rtl">'+ar+'</b><small lang="en" dir="ltr">'+en+'</small><small lang="ar" dir="rtl">'+subAr+'</small></span>'+(num!=null?'<span class="meta"><b>'+num+'</b><span lang="ar" dir="rtl">'+unitAr+'</span> <span>'+unitEn+'</span></span>':'')+'</a>';
@@ -205,7 +236,7 @@ function lessonsPage(){
 function students(id){
   if(id){var st=S.students.filter(function(s){return s.id===id;})[0];if(st)return profile(st);}
   var h='<div class="wrap"><h1>'+bi('الطلاب','Students')+'</h1>';
-  S.students.forEach(function(s){
+  realStudents().forEach(function(s){
     h+='<div class="srow '+(s.id===S.activeId?'on':'')+'"><a class="grow" href="#/students/'+s.id+'" style="color:inherit;text-decoration:none"><b>'+esc(s.name)+'</b><div class="muted">'+(s.level==='kids'?'أطفال · Kids':'كبار · Adults')+' · '+s.g.pointsBalance+' pts · '+s.g.starsBalance+' ★ · '+s.g.ownedShields.length+' 🛡️</div></a>'+
     (s.id===S.activeId?'<span class="pill">نشط · Active</span>':'<button class="btn alt" data-act="use" data-id="'+s.id+'"><span lang="ar" dir="rtl">اختيار</span><small>Select</small></button>')+
     '<button class="btn alt" data-act="ren" data-id="'+s.id+'"><span lang="ar" dir="rtl">تعديل الاسم</span><small>Rename</small></button><button class="btn alt" data-act="del" data-id="'+s.id+'"><span lang="ar" dir="rtl">حذف</span><small>Delete</small></button></div>';});
@@ -213,8 +244,8 @@ function students(id){
   $app.innerHTML=h;
   $app.onclick=function(e){var b=e.target.closest('[data-act]');if(!b)return;var a=b.dataset.act,id=b.dataset.id;
     if(a==='add'){var n=document.getElementById('nm').value.trim();if(!n){document.getElementById('nm').focus();return;}
-      var s=normStudent({id:uid('st'),name:n,level:document.getElementById('lv').value,createdAt:new Date().toISOString()});S.students.push(s);if(!S.activeId)S.activeId=s.id;save();students();}
-    if(a==='use'){S.activeId=id;save();students();}
+      var s=normStudent({id:uid('st'),name:n,level:document.getElementById('lv').value,createdAt:new Date().toISOString()});S.students.push(s);absorbGuest(s);if(!S.activeId)S.activeId=s.id;save();students();}
+    if(a==='use'){var tu=S.students.filter(function(x){return x.id===id;})[0];absorbGuest(tu);S.activeId=id;save();students();}
     if(a==='ren'){var row=b.closest('.srow'),sx=S.students.filter(function(x){return x.id===id;})[0];if(!sx)return;
       row.innerHTML='<input type="text" class="grow" id="rn" value="'+esc(sx.name)+'" aria-label="name" autocomplete="off"><button class="btn" data-act="rsave" data-id="'+id+'"><span lang="ar" dir="rtl">حفظ</span><small>Save</small></button><button class="btn alt" data-act="rcancel"><span lang="ar" dir="rtl">إلغاء</span><small>Cancel</small></button>';document.getElementById('rn').focus();}
     if(a==='rsave'){var nv=document.getElementById('rn').value.trim();if(!nv){document.getElementById('rn').focus();return;}var sy=S.students.filter(function(x){return x.id===id;})[0];if(sy){sy.name=nv;save();}students();}
@@ -251,8 +282,7 @@ function profile(st){
 }
 /* ---------- player ---------- */
 function player(lessonId,q){
-  var st=active();
-  if(!st){$app.innerHTML='<div class="panel">'+bi('اختار طالب الأول.','Choose a student first.')+'<p><a class="btn" href="#/students"><span lang="ar" dir="rtl">الطلاب</span><small>Students</small></a></p></div>';return;}
+  var st=activeOrGuest();
   return lessonData(lessonId).then(function(d){
     if(!d.cards||!d.cards.length){
       $app.innerHTML='<div class="panel">'+bi('مفيش كروت تتدرّس هنا.','There are no cards to teach here yet.')+
@@ -265,8 +295,7 @@ function player(lessonId,q){
   });
 }
 function review(){
-  var st=active();
-  if(!st){$app.innerHTML='<div class="panel">'+bi('اختار طالب الأول.','Choose a student first.')+'</div>';return;}
+  var st=activeOrGuest();
   var items=st.reviews.filter(function(r){return r.status!=='mastered';});
   if(!items.length){$app.innerHTML='<div class="panel done">'+bi('لا توجد كروت مفتوحة للمراجعة 🎉','No open review cards right now 🎉')+'<p><a class="btn" href="#/lessons"><span lang="ar" dir="rtl">الدروس</span><small>Lessons</small></a></p></div>';return;}
   var ids={};items.forEach(function(r){ids[r.lessonId]=1;});
