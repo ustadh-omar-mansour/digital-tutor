@@ -7,7 +7,7 @@ var KINDS={hifz:['حفظ','Memorization','#dc2626'],tajweed:['تشكيل','Tashk
 var COVERS={purple:['بنفسجي','Purple','#7c5cc4'],sky:['سماوي','Sky','#4aa3d8'],mint:['نعناعي','Mint','#4cb88a'],sand:['رملي','Sand','#d9c08a']};
 var st={sel:null,mode:'read',kind:'hifz',hidden:{},hideAll:false,mOnly:false,dim:false,showTf:false,playing:null,search:'',hl:null};
 var audio=null;
-function P(){var s=D.S();s.prefs.m=Object.assign({page:1,zoom:1,tr:false,nums:true,color:true,cover:'purple',hmode:'word'},s.prefs.m||{});return s.prefs.m;}
+function P(){var s=D.S();s.prefs=s.prefs||{};var m=s.prefs.m||{},d={page:1,zoom:1,tr:false,nums:true,color:true,cover:'purple',hmode:'word'};for(var k in d){if(!(k in m))m[k]=d[k];}s.prefs.m=m;return m;}
 function ad(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
 function pg(n){return D.fetchJSON('data/mushaf/p'+String(n).padStart(3,'0')+'.json');}
 function loadPage(n){if(PC[n])return Promise.resolve(PC[n]);return pg(n).then(function(d){PC[n]=d;return d;});}
@@ -149,6 +149,7 @@ function draw(){
    '<label class="sm">صفحة · Page<input id="mpg" type="number" min="1" max="604" value="'+pr.page+'"></label></div>';
   h+='<div class="row msearch"><input id="msq" class="grow" type="search" placeholder="بحث في القرآن · Search the Quran" dir="auto" value="'+esc(st.search)+'"><button class="btn" data-a="search"><span lang="ar" dir="rtl">بحث</span><small>Search</small></button></div><div id="mres"></div>';
   h+='<div class="tabs" role="tablist">'+[['read','قراءة','Read'],['memorize','تسميع','Recite'],['mistakes','أخطاء','Mistakes']].map(function(t){return '<button role="tab" class="tab'+(st.mode===t[0]?' on':'')+'" data-mode="'+t[0]+'"><span lang="ar" dir="rtl">'+t[1]+'</span><small>'+t[2]+'</small></button>';}).join('')+'<button class="mini mfoldb" data-a="mfold" aria-expanded="'+(foldMobile?'false':'true')+'"><span lang="ar" dir="rtl">'+(foldMobile?'خيارات':'إخفاء')+'</span> <small>'+(foldMobile?'Options':'Hide')+'</small></button></div>';
+  h+='<div class="row mzoomrow"><button class="btn alt sq" data-a="zm" aria-label="smaller">A−</button><button class="btn alt sq" data-a="zp" aria-label="larger">A+</button><span class="muted small">'+Math.round(pr.zoom*100)+'%</span></div>';
   h+=optsBar(pr)+'</div>';
   if(trNote)h+='<div class="note" style="color:var(--bad)">تعذر تحميل الترجمة، تحتاج إنترنت. · Could not load the translation. Internet is needed.</div>';
   h+='<div class="note muted">'+(LC[pr.page]?'صفحة المصحف المطبوع: ١٥ سطرًا لكل صفحة بنفس تقسيم مصحف المدينة، بخط KFGQPC حفص. · Printed Madinah layout: 15 lines per page with the same line breaks, in the KFGQPC HAFS face.':'تعذر تحميل تقسيم الأسطر، عرض النص حسب الآيات. · Line layout unavailable, showing ayah text.')+'</div>';
@@ -185,7 +186,6 @@ function draw(){
 function chk(id,on,ar,en){return '<label class="chk"><input type="checkbox" id="'+id+'"'+(on?' checked':'')+'> <span lang="ar" dir="rtl">'+ar+'</span> <small>'+en+'</small></label>';}
 function optsBar(pr){
   var h='<div class="row opts">'+
-   '<button class="btn alt sq" data-a="zm" aria-label="smaller">A−</button><button class="btn alt sq" data-a="zp" aria-label="larger">A+</button>'+
    chk('onum',pr.nums,'أرقام الآيات','Ayah numbers');
   if(st.mode==='read')h+=chk('otr',pr.tr,'الترجمة الإنجليزية','English translation')+chk('ocol',pr.color,'ألوان التجويد','Tajweed colours');
   if(st.mode==='memorize'){
@@ -229,7 +229,7 @@ function toggleMark(k,i){
     s.marks.push({id:D.uid('mk'),kind:st.kind,page:pr.page,k:k,sname:chap(+k.split(':')[0]).ar,n:+k.split(':')[1],i:i,w:vw[i],vw:vw,at:new Date().toISOString()});}
   D.save();draw();
 }
-function go(p){stopAudio();P().page=clamp(p);st.sel=null;st.hl=null;D.save();loadPage(P().page).then(draw);}
+function go(p){stopAudio();P().page=clamp(p);st.sel=null;st.hl=null;D.save();return Promise.all([loadPage(P().page),loadLines(P().page)]).then(function(){draw();});}
 function play(){
   var pr=P(),d=PC[pr.page];if(st.playing){stopAudio();draw();return;}
   var idx=d.verses.map(function(v){return v.k;}).indexOf(st.sel);if(idx<0)return;
@@ -262,8 +262,8 @@ function bind(){
     if(b=t.closest('[data-kind]')){st.kind=b.dataset.kind;return draw();}
     if(b=t.closest('[data-del]')){var s=stud();s.marks=s.marks.filter(function(m){return m.id!==b.dataset.del;});D.save();return draw();}
     if(b=t.closest('[data-sw]')){var p=b.dataset.sw.split('|');marks().forEach(function(m){if(m.id===p[0])m.kind=p[1];});D.save();return draw();}
-    if(b=t.closest('[data-go]')){var m2=marks().filter(function(m){return m.id===b.dataset.go;})[0];if(m2){pr.page=m2.page;D.save();return loadPage(m2.page).then(function(){st.hl=m2.k;draw();});}}
-    if(b=t.closest('[data-sr]')){var r=b.dataset.sr.split('|');pr.page=clamp(r[1]);st.hl=r[0];st.sel=r[0];D.save();return loadPage(pr.page).then(draw);}
+    if(b=t.closest('[data-go]')){var m2=marks().filter(function(m){return m.id===b.dataset.go;})[0];if(m2){pr.page=m2.page;D.save();return Promise.all([loadPage(m2.page),loadLines(m2.page)]).then(function(){st.hl=m2.k;draw();});}}
+    if(b=t.closest('[data-sr]')){var r=b.dataset.sr.split('|');pr.page=clamp(r[1]);st.hl=r[0];st.sel=r[0];D.save();return Promise.all([loadPage(pr.page),loadLines(pr.page)]).then(function(){draw();});}
     if(b=t.closest('.w')){var k=b.dataset.k,i=+b.dataset.i;
       if(st.mode==='mistakes'){if(st.mOnly){st.hidden[k+':'+i+':peek']=!st.hidden[k+':'+i+':peek'];return draw();}return toggleMark(k,i);}
       if(st.mode==='memorize'){if(pr.hmode==='ayah'){st.hidden[k]=!st.hidden[k];}else{st.hidden[k+':'+i]=!st.hidden[k+':'+i];}return draw();}
