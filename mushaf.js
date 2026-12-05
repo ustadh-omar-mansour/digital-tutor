@@ -107,6 +107,11 @@ function fitLines(){
   var pageFont=minFit;
   /* a page whose shortest line would need more than 1.25 takes its size from that line instead */
   if(maxFit/pageFont>1.25)pageFont=Math.min(maxFit/1.25,minFit/0.82);
+  /* every page is a 15-row grid: a short page keeps the same size as a full one and leaves blank rows */
+  var padT=parseFloat(cs.paddingTop||0),padB=parseFloat(cs.paddingBottom||0);
+  var rowH=(mp.clientHeight-padT-padB)/15;
+  var cap=rowH/1.55;
+  if(cap>4&&pageFont>cap)pageFont=cap;
   lines.forEach(function(l){l.style.fontSize=pageFont.toFixed(2)+'px';});
   lines.forEach(function(l){
     var w=l.getBoundingClientRect().width;
