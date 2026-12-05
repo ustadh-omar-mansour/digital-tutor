@@ -158,7 +158,7 @@ function draw(){
   h+='<div class="row mzoomrow"><button class="btn alt sq" data-a="zm" aria-label="smaller">A−</button><button class="btn alt sq" data-a="zp" aria-label="larger">A+</button><span class="muted small">'+Math.round(pr.zoom*100)+'%</span></div>';
   h+=optsBar(pr)+'</div>';
   if(trNote)h+='<div class="note" style="color:var(--bad)">تعذر تحميل الترجمة، تحتاج إنترنت. · Could not load the translation. Internet is needed.</div>';
-  h+='<div class="note muted">'+(LC[pr.page]?'صفحة المصحف المطبوع: ١٥ سطرًا لكل صفحة بنفس تقسيم مصحف المدينة، بخط KFGQPC حفص. · Printed Madinah layout: 15 lines per page with the same line breaks, in the KFGQPC HAFS face.':'تعذر تحميل تقسيم الأسطر، عرض النص حسب الآيات. · Line layout unavailable, showing ayah text.')+'</div>';
+  h+='<div class="note muted">'+(LC[pr.page]?'صفحة المصحف المطبوع: 15 سطرًا لكل صفحة بنفس تقسيم مصحف المدينة، بخط KFGQPC حفص. · Printed Madinah layout: 15 lines per page with the same line breaks, in the KFGQPC HAFS face.':'تعذر تحميل تقسيم الأسطر، عرض النص حسب الآيات. · Line layout unavailable, showing ayah text.')+'</div>';
   var LN=LC[pr.page];
   var useLines=!!(LN&&LN.lines&&LN.lines.length);
   h+='<div class="mpage'+(useLines?' lines':'')+'" id="mpage" style="font-size:'+((useLines?26:30))+'px" lang="ar" dir="rtl">';
