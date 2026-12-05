@@ -1,0 +1,395 @@
+{
+ "lesson": {
+  "id": "u3-l5",
+  "unitId": "u3",
+  "order": 5,
+  "labelAr": "كلمات بالضمة",
+  "labelEn": "Words with damma",
+  "descAr": "نقرأ أفعالا تبدأ بضمة وتتبعها كسرة ثم فتحة.",
+  "descEn": "Read verbs that start with a damma, then a kasra, then a fatha.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kutiba» ومعناها: خُطَّ بالقلم.",
+   "noteEn": "Read \"kutiba\", which means \"it was written\".",
+   "say": "kutiba",
+   "glyph": "كُتِبَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "kutiba",
+   "meaningEn": "it was written",
+   "meaningAr": "خُطَّ بالقلم",
+   "check": {
+    "kind": "meaning",
+    "answer": "it was written",
+    "distractors": [
+     "it was understood",
+     "it was carried",
+     "it was known"
+    ]
+   },
+   "id": "u3-l5-c01",
+   "lessonId": "u3-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «shuriba» ومعناها: تم شربه.",
+   "noteEn": "Read \"shuriba\", which means \"it was drunk\".",
+   "say": "shuriba",
+   "glyph": "شُرِبَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "shuriba",
+   "meaningEn": "it was drunk",
+   "meaningAr": "تم شربه",
+   "check": {
+    "kind": "first",
+    "answer": "shin",
+    "distractors": [
+     "sin",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u3-l5-c02",
+   "lessonId": "u3-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fuhima» ومعناها: تم إدراكه.",
+   "noteEn": "Read \"fuhima\", which means \"it was understood\".",
+   "say": "fuhima",
+   "glyph": "فُهِمَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "fuhima",
+   "meaningEn": "it was understood",
+   "meaningAr": "تم إدراكه",
+   "check": {
+    "kind": "meaning",
+    "answer": "it was understood",
+    "distractors": [
+     "it was known",
+     "it was opened",
+     "it was heard"
+    ]
+   },
+   "id": "u3-l5-c03",
+   "lessonId": "u3-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥumila» ومعناها: تم حمله.",
+   "noteEn": "Read \"ḥumila\", which means \"it was carried\".",
+   "say": "ḥumila",
+   "glyph": "حُمِلَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "ḥumila",
+   "meaningEn": "it was carried",
+   "meaningAr": "تم حمله",
+   "check": {
+    "kind": "first",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u3-l5-c04",
+   "lessonId": "u3-l5",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿulima» ومعناها: صار معروفا.",
+   "noteEn": "Read \"ʿulima\", which means \"it was known\".",
+   "say": "ʿulima",
+   "glyph": "عُلِمَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "ʿulima",
+   "meaningEn": "it was known",
+   "meaningAr": "صار معروفا",
+   "check": {
+    "kind": "meaning",
+    "answer": "it was known",
+    "distractors": [
+     "it was heard",
+     "it was drawn",
+     "it was mentioned"
+    ]
+   },
+   "id": "u3-l5-c05",
+   "lessonId": "u3-l5",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "حَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «futiḥa» ومعناها: تم فتحه.",
+   "noteEn": "Read \"futiḥa\", which means \"it was opened\".",
+   "say": "futiḥa",
+   "glyph": "فُتِحَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "futiḥa",
+   "meaningEn": "it was opened",
+   "meaningAr": "تم فتحه",
+   "check": {
+    "kind": "first",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u3-l5-c06",
+   "lessonId": "u3-l5",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "عَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «sumiʿa» ومعناها: تم سماعه.",
+   "noteEn": "Read \"sumiʿa\", which means \"it was heard\".",
+   "say": "sumiʿa",
+   "glyph": "سُمِعَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "sumiʿa",
+   "meaningEn": "it was heard",
+   "meaningAr": "تم سماعه",
+   "check": {
+    "kind": "meaning",
+    "answer": "it was heard",
+    "distractors": [
+     "it was mentioned",
+     "it was entered",
+     "the book"
+    ]
+   },
+   "id": "u3-l5-c07",
+   "lessonId": "u3-l5",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "رُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «rusima» ومعناها: تم رسمه.",
+   "noteEn": "Read \"rusima\", which means \"it was drawn\".",
+   "say": "rusima",
+   "glyph": "رُسِمَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "rusima",
+   "meaningEn": "it was drawn",
+   "meaningAr": "تم رسمه",
+   "check": {
+    "kind": "first",
+    "answer": "ra",
+    "distractors": [
+     "dal",
+     "dhal",
+     "zay"
+    ]
+   },
+   "id": "u3-l5-c08",
+   "lessonId": "u3-l5",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "كِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhukira» ومعناها: تم ذكره.",
+   "noteEn": "Read \"dhukira\", which means \"it was mentioned\".",
+   "say": "dhukira",
+   "glyph": "ذُكِرَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "dhukira",
+   "meaningEn": "it was mentioned",
+   "meaningAr": "تم ذكره",
+   "check": {
+    "kind": "meaning",
+    "answer": "it was mentioned",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u3-l5-c09",
+   "lessonId": "u3-l5",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "خِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dukhila» ومعناها: تم دخوله.",
+   "noteEn": "Read \"dukhila\", which means \"it was entered\".",
+   "say": "dukhila",
+   "glyph": "دُخِلَ",
+   "nameAr": "فعل ماضٍ مبني للمجهول",
+   "translit": "dukhila",
+   "meaningEn": "it was entered",
+   "meaningAr": "تم دخوله",
+   "check": {
+    "kind": "first",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u3-l5-c10",
+   "lessonId": "u3-l5",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

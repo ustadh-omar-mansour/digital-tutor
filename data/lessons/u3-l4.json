@@ -1,0 +1,351 @@
+{
+ "lesson": {
+  "id": "u3-l4",
+  "unitId": "u3",
+  "order": 4,
+  "labelAr": "فتحة وكسرة وضمة",
+  "labelEn": "Fatha, kasra, damma",
+  "descAr": "نفرّق بين الحركات الثلاث على الحروف نفسها.",
+  "descEn": "Tell the three short vowels apart on the same letters.",
+  "status": "draft",
+  "cardCount": 12
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء مفتوحة، يُقرأ «ba».",
+   "noteEn": "Ba with a fatha is read \"ba\".",
+   "say": "ba",
+   "glyph": "بَ",
+   "nameAr": "باء مفتوحة",
+   "translit": "ba",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c01",
+   "lessonId": "u3-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء مكسورة، يُقرأ «bi».",
+   "noteEn": "Ba with a kasra is read \"bi\".",
+   "say": "bi",
+   "glyph": "بِ",
+   "nameAr": "باء مكسورة",
+   "translit": "bi",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c02",
+   "lessonId": "u3-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء مضمومة، يُقرأ «bu».",
+   "noteEn": "Ba with a damma is read \"bu\".",
+   "say": "bu",
+   "glyph": "بُ",
+   "nameAr": "باء مضمومة",
+   "translit": "bu",
+   "check": {
+    "kind": "mark",
+    "answer": "damma",
+    "distractors": [
+     "fatha",
+     "kasra",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c03",
+   "lessonId": "u3-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين مفتوحة، يُقرأ «sa».",
+   "noteEn": "Seen with a fatha is read \"sa\".",
+   "say": "sa",
+   "glyph": "سَ",
+   "nameAr": "سين مفتوحة",
+   "translit": "sa",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c04",
+   "lessonId": "u3-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين مكسورة، يُقرأ «si».",
+   "noteEn": "Seen with a kasra is read \"si\".",
+   "say": "si",
+   "glyph": "سِ",
+   "nameAr": "سين مكسورة",
+   "translit": "si",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c05",
+   "lessonId": "u3-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين مضمومة، يُقرأ «su».",
+   "noteEn": "Seen with a damma is read \"su\".",
+   "say": "su",
+   "glyph": "سُ",
+   "nameAr": "سين مضمومة",
+   "translit": "su",
+   "check": {
+    "kind": "mark",
+    "answer": "damma",
+    "distractors": [
+     "fatha",
+     "kasra",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c06",
+   "lessonId": "u3-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء مفتوحة، يُقرأ «fa».",
+   "noteEn": "Faa with a fatha is read \"fa\".",
+   "say": "fa",
+   "glyph": "فَ",
+   "nameAr": "فاء مفتوحة",
+   "translit": "fa",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c07",
+   "lessonId": "u3-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء مكسورة، يُقرأ «fi».",
+   "noteEn": "Faa with a kasra is read \"fi\".",
+   "say": "fi",
+   "glyph": "فِ",
+   "nameAr": "فاء مكسورة",
+   "translit": "fi",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c08",
+   "lessonId": "u3-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء مضمومة، يُقرأ «fu».",
+   "noteEn": "Faa with a damma is read \"fu\".",
+   "say": "fu",
+   "glyph": "فُ",
+   "nameAr": "فاء مضمومة",
+   "translit": "fu",
+   "check": {
+    "kind": "mark",
+    "answer": "damma",
+    "distractors": [
+     "fatha",
+     "kasra",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c09",
+   "lessonId": "u3-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام مفتوحة، يُقرأ «la».",
+   "noteEn": "Laam with a fatha is read \"la\".",
+   "say": "la",
+   "glyph": "لَ",
+   "nameAr": "لام مفتوحة",
+   "translit": "la",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c10",
+   "lessonId": "u3-l4",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام مكسورة، يُقرأ «li».",
+   "noteEn": "Laam with a kasra is read \"li\".",
+   "say": "li",
+   "glyph": "لِ",
+   "nameAr": "لام مكسورة",
+   "translit": "li",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c11",
+   "lessonId": "u3-l4",
+   "order": 11,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام مضمومة، يُقرأ «lu».",
+   "noteEn": "Laam with a damma is read \"lu\".",
+   "say": "lu",
+   "glyph": "لُ",
+   "nameAr": "لام مضمومة",
+   "translit": "lu",
+   "check": {
+    "kind": "mark",
+    "answer": "damma",
+    "distractors": [
+     "fatha",
+     "kasra",
+     "sukoon"
+    ]
+   },
+   "id": "u3-l4-c12",
+   "lessonId": "u3-l4",
+   "order": 12,
+   "audioUrl": ""
+  }
+ ]
+}

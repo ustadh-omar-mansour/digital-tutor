@@ -1,0 +1,323 @@
+{
+ "lesson": {
+  "id": "u7-l3",
+  "unitId": "u7",
+  "order": 3,
+  "labelAr": "تنوين الضم 3: من العين إلى الياء",
+  "labelEn": "Dammatan 3: ʿAyn to Yaa",
+  "descAr": "تنوين الضم ضمتان فوق الحرف الأخير. نقرأه «un».",
+  "descEn": "Dammatan is two dammas above the last letter. It is read \"un\".",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين عليه تنوين ضم، يُقرأ «ʿun».",
+   "noteEn": "ʿAyn with dammatan is read \"ʿun\", the short vowel plus an n sound.",
+   "say": "ʿun",
+   "glyph": "عٌ",
+   "nameAr": "عين بتنوين ضم",
+   "translit": "ʿun",
+   "check": {
+    "kind": "reading",
+    "answer": "ʿun",
+    "distractors": [
+     "ʿan",
+     "ʿin",
+     "ʿa"
+    ]
+   },
+   "id": "u7-l3-c01",
+   "lessonId": "u7-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين عليه تنوين ضم، يُقرأ «ghun».",
+   "noteEn": "Ghayn with dammatan is read \"ghun\", the short vowel plus an n sound.",
+   "say": "ghun",
+   "glyph": "غٌ",
+   "nameAr": "غين بتنوين ضم",
+   "translit": "ghun",
+   "check": {
+    "kind": "reading",
+    "answer": "ghun",
+    "distractors": [
+     "ghan",
+     "ghin",
+     "gha"
+    ]
+   },
+   "id": "u7-l3-c02",
+   "lessonId": "u7-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء عليه تنوين ضم، يُقرأ «fun».",
+   "noteEn": "Faa with dammatan is read \"fun\", the short vowel plus an n sound.",
+   "say": "fun",
+   "glyph": "فٌ",
+   "nameAr": "فاء بتنوين ضم",
+   "translit": "fun",
+   "check": {
+    "kind": "reading",
+    "answer": "fun",
+    "distractors": [
+     "fan",
+     "fin",
+     "fa"
+    ]
+   },
+   "id": "u7-l3-c03",
+   "lessonId": "u7-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف عليه تنوين ضم، يُقرأ «qun».",
+   "noteEn": "Qaaf with dammatan is read \"qun\", the short vowel plus an n sound.",
+   "say": "qun",
+   "glyph": "قٌ",
+   "nameAr": "قاف بتنوين ضم",
+   "translit": "qun",
+   "check": {
+    "kind": "reading",
+    "answer": "qun",
+    "distractors": [
+     "qan",
+     "qin",
+     "qa"
+    ]
+   },
+   "id": "u7-l3-c04",
+   "lessonId": "u7-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف عليه تنوين ضم، يُقرأ «kun».",
+   "noteEn": "Kaaf with dammatan is read \"kun\", the short vowel plus an n sound.",
+   "say": "kun",
+   "glyph": "كٌ",
+   "nameAr": "كاف بتنوين ضم",
+   "translit": "kun",
+   "check": {
+    "kind": "reading",
+    "answer": "kun",
+    "distractors": [
+     "kan",
+     "kin",
+     "ka"
+    ]
+   },
+   "id": "u7-l3-c05",
+   "lessonId": "u7-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام عليه تنوين ضم، يُقرأ «lun».",
+   "noteEn": "Laam with dammatan is read \"lun\", the short vowel plus an n sound.",
+   "say": "lun",
+   "glyph": "لٌ",
+   "nameAr": "لام بتنوين ضم",
+   "translit": "lun",
+   "check": {
+    "kind": "reading",
+    "answer": "lun",
+    "distractors": [
+     "lan",
+     "lin",
+     "la"
+    ]
+   },
+   "id": "u7-l3-c06",
+   "lessonId": "u7-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم عليه تنوين ضم، يُقرأ «mun».",
+   "noteEn": "Meem with dammatan is read \"mun\", the short vowel plus an n sound.",
+   "say": "mun",
+   "glyph": "مٌ",
+   "nameAr": "ميم بتنوين ضم",
+   "translit": "mun",
+   "check": {
+    "kind": "reading",
+    "answer": "mun",
+    "distractors": [
+     "man",
+     "min",
+     "ma"
+    ]
+   },
+   "id": "u7-l3-c07",
+   "lessonId": "u7-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون عليه تنوين ضم، يُقرأ «nun».",
+   "noteEn": "Noon with dammatan is read \"nun\", the short vowel plus an n sound.",
+   "say": "nun",
+   "glyph": "نٌ",
+   "nameAr": "نون بتنوين ضم",
+   "translit": "nun",
+   "check": {
+    "kind": "reading",
+    "answer": "nun",
+    "distractors": [
+     "nan",
+     "nin",
+     "na"
+    ]
+   },
+   "id": "u7-l3-c08",
+   "lessonId": "u7-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء عليه تنوين ضم، يُقرأ «hun».",
+   "noteEn": "Haa with dammatan is read \"hun\", the short vowel plus an n sound.",
+   "say": "hun",
+   "glyph": "هٌ",
+   "nameAr": "هاء بتنوين ضم",
+   "translit": "hun",
+   "check": {
+    "kind": "reading",
+    "answer": "hun",
+    "distractors": [
+     "han",
+     "hin",
+     "ha"
+    ]
+   },
+   "id": "u7-l3-c09",
+   "lessonId": "u7-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو عليه تنوين ضم، يُقرأ «wun».",
+   "noteEn": "Waaw with dammatan is read \"wun\", the short vowel plus an n sound.",
+   "say": "wun",
+   "glyph": "وٌ",
+   "nameAr": "واو بتنوين ضم",
+   "translit": "wun",
+   "check": {
+    "kind": "reading",
+    "answer": "wun",
+    "distractors": [
+     "wan",
+     "win",
+     "wa"
+    ]
+   },
+   "id": "u7-l3-c10",
+   "lessonId": "u7-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء عليه تنوين ضم، يُقرأ «yun».",
+   "noteEn": "Yaa with dammatan is read \"yun\", the short vowel plus an n sound.",
+   "say": "yun",
+   "glyph": "يٌ",
+   "nameAr": "ياء بتنوين ضم",
+   "translit": "yun",
+   "check": {
+    "kind": "reading",
+    "answer": "yun",
+    "distractors": [
+     "yan",
+     "yin",
+     "ya"
+    ]
+   },
+   "id": "u7-l3-c11",
+   "lessonId": "u7-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

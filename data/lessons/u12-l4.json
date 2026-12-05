@@ -1,0 +1,263 @@
+{
+ "lesson": {
+  "id": "u12-l4",
+  "unitId": "u12",
+  "order": 4,
+  "labelAr": "الْ في الفاتحة",
+  "labelEn": "Al in Al-Fatiha",
+  "descAr": "كل كلمة هنا منقولة من سورة الفاتحة في المصحف.",
+  "descEn": "Every word here is copied from Surat al-Fatiha in the mushaf.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلْحَمْدُ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «al-ḥamdu» ومعناها: الثناء. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-ḥamdu\", which means \"the praise\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "alḥamdu",
+   "glyph": "ٱلْحَمْدُ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "al-ḥamdu",
+   "meaningEn": "the praise",
+   "meaningAr": "الثناء",
+   "ref": "1:2",
+   "check": {
+    "kind": "rule",
+    "answer": "lunar",
+    "distractors": [
+     "solar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c01",
+   "lessonId": "u12-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلْعَـٰلَمِينَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «al-ʿaalamiina» ومعناها: كل ما خلق الله. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-ʿaalamiina\", which means \"the worlds\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "alʿaalamiina",
+   "glyph": "ٱلْعَـٰلَمِينَ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "al-ʿaalamiina",
+   "meaningEn": "the worlds",
+   "meaningAr": "كل ما خلق الله",
+   "ref": "1:2",
+   "check": {
+    "kind": "rule",
+    "answer": "lunar",
+    "distractors": [
+     "solar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c02",
+   "lessonId": "u12-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلرَّحْمَـٰنِ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «ar-raḥmaani» ومعناها: واسع الرحمة. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ar-raḥmaani\", which means \"the Most Gracious\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "arraḥmaani",
+   "glyph": "ٱلرَّحْمَـٰنِ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "ar-raḥmaani",
+   "meaningEn": "the Most Gracious",
+   "meaningAr": "واسع الرحمة",
+   "ref": "1:3",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c03",
+   "lessonId": "u12-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلرَّحِيمِ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «ar-raḥiimi» ومعناها: دائم الرحمة. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ar-raḥiimi\", which means \"the Most Merciful\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "arraḥiimi",
+   "glyph": "ٱلرَّحِيمِ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "ar-raḥiimi",
+   "meaningEn": "the Most Merciful",
+   "meaningAr": "دائم الرحمة",
+   "ref": "1:3",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c04",
+   "lessonId": "u12-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلدِّينِ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «ad-diini» ومعناها: يوم الجزاء. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ad-diini\", which means \"the Recompense\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "addiini",
+   "glyph": "ٱلدِّينِ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "ad-diini",
+   "meaningEn": "the Recompense",
+   "meaningAr": "يوم الجزاء",
+   "ref": "1:4",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c05",
+   "lessonId": "u12-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلصِّرَٰطَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «aṣ-ṣiraaṭa» ومعناها: الطريق. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"aṣ-ṣiraaṭa\", which means \"the path\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "aṣṣiraaṭa",
+   "glyph": "ٱلصِّرَٰطَ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "aṣ-ṣiraaṭa",
+   "meaningEn": "the path",
+   "meaningAr": "الطريق",
+   "ref": "1:6",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c06",
+   "lessonId": "u12-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلْمُسْتَقِيمَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «al-mustaqiima» ومعناها: الذي لا اعوجاج فيه. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-mustaqiima\", which means \"the straight\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "almustaqiima",
+   "glyph": "ٱلْمُسْتَقِيمَ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "al-mustaqiima",
+   "meaningEn": "the straight",
+   "meaningAr": "الذي لا اعوجاج فيه",
+   "ref": "1:6",
+   "check": {
+    "kind": "rule",
+    "answer": "lunar",
+    "distractors": [
+     "solar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c07",
+   "lessonId": "u12-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلضَّآلِّينَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «aḍ-ḍaalliina» ومعناها: الذين ضلوا الطريق. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"aḍ-ḍaalliina\", which means \"those who go astray\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "aḍḍaalliina",
+   "glyph": "ٱلضَّآلِّينَ",
+   "nameAr": "كلمة من الفاتحة",
+   "translit": "aḍ-ḍaalliina",
+   "meaningEn": "those who go astray",
+   "meaningAr": "الذين ضلوا الطريق",
+   "ref": "1:7",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l4-c08",
+   "lessonId": "u12-l4",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

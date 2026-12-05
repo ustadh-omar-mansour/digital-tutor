@@ -1,0 +1,433 @@
+{
+ "lesson": {
+  "id": "u4-l4",
+  "unitId": "u4",
+  "order": 4,
+  "labelAr": "كلمات فيها سكون",
+  "labelEn": "Words with sukoon",
+  "descAr": "نقرأ كلمات تنتهي بحرف ساكن.",
+  "descEn": "Read words that end on a letter with a sukoon.",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "حْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «baḥr» ومعناها: مساحة كبيرة من الماء المالح.",
+   "noteEn": "Read \"baḥr\", which means \"sea\".",
+   "say": "baḥr",
+   "glyph": "بَحْرْ",
+   "nameAr": "اسم",
+   "translit": "baḥr",
+   "meaningEn": "sea",
+   "meaningAr": "مساحة كبيرة من الماء المالح",
+   "check": {
+    "kind": "meaning",
+    "answer": "sea",
+    "distractors": [
+     "sun",
+     "dog",
+     "heart"
+    ]
+   },
+   "id": "u4-l4-c01",
+   "lessonId": "u4-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «nahr» ومعناها: مجرى ماء عذب.",
+   "noteEn": "Read \"nahr\", which means \"river\".",
+   "say": "nahr",
+   "glyph": "نَهْرْ",
+   "nameAr": "اسم",
+   "translit": "nahr",
+   "meaningEn": "river",
+   "meaningAr": "مجرى ماء عذب",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u4-l4-c02",
+   "lessonId": "u4-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «shams» ومعناها: نجم النهار.",
+   "noteEn": "Read \"shams\", which means \"sun\".",
+   "say": "shams",
+   "glyph": "شَمْسْ",
+   "nameAr": "اسم",
+   "translit": "shams",
+   "meaningEn": "sun",
+   "meaningAr": "نجم النهار",
+   "check": {
+    "kind": "meaning",
+    "answer": "sun",
+    "distractors": [
+     "heart",
+     "knowledge",
+     "ink"
+    ]
+   },
+   "id": "u4-l4-c03",
+   "lessonId": "u4-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kalb» ومعناها: حيوان أليف يحرس.",
+   "noteEn": "Read \"kalb\", which means \"dog\".",
+   "say": "kalb",
+   "glyph": "كَلْبْ",
+   "nameAr": "اسم",
+   "translit": "kalb",
+   "meaningEn": "dog",
+   "meaningAr": "حيوان أليف يحرس",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u4-l4-c04",
+   "lessonId": "u4-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qalb» ومعناها: عضو ينبض في الصدر.",
+   "noteEn": "Read \"qalb\", which means \"heart\".",
+   "say": "qalb",
+   "glyph": "قَلْبْ",
+   "nameAr": "اسم",
+   "translit": "qalb",
+   "meaningEn": "heart",
+   "meaningAr": "عضو ينبض في الصدر",
+   "check": {
+    "kind": "meaning",
+    "answer": "heart",
+    "distractors": [
+     "ink",
+     "bread",
+     "lock"
+    ]
+   },
+   "id": "u4-l4-c05",
+   "lessonId": "u4-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿilm» ومعناها: المعرفة.",
+   "noteEn": "Read \"ʿilm\", which means \"knowledge\".",
+   "say": "ʿilm",
+   "glyph": "عِلْمْ",
+   "nameAr": "اسم",
+   "translit": "ʿilm",
+   "meaningEn": "knowledge",
+   "meaningAr": "المعرفة",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u4-l4-c06",
+   "lessonId": "u4-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥibr» ومعناها: سائل نكتب به.",
+   "noteEn": "Read \"ḥibr\", which means \"ink\".",
+   "say": "ḥibr",
+   "glyph": "حِبْرْ",
+   "nameAr": "اسم",
+   "translit": "ḥibr",
+   "meaningEn": "ink",
+   "meaningAr": "سائل نكتب به",
+   "check": {
+    "kind": "meaning",
+    "answer": "ink",
+    "distractors": [
+     "lock",
+     "dawn",
+     "sin or fault"
+    ]
+   },
+   "id": "u4-l4-c07",
+   "lessonId": "u4-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "زْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «khubz» ومعناها: طعام يُخبز من الدقيق.",
+   "noteEn": "Read \"khubz\", which means \"bread\".",
+   "say": "khubz",
+   "glyph": "خُبْزْ",
+   "nameAr": "اسم",
+   "translit": "khubz",
+   "meaningEn": "bread",
+   "meaningAr": "طعام يُخبز من الدقيق",
+   "check": {
+    "kind": "first",
+    "answer": "kha",
+    "distractors": [
+     "jim",
+     "ha",
+     "ba"
+    ]
+   },
+   "id": "u4-l4-c08",
+   "lessonId": "u4-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qufl» ومعناها: أداة تُغلق بها الباب.",
+   "noteEn": "Read \"qufl\", which means \"lock\".",
+   "say": "qufl",
+   "glyph": "قُفْلْ",
+   "nameAr": "اسم",
+   "translit": "qufl",
+   "meaningEn": "lock",
+   "meaningAr": "أداة تُغلق بها الباب",
+   "check": {
+    "kind": "meaning",
+    "answer": "lock",
+    "distractors": [
+     "sin or fault",
+     "the book",
+     "the door"
+    ]
+   },
+   "id": "u4-l4-c09",
+   "lessonId": "u4-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fajr» ومعناها: أول ضوء النهار.",
+   "noteEn": "Read \"fajr\", which means \"dawn\".",
+   "say": "fajr",
+   "glyph": "فَجْرْ",
+   "nameAr": "اسم",
+   "translit": "fajr",
+   "meaningEn": "dawn",
+   "meaningAr": "أول ضوء النهار",
+   "check": {
+    "kind": "first",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u4-l4-c10",
+   "lessonId": "u4-l4",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhanb» ومعناها: خطأ أو إثم.",
+   "noteEn": "Read \"dhanb\", which means \"sin or fault\".",
+   "say": "dhanb",
+   "glyph": "ذَنْبْ",
+   "nameAr": "اسم",
+   "translit": "dhanb",
+   "meaningEn": "sin or fault",
+   "meaningAr": "خطأ أو إثم",
+   "check": {
+    "kind": "meaning",
+    "answer": "sin or fault",
+    "distractors": [
+     "the door",
+     "he wrote",
+     "the moon"
+    ]
+   },
+   "id": "u4-l4-c11",
+   "lessonId": "u4-l4",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "lesson": {
+  "id": "u13-l2",
+  "unitId": "u13",
+  "order": 2,
+  "labelAr": "علامات الوقف",
+  "labelEn": "Stop signs",
+  "descAr": "نتعرف على علامات الوقف الصغيرة فوق الكلمات في المصحف.",
+  "descEn": "Learn the small stop signs written above words in the mushaf.",
+  "status": "draft",
+  "cardCount": 5
+ },
+ "cards": [
+  {
+   "type": "sign",
+   "segments": [
+    {
+     "text": "ـۘ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "علامة الوقف «م» في المصحف: يجب الوقوف.",
+   "noteEn": "The stop sign \"م\" in the mushaf means: stop is required.",
+   "say": "م",
+   "glyph": "ـۘ",
+   "nameAr": "علامة وقف",
+   "translit": "waqf lazim",
+   "meaningEn": "stop is required",
+   "check": {
+    "kind": "sign",
+    "answer": "must-stop",
+    "distractors": [
+     "do-not-stop",
+     "may-stop",
+     "continue-better"
+    ]
+   },
+   "id": "u13-l2-c01",
+   "lessonId": "u13-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "sign",
+   "segments": [
+    {
+     "text": "ـۙ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "علامة الوقف «لا» في المصحف: يُمنع الوقوف.",
+   "noteEn": "The stop sign \"لا\" in the mushaf means: do not stop.",
+   "say": "لا",
+   "glyph": "ـۙ",
+   "nameAr": "علامة وقف",
+   "translit": "waqf mamnuʿ",
+   "meaningEn": "do not stop",
+   "check": {
+    "kind": "sign",
+    "answer": "do-not-stop",
+    "distractors": [
+     "must-stop",
+     "may-stop",
+     "continue-better"
+    ]
+   },
+   "id": "u13-l2-c02",
+   "lessonId": "u13-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "sign",
+   "segments": [
+    {
+     "text": "ـۚ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "علامة الوقف «ج» في المصحف: يجوز الوقوف والوصل.",
+   "noteEn": "The stop sign \"ج\" in the mushaf means: stop or continue, both allowed.",
+   "say": "ج",
+   "glyph": "ـۚ",
+   "nameAr": "علامة وقف",
+   "translit": "waqf jaaʾiz",
+   "meaningEn": "stop or continue, both allowed",
+   "check": {
+    "kind": "sign",
+    "answer": "may-stop",
+    "distractors": [
+     "must-stop",
+     "do-not-stop",
+     "continue-better"
+    ]
+   },
+   "id": "u13-l2-c03",
+   "lessonId": "u13-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "sign",
+   "segments": [
+    {
+     "text": "ـۖ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "علامة الوقف «صلى» في المصحف: الوصل أولى من الوقوف.",
+   "noteEn": "The stop sign \"صلى\" in the mushaf means: continuing is better than stopping.",
+   "say": "صلى",
+   "glyph": "ـۖ",
+   "nameAr": "علامة وقف",
+   "translit": "al-waṣl awlaa",
+   "meaningEn": "continuing is better than stopping",
+   "check": {
+    "kind": "sign",
+    "answer": "continue-better",
+    "distractors": [
+     "must-stop",
+     "do-not-stop",
+     "may-stop"
+    ]
+   },
+   "id": "u13-l2-c04",
+   "lessonId": "u13-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "sign",
+   "segments": [
+    {
+     "text": "ـۗ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "علامة الوقف «قلى» في المصحف: الوقوف أولى من الوصل.",
+   "noteEn": "The stop sign \"قلى\" in the mushaf means: stopping is better than continuing.",
+   "say": "قلى",
+   "glyph": "ـۗ",
+   "nameAr": "علامة وقف",
+   "translit": "al-waqf awlaa",
+   "meaningEn": "stopping is better than continuing",
+   "check": {
+    "kind": "sign",
+    "answer": "stop-better",
+    "distractors": [
+     "must-stop",
+     "do-not-stop",
+     "may-stop"
+    ]
+   },
+   "id": "u13-l2-c05",
+   "lessonId": "u13-l2",
+   "order": 5,
+   "audioUrl": ""
+  }
+ ]
+}

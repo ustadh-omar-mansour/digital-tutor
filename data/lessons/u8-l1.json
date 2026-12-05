@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u8-l1",
+  "unitId": "u8",
+  "order": 1,
+  "labelAr": "المد بـالألف",
+  "labelEn": "Madd with Alif",
+  "descAr": "بعد الفتحة تأتي ألف فنمدّ الصوت حركتين.",
+  "descEn": "After a fatha comes an alif, so hold the sound for two counts.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «baa».",
+   "noteEn": "Ba followed by the alif of madd is held for two counts: \"baa\".",
+   "say": "baa",
+   "glyph": "بَا",
+   "nameAr": "باء ممدودة بألف",
+   "translit": "baa",
+   "check": {
+    "kind": "reading",
+    "answer": "baa",
+    "distractors": [
+     "bii",
+     "buu",
+     "ba"
+    ]
+   },
+   "id": "u8-l1-c01",
+   "lessonId": "u8-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «taa».",
+   "noteEn": "Ta followed by the alif of madd is held for two counts: \"taa\".",
+   "say": "taa",
+   "glyph": "تَا",
+   "nameAr": "تاء ممدودة بألف",
+   "translit": "taa",
+   "check": {
+    "kind": "reading",
+    "answer": "taa",
+    "distractors": [
+     "tii",
+     "tuu",
+     "ta"
+    ]
+   },
+   "id": "u8-l1-c02",
+   "lessonId": "u8-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف جيم وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «jaa».",
+   "noteEn": "Jeem followed by the alif of madd is held for two counts: \"jaa\".",
+   "say": "jaa",
+   "glyph": "جَا",
+   "nameAr": "جيم ممدودة بألف",
+   "translit": "jaa",
+   "check": {
+    "kind": "reading",
+    "answer": "jaa",
+    "distractors": [
+     "jii",
+     "juu",
+     "ja"
+    ]
+   },
+   "id": "u8-l1-c03",
+   "lessonId": "u8-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف دال وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «daa».",
+   "noteEn": "Daal followed by the alif of madd is held for two counts: \"daa\".",
+   "say": "daa",
+   "glyph": "دَا",
+   "nameAr": "دال ممدودة بألف",
+   "translit": "daa",
+   "check": {
+    "kind": "reading",
+    "answer": "daa",
+    "distractors": [
+     "dii",
+     "duu",
+     "da"
+    ]
+   },
+   "id": "u8-l1-c04",
+   "lessonId": "u8-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "رَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف راء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «raa».",
+   "noteEn": "Raa followed by the alif of madd is held for two counts: \"raa\".",
+   "say": "raa",
+   "glyph": "رَا",
+   "nameAr": "راء ممدودة بألف",
+   "translit": "raa",
+   "check": {
+    "kind": "reading",
+    "answer": "raa",
+    "distractors": [
+     "rii",
+     "ruu",
+     "ra"
+    ]
+   },
+   "id": "u8-l1-c05",
+   "lessonId": "u8-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «saa».",
+   "noteEn": "Seen followed by the alif of madd is held for two counts: \"saa\".",
+   "say": "saa",
+   "glyph": "سَا",
+   "nameAr": "سين ممدودة بألف",
+   "translit": "saa",
+   "check": {
+    "kind": "reading",
+    "answer": "saa",
+    "distractors": [
+     "sii",
+     "suu",
+     "sa"
+    ]
+   },
+   "id": "u8-l1-c06",
+   "lessonId": "u8-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «kaa».",
+   "noteEn": "Kaaf followed by the alif of madd is held for two counts: \"kaa\".",
+   "say": "kaa",
+   "glyph": "كَا",
+   "nameAr": "كاف ممدودة بألف",
+   "translit": "kaa",
+   "check": {
+    "kind": "reading",
+    "answer": "kaa",
+    "distractors": [
+     "kii",
+     "kuu",
+     "ka"
+    ]
+   },
+   "id": "u8-l1-c07",
+   "lessonId": "u8-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لَا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «laa».",
+   "noteEn": "Laam followed by the alif of madd is held for two counts: \"laa\".",
+   "say": "laa",
+   "glyph": "لَا",
+   "nameAr": "لام ممدودة بألف",
+   "translit": "laa",
+   "check": {
+    "kind": "reading",
+    "answer": "laa",
+    "distractors": [
+     "lii",
+     "luu",
+     "la"
+    ]
+   },
+   "id": "u8-l1-c08",
+   "lessonId": "u8-l1",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

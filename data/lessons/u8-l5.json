@@ -1,0 +1,427 @@
+{
+ "lesson": {
+  "id": "u8-l5",
+  "unitId": "u8",
+  "order": 5,
+  "labelAr": "كلمات فيها مد",
+  "labelEn": "Words with madd",
+  "descAr": "نقرأ كلمات فيها حرف مد.",
+  "descEn": "Read words that contain a madd letter.",
+  "status": "draft",
+  "cardCount": 12
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تَا",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kitaab» ومعناها: ما نقرأ فيه.",
+   "noteEn": "Read \"kitaab\", which means \"book\".",
+   "say": "kitaab",
+   "glyph": "كِتَابْ",
+   "nameAr": "اسم",
+   "translit": "kitaab",
+   "meaningEn": "book",
+   "meaningAr": "ما نقرأ فيه",
+   "check": {
+    "kind": "meaning",
+    "answer": "book",
+    "distractors": [
+     "light",
+     "elephant",
+     "wolf"
+    ]
+   },
+   "id": "u8-l5-c01",
+   "lessonId": "u8-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «baab» ومعناها: ما ندخل منه.",
+   "noteEn": "Read \"baab\", which means \"door\".",
+   "say": "baab",
+   "glyph": "بَابْ",
+   "nameAr": "اسم",
+   "translit": "baab",
+   "meaningEn": "door",
+   "meaningAr": "ما ندخل منه",
+   "check": {
+    "kind": "first",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u8-l5-c02",
+   "lessonId": "u8-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نُو",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «nuur» ومعناها: ضوء.",
+   "noteEn": "Read \"nuur\", which means \"light\".",
+   "say": "nuur",
+   "glyph": "نُورْ",
+   "nameAr": "اسم",
+   "translit": "nuur",
+   "meaningEn": "light",
+   "meaningAr": "ضوء",
+   "check": {
+    "kind": "meaning",
+    "answer": "light",
+    "distractors": [
+     "wolf",
+     "religion",
+     "he said"
+    ]
+   },
+   "id": "u8-l5-c03",
+   "lessonId": "u8-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فِي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «fiil» ومعناها: حيوان ضخم.",
+   "noteEn": "Read \"fiil\", which means \"elephant\".",
+   "say": "fiil",
+   "glyph": "فِيلْ",
+   "nameAr": "اسم",
+   "translit": "fiil",
+   "meaningEn": "elephant",
+   "meaningAr": "حيوان ضخم",
+   "check": {
+    "kind": "first",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u8-l5-c04",
+   "lessonId": "u8-l5",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذِي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhiib» ومعناها: حيوان مفترس.",
+   "noteEn": "Read \"dhiib\", which means \"wolf\".",
+   "say": "dhiib",
+   "glyph": "ذِيبْ",
+   "nameAr": "اسم",
+   "translit": "dhiib",
+   "meaningEn": "wolf",
+   "meaningAr": "حيوان مفترس",
+   "check": {
+    "kind": "meaning",
+    "answer": "wolf",
+    "distractors": [
+     "he said",
+     "fire",
+     "neighbour"
+    ]
+   },
+   "id": "u8-l5-c05",
+   "lessonId": "u8-l5",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دِي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «diin» ومعناها: عقيدة وشريعة.",
+   "noteEn": "Read \"diin\", which means \"religion\".",
+   "say": "diin",
+   "glyph": "دِينْ",
+   "nameAr": "اسم",
+   "translit": "diin",
+   "meaningEn": "religion",
+   "meaningAr": "عقيدة وشريعة",
+   "check": {
+    "kind": "first",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u8-l5-c06",
+   "lessonId": "u8-l5",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «qaala» ومعناها: تكلّم.",
+   "noteEn": "Read \"qaala\", which means \"he said\".",
+   "say": "qaala",
+   "glyph": "قَالَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "qaala",
+   "meaningEn": "he said",
+   "meaningAr": "تكلّم",
+   "check": {
+    "kind": "meaning",
+    "answer": "he said",
+    "distractors": [
+     "neighbour",
+     "clay",
+     "wall"
+    ]
+   },
+   "id": "u8-l5-c07",
+   "lessonId": "u8-l5",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «naar» ومعناها: لهب.",
+   "noteEn": "Read \"naar\", which means \"fire\".",
+   "say": "naar",
+   "glyph": "نَارْ",
+   "nameAr": "اسم",
+   "translit": "naar",
+   "meaningEn": "fire",
+   "meaningAr": "لهب",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u8-l5-c08",
+   "lessonId": "u8-l5",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "جَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «jaar» ومعناها: من يسكن بقربك.",
+   "noteEn": "Read \"jaar\", which means \"neighbour\".",
+   "say": "jaar",
+   "glyph": "جَارْ",
+   "nameAr": "اسم",
+   "translit": "jaar",
+   "meaningEn": "neighbour",
+   "meaningAr": "من يسكن بقربك",
+   "check": {
+    "kind": "meaning",
+    "answer": "neighbour",
+    "distractors": [
+     "wall",
+     "people",
+     "the book"
+    ]
+   },
+   "id": "u8-l5-c09",
+   "lessonId": "u8-l5",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "طِي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ṭiin» ومعناها: تراب مبلول.",
+   "noteEn": "Read \"ṭiin\", which means \"clay\".",
+   "say": "ṭiin",
+   "glyph": "طِينْ",
+   "nameAr": "اسم",
+   "translit": "ṭiin",
+   "meaningEn": "clay",
+   "meaningAr": "تراب مبلول",
+   "check": {
+    "kind": "first",
+    "answer": "ta2",
+    "distractors": [
+     "dha2",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u8-l5-c10",
+   "lessonId": "u8-l5",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سُو",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «suur» ومعناها: جدار يحيط بالمكان.",
+   "noteEn": "Read \"suur\", which means \"wall\".",
+   "say": "suur",
+   "glyph": "سُورْ",
+   "nameAr": "اسم",
+   "translit": "suur",
+   "meaningEn": "wall",
+   "meaningAr": "جدار يحيط بالمكان",
+   "check": {
+    "kind": "meaning",
+    "answer": "wall",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u8-l5-c11",
+   "lessonId": "u8-l5",
+   "order": 11,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «naas» ومعناها: بشر.",
+   "noteEn": "Read \"naas\", which means \"people\".",
+   "say": "naas",
+   "glyph": "نَاسْ",
+   "nameAr": "اسم",
+   "translit": "naas",
+   "meaningEn": "people",
+   "meaningAr": "بشر",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u8-l5-c12",
+   "lessonId": "u8-l5",
+   "order": 12,
+   "audioUrl": ""
+  }
+ ]
+}

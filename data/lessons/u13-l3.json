@@ -1,0 +1,232 @@
+{
+ "lesson": {
+  "id": "u13-l3",
+  "unitId": "u13",
+  "order": 3,
+  "labelAr": "البدء بهمزة الوصل",
+  "labelEn": "Starting with the joining alif",
+  "descAr": "همزة الوصل تُنطق في بداية الكلام وتسقط في الوصل.",
+  "descEn": "The joining alif is pronounced at the start and dropped when you join to the word before.",
+  "status": "draft",
+  "cardCount": 6
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "قَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «al-qamaru». ابتداء بهمزة وصل مفتوحة مع الْ.",
+   "noteEn": "When you start on this word, read the joining alif: \"al-qamaru\".",
+   "say": "al-qamaru",
+   "glyph": "ٱلْقَمَرُ",
+   "nameAr": "ابتداء بهمزة وصل مفتوحة مع الْ",
+   "translit": "al-qamaru",
+   "meaningEn": "the moon",
+   "meaningAr": "ضوء الليل",
+   "check": {
+    "kind": "waqf",
+    "answer": "al-qamaru",
+    "distractors": [
+     "il-qamaru",
+     "ul-qamaru",
+     "l-qamaru"
+    ]
+   },
+   "id": "u13-l3-c01",
+   "lessonId": "u13-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱجْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «ijlis». ابتداء بهمزة وصل مكسورة.",
+   "noteEn": "When you start on this word, read the joining alif: \"ijlis\".",
+   "say": "ijlis",
+   "glyph": "ٱجْلِسْ",
+   "nameAr": "ابتداء بهمزة وصل مكسورة",
+   "translit": "ijlis",
+   "meaningEn": "sit!",
+   "meaningAr": "اقعد",
+   "check": {
+    "kind": "waqf",
+    "answer": "ijlis",
+    "distractors": [
+     "ajlis",
+     "ujlis",
+     "jlis"
+    ]
+   },
+   "id": "u13-l3-c02",
+   "lessonId": "u13-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱكْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «uktub». ابتداء بهمزة وصل مضمومة لأن الحرف الثالث مضموم.",
+   "noteEn": "When you start on this word, read the joining alif: \"uktub\".",
+   "say": "uktub",
+   "glyph": "ٱكْتُبْ",
+   "nameAr": "ابتداء بهمزة وصل مضمومة لأن الحرف الثالث مضموم",
+   "translit": "uktub",
+   "meaningEn": "write!",
+   "meaningAr": "خُطّ بالقلم",
+   "check": {
+    "kind": "waqf",
+    "answer": "uktub",
+    "distractors": [
+     "iktub",
+     "aktub",
+     "ktub"
+    ]
+   },
+   "id": "u13-l3-c03",
+   "lessonId": "u13-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱسْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «ismun». ابتداء بهمزة وصل مكسورة.",
+   "noteEn": "When you start on this word, read the joining alif: \"ismun\".",
+   "say": "ismun",
+   "glyph": "ٱسْمٌ",
+   "nameAr": "ابتداء بهمزة وصل مكسورة",
+   "translit": "ismun",
+   "meaningEn": "a name",
+   "meaningAr": "ما نُسمّى به",
+   "check": {
+    "kind": "waqf",
+    "answer": "ismun",
+    "distractors": [
+     "asmun",
+     "usmun",
+     "smun"
+    ]
+   },
+   "id": "u13-l3-c04",
+   "lessonId": "u13-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱبْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «ibnun». ابتداء بهمزة وصل مكسورة.",
+   "noteEn": "When you start on this word, read the joining alif: \"ibnun\".",
+   "say": "ibnun",
+   "glyph": "ٱبْنٌ",
+   "nameAr": "ابتداء بهمزة وصل مكسورة",
+   "translit": "ibnun",
+   "meaningEn": "a son",
+   "meaningAr": "الولد الذكر",
+   "check": {
+    "kind": "waqf",
+    "answer": "ibnun",
+    "distractors": [
+     "abnun",
+     "ubnun",
+     "bnun"
+    ]
+   },
+   "id": "u13-l3-c05",
+   "lessonId": "u13-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱهْدِنَا",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "عند البدء بالكلمة نقرأ همزة الوصل: «ihdinaa». ابتداء بهمزة وصل مكسورة.",
+   "noteEn": "When you start on this word, read the joining alif: \"ihdinaa\".",
+   "say": "ihdinaa",
+   "glyph": "ٱهْدِنَا",
+   "nameAr": "ابتداء بهمزة وصل مكسورة",
+   "translit": "ihdinaa",
+   "meaningEn": "guide us",
+   "meaningAr": "دلّنا وأرشدنا",
+   "ref": "1:6",
+   "check": {
+    "kind": "waqf",
+    "answer": "ihdinaa",
+    "distractors": [
+     "ahdinaa",
+     "uhdinaa",
+     "hdinaa"
+    ]
+   },
+   "id": "u13-l3-c06",
+   "lessonId": "u13-l3",
+   "order": 6,
+   "audioUrl": ""
+  }
+ ]
+}

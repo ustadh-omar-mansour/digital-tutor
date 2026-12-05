@@ -1,0 +1,435 @@
+{
+ "lesson": {
+  "id": "u5-l4",
+  "unitId": "u5",
+  "order": 4,
+  "labelAr": "كلمات بـتنوين الفتح",
+  "labelEn": "Words with fathatan",
+  "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+  "descEn": "Read nouns with tanween, built from words in earlier units.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "حْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «baḥran» ومعناها: بحر بالتنوين.",
+   "noteEn": "Read \"baḥran\", which means \"a sea\".",
+   "say": "baḥran",
+   "glyph": "بَحْرًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "baḥran",
+   "meaningEn": "a sea",
+   "meaningAr": "بحر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a sea",
+    "distractors": [
+     "a sun",
+     "a dog",
+     "a heart"
+    ]
+   },
+   "id": "u5-l4-c01",
+   "lessonId": "u5-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «nahran» ومعناها: نهر بالتنوين.",
+   "noteEn": "Read \"nahran\", which means \"a river\".",
+   "say": "nahran",
+   "glyph": "نَهْرًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "nahran",
+   "meaningEn": "a river",
+   "meaningAr": "نهر بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u5-l4-c02",
+   "lessonId": "u5-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «shamsan» ومعناها: شمس بالتنوين.",
+   "noteEn": "Read \"shamsan\", which means \"a sun\".",
+   "say": "shamsan",
+   "glyph": "شَمْسًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "shamsan",
+   "meaningEn": "a sun",
+   "meaningAr": "شمس بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a sun",
+    "distractors": [
+     "a heart",
+     "knowledge",
+     "a bread"
+    ]
+   },
+   "id": "u5-l4-c03",
+   "lessonId": "u5-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «kalban» ومعناها: كلب بالتنوين.",
+   "noteEn": "Read \"kalban\", which means \"a dog\".",
+   "say": "kalban",
+   "glyph": "كَلْبًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "kalban",
+   "meaningEn": "a dog",
+   "meaningAr": "كلب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u5-l4-c04",
+   "lessonId": "u5-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «qalban» ومعناها: قلب بالتنوين.",
+   "noteEn": "Read \"qalban\", which means \"a heart\".",
+   "say": "qalban",
+   "glyph": "قَلْبًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "qalban",
+   "meaningEn": "a heart",
+   "meaningAr": "قلب بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a heart",
+    "distractors": [
+     "a bread",
+     "a lock",
+     "a dawn"
+    ]
+   },
+   "id": "u5-l4-c05",
+   "lessonId": "u5-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿilman» ومعناها: علم بالتنوين.",
+   "noteEn": "Read \"ʿilman\", which means \"knowledge\".",
+   "say": "ʿilman",
+   "glyph": "عِلْمًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "ʿilman",
+   "meaningEn": "knowledge",
+   "meaningAr": "علم بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u5-l4-c06",
+   "lessonId": "u5-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "زً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «khubzan» ومعناها: خبز بالتنوين.",
+   "noteEn": "Read \"khubzan\", which means \"a bread\".",
+   "say": "khubzan",
+   "glyph": "خُبْزًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "khubzan",
+   "meaningEn": "a bread",
+   "meaningAr": "خبز بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a bread",
+    "distractors": [
+     "a dawn",
+     "a sin or fault",
+     "the book"
+    ]
+   },
+   "id": "u5-l4-c07",
+   "lessonId": "u5-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «quflan» ومعناها: قفل بالتنوين.",
+   "noteEn": "Read \"quflan\", which means \"a lock\".",
+   "say": "quflan",
+   "glyph": "قُفْلًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "quflan",
+   "meaningEn": "a lock",
+   "meaningAr": "قفل بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u5-l4-c08",
+   "lessonId": "u5-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «fajran» ومعناها: فجر بالتنوين.",
+   "noteEn": "Read \"fajran\", which means \"a dawn\".",
+   "say": "fajran",
+   "glyph": "فَجْرًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "fajran",
+   "meaningEn": "a dawn",
+   "meaningAr": "فجر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a dawn",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u5-l4-c09",
+   "lessonId": "u5-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بً",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhanban» ومعناها: ذنب بالتنوين.",
+   "noteEn": "Read \"dhanban\", which means \"a sin or fault\".",
+   "say": "dhanban",
+   "glyph": "ذَنْبًا",
+   "nameAr": "اسم منصوب منوّن",
+   "translit": "dhanban",
+   "meaningEn": "a sin or fault",
+   "meaningAr": "ذنب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u5-l4-c10",
+   "lessonId": "u5-l4",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

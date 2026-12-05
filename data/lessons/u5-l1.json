@@ -1,0 +1,271 @@
+{
+ "lesson": {
+  "id": "u5-l1",
+  "unitId": "u5",
+  "order": 1,
+  "labelAr": "تنوين الفتح 1: من الباء إلى الذال",
+  "labelEn": "Fathatan 1: Ba to Dhaal",
+  "descAr": "تنوين الفتح فتحتان فوق الحرف الأخير، ويُكتب بعده ألف غالبا. نقرأه «an».",
+  "descEn": "Fathatan is two fathas on the last letter, usually with an alif after it. It is read \"an\".",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «ban».",
+   "noteEn": "Ba with fathatan is read \"ban\", the short vowel plus an n sound.",
+   "say": "ban",
+   "glyph": "بًا",
+   "nameAr": "باء بتنوين فتح",
+   "translit": "ban",
+   "check": {
+    "kind": "reading",
+    "answer": "ban",
+    "distractors": [
+     "bin",
+     "bun",
+     "ba"
+    ]
+   },
+   "id": "u5-l1-c01",
+   "lessonId": "u5-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «tan».",
+   "noteEn": "Ta with fathatan is read \"tan\", the short vowel plus an n sound.",
+   "say": "tan",
+   "glyph": "تًا",
+   "nameAr": "تاء بتنوين فتح",
+   "translit": "tan",
+   "check": {
+    "kind": "reading",
+    "answer": "tan",
+    "distractors": [
+     "tin",
+     "tun",
+     "ta"
+    ]
+   },
+   "id": "u5-l1-c02",
+   "lessonId": "u5-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ثً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ثاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «than».",
+   "noteEn": "Tha with fathatan is read \"than\", the short vowel plus an n sound.",
+   "say": "than",
+   "glyph": "ثًا",
+   "nameAr": "ثاء بتنوين فتح",
+   "translit": "than",
+   "check": {
+    "kind": "reading",
+    "answer": "than",
+    "distractors": [
+     "thin",
+     "thun",
+     "tha"
+    ]
+   },
+   "id": "u5-l1-c03",
+   "lessonId": "u5-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف جيم عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «jan».",
+   "noteEn": "Jeem with fathatan is read \"jan\", the short vowel plus an n sound.",
+   "say": "jan",
+   "glyph": "جًا",
+   "nameAr": "جيم بتنوين فتح",
+   "translit": "jan",
+   "check": {
+    "kind": "reading",
+    "answer": "jan",
+    "distractors": [
+     "jin",
+     "jun",
+     "ja"
+    ]
+   },
+   "id": "u5-l1-c04",
+   "lessonId": "u5-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "حً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف حاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «ḥan».",
+   "noteEn": "Ḥaa with fathatan is read \"ḥan\", the short vowel plus an n sound.",
+   "say": "ḥan",
+   "glyph": "حًا",
+   "nameAr": "حاء بتنوين فتح",
+   "translit": "ḥan",
+   "check": {
+    "kind": "reading",
+    "answer": "ḥan",
+    "distractors": [
+     "ḥin",
+     "ḥun",
+     "ḥa"
+    ]
+   },
+   "id": "u5-l1-c05",
+   "lessonId": "u5-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "خً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف خاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «khan».",
+   "noteEn": "Khaa with fathatan is read \"khan\", the short vowel plus an n sound.",
+   "say": "khan",
+   "glyph": "خًا",
+   "nameAr": "خاء بتنوين فتح",
+   "translit": "khan",
+   "check": {
+    "kind": "reading",
+    "answer": "khan",
+    "distractors": [
+     "khin",
+     "khun",
+     "kha"
+    ]
+   },
+   "id": "u5-l1-c06",
+   "lessonId": "u5-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف دال عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «dan».",
+   "noteEn": "Daal with fathatan is read \"dan\", the short vowel plus an n sound.",
+   "say": "dan",
+   "glyph": "دًا",
+   "nameAr": "دال بتنوين فتح",
+   "translit": "dan",
+   "check": {
+    "kind": "reading",
+    "answer": "dan",
+    "distractors": [
+     "din",
+     "dun",
+     "da"
+    ]
+   },
+   "id": "u5-l1-c07",
+   "lessonId": "u5-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ذً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ذال عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «dhan».",
+   "noteEn": "Dhaal with fathatan is read \"dhan\", the short vowel plus an n sound.",
+   "say": "dhan",
+   "glyph": "ذًا",
+   "nameAr": "ذال بتنوين فتح",
+   "translit": "dhan",
+   "check": {
+    "kind": "reading",
+    "answer": "dhan",
+    "distractors": [
+     "dhin",
+     "dhun",
+     "dha"
+    ]
+   },
+   "id": "u5-l1-c08",
+   "lessonId": "u5-l1",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

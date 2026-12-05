@@ -1,0 +1,395 @@
+{
+ "lesson": {
+  "id": "u6-l4",
+  "unitId": "u6",
+  "order": 4,
+  "labelAr": "كلمات بـتنوين الكسر",
+  "labelEn": "Words with kasratan",
+  "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+  "descEn": "Read nouns with tanween, built from words in earlier units.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "حْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «baḥrin» ومعناها: بحر بالتنوين.",
+   "noteEn": "Read \"baḥrin\", which means \"of a sea\".",
+   "say": "baḥrin",
+   "glyph": "بَحْرٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "baḥrin",
+   "meaningEn": "of a sea",
+   "meaningAr": "بحر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "of a sea",
+    "distractors": [
+     "of a sun",
+     "of a dog",
+     "of a heart"
+    ]
+   },
+   "id": "u6-l4-c01",
+   "lessonId": "u6-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «nahrin» ومعناها: نهر بالتنوين.",
+   "noteEn": "Read \"nahrin\", which means \"of a river\".",
+   "say": "nahrin",
+   "glyph": "نَهْرٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "nahrin",
+   "meaningEn": "of a river",
+   "meaningAr": "نهر بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u6-l4-c02",
+   "lessonId": "u6-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «shamsin» ومعناها: شمس بالتنوين.",
+   "noteEn": "Read \"shamsin\", which means \"of a sun\".",
+   "say": "shamsin",
+   "glyph": "شَمْسٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "shamsin",
+   "meaningEn": "of a sun",
+   "meaningAr": "شمس بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "of a sun",
+    "distractors": [
+     "of a heart",
+     "of knowledge",
+     "of a bread"
+    ]
+   },
+   "id": "u6-l4-c03",
+   "lessonId": "u6-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kalbin» ومعناها: كلب بالتنوين.",
+   "noteEn": "Read \"kalbin\", which means \"of a dog\".",
+   "say": "kalbin",
+   "glyph": "كَلْبٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "kalbin",
+   "meaningEn": "of a dog",
+   "meaningAr": "كلب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u6-l4-c04",
+   "lessonId": "u6-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qalbin» ومعناها: قلب بالتنوين.",
+   "noteEn": "Read \"qalbin\", which means \"of a heart\".",
+   "say": "qalbin",
+   "glyph": "قَلْبٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "qalbin",
+   "meaningEn": "of a heart",
+   "meaningAr": "قلب بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "of a heart",
+    "distractors": [
+     "of a bread",
+     "of a lock",
+     "of a dawn"
+    ]
+   },
+   "id": "u6-l4-c05",
+   "lessonId": "u6-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿilmin» ومعناها: علم بالتنوين.",
+   "noteEn": "Read \"ʿilmin\", which means \"of knowledge\".",
+   "say": "ʿilmin",
+   "glyph": "عِلْمٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "ʿilmin",
+   "meaningEn": "of knowledge",
+   "meaningAr": "علم بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u6-l4-c06",
+   "lessonId": "u6-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "زٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «khubzin» ومعناها: خبز بالتنوين.",
+   "noteEn": "Read \"khubzin\", which means \"of a bread\".",
+   "say": "khubzin",
+   "glyph": "خُبْزٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "khubzin",
+   "meaningEn": "of a bread",
+   "meaningAr": "خبز بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "of a bread",
+    "distractors": [
+     "of a dawn",
+     "of a sin or fault",
+     "the book"
+    ]
+   },
+   "id": "u6-l4-c07",
+   "lessonId": "u6-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «quflin» ومعناها: قفل بالتنوين.",
+   "noteEn": "Read \"quflin\", which means \"of a lock\".",
+   "say": "quflin",
+   "glyph": "قُفْلٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "quflin",
+   "meaningEn": "of a lock",
+   "meaningAr": "قفل بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u6-l4-c08",
+   "lessonId": "u6-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fajrin» ومعناها: فجر بالتنوين.",
+   "noteEn": "Read \"fajrin\", which means \"of a dawn\".",
+   "say": "fajrin",
+   "glyph": "فَجْرٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "fajrin",
+   "meaningEn": "of a dawn",
+   "meaningAr": "فجر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "of a dawn",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u6-l4-c09",
+   "lessonId": "u6-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٍ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhanbin» ومعناها: ذنب بالتنوين.",
+   "noteEn": "Read \"dhanbin\", which means \"of a sin or fault\".",
+   "say": "dhanbin",
+   "glyph": "ذَنْبٍ",
+   "nameAr": "اسم مجرور منوّن",
+   "translit": "dhanbin",
+   "meaningEn": "of a sin or fault",
+   "meaningAr": "ذنب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u6-l4-c10",
+   "lessonId": "u6-l4",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

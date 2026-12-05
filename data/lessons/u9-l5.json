@@ -1,0 +1,361 @@
+{
+ "lesson": {
+  "id": "u9-l5",
+  "unitId": "u9",
+  "order": 5,
+  "labelAr": "الشدة في وسط الكلمة",
+  "labelEn": "Shadda inside words",
+  "descAr": "نقرأ كلمات فيها حرف مشدد في الوسط.",
+  "descEn": "Read words with a doubled letter in the middle.",
+  "status": "draft",
+  "cardCount": 9
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "مُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "عَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لِّ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «mu-ʿal-lim» ومعناها: من يعلّم.",
+   "noteEn": "Read \"mu-ʿal-lim\", which means \"teacher\".",
+   "say": "muʿallim",
+   "glyph": "مُعَلِّمْ",
+   "nameAr": "اسم فاعل",
+   "translit": "mu-ʿal-lim",
+   "meaningEn": "teacher",
+   "meaningAr": "من يعلّم",
+   "check": {
+    "kind": "meaning",
+    "answer": "teacher",
+    "distractors": [
+     "he smashed",
+     "he presented",
+     "he taught (a subject)"
+    ]
+   },
+   "id": "u9-l5-c01",
+   "lessonId": "u9-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿal-lama» ومعناها: جعله يتعلّم.",
+   "noteEn": "Read \"ʿal-lama\", which means \"he taught\".",
+   "say": "ʿallama",
+   "glyph": "عَلَّمَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "ʿal-lama",
+   "meaningEn": "he taught",
+   "meaningAr": "جعله يتعلّم",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u9-l5-c02",
+   "lessonId": "u9-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kas-sara» ومعناها: حطّمه قطعا.",
+   "noteEn": "Read \"kas-sara\", which means \"he smashed\".",
+   "say": "kassara",
+   "glyph": "كَسَّرَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "kas-sara",
+   "meaningEn": "he smashed",
+   "meaningAr": "حطّمه قطعا",
+   "check": {
+    "kind": "meaning",
+    "answer": "he smashed",
+    "distractors": [
+     "he taught (a subject)",
+     "he opened wide",
+     "he cleaned"
+    ]
+   },
+   "id": "u9-l5-c03",
+   "lessonId": "u9-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qad-dama» ومعناها: عرض وأعطى.",
+   "noteEn": "Read \"qad-dama\", which means \"he presented\".",
+   "say": "qaddama",
+   "glyph": "قَدَّمَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "qad-dama",
+   "meaningEn": "he presented",
+   "meaningAr": "عرض وأعطى",
+   "check": {
+    "kind": "first",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u9-l5-c04",
+   "lessonId": "u9-l5",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dar-rasa» ومعناها: علّم مادة.",
+   "noteEn": "Read \"dar-rasa\", which means \"he taught (a subject)\".",
+   "say": "darrasa",
+   "glyph": "دَرَّسَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "dar-rasa",
+   "meaningEn": "he taught (a subject)",
+   "meaningAr": "علّم مادة",
+   "check": {
+    "kind": "meaning",
+    "answer": "he taught (a subject)",
+    "distractors": [
+     "he cleaned",
+     "he recorded",
+     "he reminded"
+    ]
+   },
+   "id": "u9-l5-c05",
+   "lessonId": "u9-l5",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "حَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fat-taḥa» ومعناها: فتح بقوة وكثرة.",
+   "noteEn": "Read \"fat-taḥa\", which means \"he opened wide\".",
+   "say": "fattaḥa",
+   "glyph": "فَتَّحَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "fat-taḥa",
+   "meaningEn": "he opened wide",
+   "meaningAr": "فتح بقوة وكثرة",
+   "check": {
+    "kind": "first",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u9-l5-c06",
+   "lessonId": "u9-l5",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "ظَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "فَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «naẓ-ẓafa» ومعناها: جعله نظيفا.",
+   "noteEn": "Read \"naẓ-ẓafa\", which means \"he cleaned\".",
+   "say": "naẓẓafa",
+   "glyph": "نَظَّفَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "naẓ-ẓafa",
+   "meaningEn": "he cleaned",
+   "meaningAr": "جعله نظيفا",
+   "check": {
+    "kind": "meaning",
+    "answer": "he cleaned",
+    "distractors": [
+     "he reminded",
+     "the book",
+     "the door"
+    ]
+   },
+   "id": "u9-l5-c07",
+   "lessonId": "u9-l5",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «saj-jala» ومعناها: دوّن وحفظ.",
+   "noteEn": "Read \"saj-jala\", which means \"he recorded\".",
+   "say": "sajjala",
+   "glyph": "سَجَّلَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "saj-jala",
+   "meaningEn": "he recorded",
+   "meaningAr": "دوّن وحفظ",
+   "check": {
+    "kind": "first",
+    "answer": "sin",
+    "distractors": [
+     "shin",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u9-l5-c08",
+   "lessonId": "u9-l5",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "كَّ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhak-kara» ومعناها: جعله يتذكر.",
+   "noteEn": "Read \"dhak-kara\", which means \"he reminded\".",
+   "say": "dhakkara",
+   "glyph": "ذَكَّرَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "dhak-kara",
+   "meaningEn": "he reminded",
+   "meaningAr": "جعله يتذكر",
+   "check": {
+    "kind": "meaning",
+    "answer": "he reminded",
+    "distractors": [
+     "the door",
+     "he wrote",
+     "the moon"
+    ]
+   },
+   "id": "u9-l5-c09",
+   "lessonId": "u9-l5",
+   "order": 9,
+   "audioUrl": ""
+  }
+ ]
+}

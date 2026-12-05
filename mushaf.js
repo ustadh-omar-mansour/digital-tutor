@@ -11,6 +11,11 @@ function P(){var s=D.S();s.prefs.m=Object.assign({page:1,zoom:1,tr:false,nums:tr
 function ad(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
 function pg(n){return D.fetchJSON('data/mushaf/p'+String(n).padStart(3,'0')+'.json');}
 function loadPage(n){if(PC[n])return Promise.resolve(PC[n]);return pg(n).then(function(d){PC[n]=d;return d;});}
+var LC={};
+function loadLines(n){
+  if(n in LC)return Promise.resolve(LC[n]);
+  return D.fetchJSON('data/mushaf/lines/p'+String(n).padStart(3,'0')+'.json').then(function(d){LC[n]=d;return d;}).catch(function(){LC[n]=null;return null;});
+}
 var API='https://api.quran.com/api/v4/',TF={};
 /* translation and tafsir are NOT shipped with the site: fetched live from Quran.com, like the reference does */
 function loadTr(n){if(TC[n])return Promise.resolve(TC[n]);return D.fetchJSON(API+'verses/by_page/'+n+'?words=false&translations=20&per_page=300').then(function(d){var o={};d.verses.forEach(function(v){o[v.verse_key]=((v.translations||[])[0]||{text:''}).text.replace(/<sup[^>]*>.*?<\/sup>/g,'').replace(/<[^>]+>/g,'').trim();});TC[n]=o;return o;}).catch(function(){TC[n]={};D.trErr=1;return TC[n];});}
@@ -33,7 +38,7 @@ function render(q){
   var pr=P();
   if(q&&q.page)pr.page=clamp(q.page);
   st.hl=q&&q.v?q.v:null;
-  var run=function(){return Promise.all([CH?1:D.fetchJSON('data/mushaf/chapters.json').then(function(c){CH=c;}),loadPage(pr.page)]).then(function(){return draw();});};
+  var run=function(){return Promise.all([CH?1:D.fetchJSON('data/mushaf/chapters.json').then(function(c){CH=c;}),loadPage(pr.page),loadLines(pr.page)]).then(function(){return draw();});};
   D.setCleanup(function(){stopAudio();});
   return run();
 }
@@ -48,6 +53,86 @@ function wordHtml(v,i,w,pr){
   else if(mk)style=' style="color:'+KINDS[mk.kind][2]+';border-bottom:3px solid '+KINDS[mk.kind][2]+'"',cls+=' mk';
   return '<span class="'+cls+'" data-k="'+k+'" data-i="'+i+'"'+style+'>'+esc(w)+'</span>';
 }
+function lineBlock(LN,d,sur,pr){
+  var byN={},out='';
+  LN.lines.forEach(function(l){byN[l.n]=l;});
+  var startsSurah=d.verses[0]&&(+d.verses[0].k.split(':')[1]===1);
+  for(var li=1;li<=15;li++){
+    var l=byN[li];
+    out+='<div class="mline">';
+    if(!l){if(li===1&&startsSurah){var c0=chap(sur[0]);out+='<span class="sname">'+esc(c0.ar)+'</span>';}else if(li===2&&startsSurah&&sur[0]!==1&&sur[0]!==9){out='<div class="mline mid">'+'<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
+    out+=l.w.map(function(w){
+      if(w.e)return '<span class="end">'+esc(w.t)+'</span> ';
+      var cls='w';
+      var mk=marks().filter(function(m){return m.k===w.v&&m.i===w.i;})[0];
+      var hid=false;
+      if(st.mode==='memorize')hid=pr.hmode==='ayah'?!!st.hidden[w.v]:!!st.hidden[w.v+':'+w.i];
+      if(st.mode==='mistakes'&&st.mOnly&&mk)hid=!st.hidden[w.v+':'+w.i+':peek'];
+      if(hid)cls+=' hid c-'+pr.cover;
+      return '<span class="'+cls+'" data-k="'+w.v+'" data-i="'+w.i+'">'+esc(w.t)+'</span> ';
+    }).join('');
+    out+='</div>';
+  }
+  return out;
+}
+function lineW(l){var r=document.createRange();r.selectNodeContents(l);return r.getBoundingClientRect().width;}
+function refitLater(){
+  function step(){fitLines();applyZoom();}
+  step();
+  requestAnimationFrame(function(){step();requestAnimationFrame(step);});
+  setTimeout(step,250);setTimeout(step,900);
+  if(document.fonts&&document.fonts.load){
+    document.fonts.load('1em "DT Uthmanic HAFS"').then(step).catch(function(){});
+    if(document.fonts.ready)document.fonts.ready.then(step);
+  }
+}
+function fitLines(){
+  var mp=document.getElementById('mpage');
+  if(!mp||!mp.classList.contains('lines'))return;
+  /* measure untransformed: a page-level scale would corrupt every width we read */
+  mp.style.transform='';mp.style.marginBottom='0px';
+  var cs=getComputedStyle(mp),padL=parseFloat(cs.paddingLeft||0),padR=parseFloat(cs.paddingRight||0);
+  var W=mp.clientWidth-padL-padR-7;
+  var lines=[].slice.call(mp.querySelectorAll('.mline')).filter(function(l){return l.textContent.trim()&&l.querySelector('.w,.end');});
+  if(!lines.length||W<=0)return;
+  var base=parseFloat(cs.fontSize)||26;
+  lines.forEach(function(l){
+    l.style.transform='';l.style.width='';l.style.marginLeft='auto';l.style.marginRight='0';
+    l.style.letterSpacing='0px';l.style.wordSpacing='0.08em';
+    l.style.fontSize=base+'px';l.style.textAlign='right';l.style.textAlignLast='auto';
+  });
+  var fits=lines.map(function(l){var w=l.getBoundingClientRect().width;return w>0?base*W/w:base;});
+  var minFit=Math.min.apply(null,fits),maxFit=Math.max.apply(null,fits);
+  if(!(minFit>0))return;
+  var pageFont=minFit;
+  /* a page whose shortest line would need more than 1.25 takes its size from that line instead */
+  if(maxFit/pageFont>1.25)pageFont=Math.min(maxFit/1.25,minFit/0.82);
+  lines.forEach(function(l){l.style.fontSize=pageFont.toFixed(2)+'px';});
+  lines.forEach(function(l){
+    var w=l.getBoundingClientRect().width;
+    if(w<=0)return;
+    l.style.marginLeft='auto';l.style.marginRight='0';
+    l.style.width=w.toFixed(2)+'px';
+    var k=Math.min(1.25,Math.max(0.82,W/w));
+    if(Math.abs(k-1)>0.002){
+      l.style.transformOrigin='right center';
+      l.style.transform='scaleX('+k.toFixed(4)+')';
+    }
+  });
+  lines.forEach(function(l){l.style.textAlign='';l.style.textAlignLast='';});
+}
+function applyZoom(){
+  var mp=document.getElementById('mpage');
+  if(!mp)return;
+  var z=parseFloat(P().zoom)||1;
+  mp.style.transform='';mp.style.transformOrigin='top center';mp.style.marginBottom='0px';
+  var h=mp.offsetHeight||1;
+  var total=z;
+  if(Math.abs(total-1)>0.002){
+    mp.style.transform='scale('+total.toFixed(4)+')';
+    mp.style.marginBottom=Math.round(h*(total-1))+'px';
+  }
+}
 function draw(){
   var pr=P(),d=PC[pr.page],trp=pr.tr?TC[pr.page]:null;
   if(pr.tr&&!trp){return loadTr(pr.page).then(draw);}
@@ -55,19 +140,23 @@ function draw(){
   var sur=pageSurahs(d),first=chap(sur[0]);
   var juz=d.verses[0].juz;
   var h='<div class="wrap mushaf">';
-  h+='<div class="panel mtop"><div class="row"><button class="btn alt" data-a="next" aria-label="next"><span lang="ar" dir="rtl">التالية</span><small>Next</small></button>'+
+  var foldMobile=window.innerWidth<=700&&!st.mtopOpen;
+  h+='<div class="panel mtop'+(foldMobile?' fold':'')+'"><div class="row"><button class="btn alt" data-a="next" aria-label="next"><span lang="ar" dir="rtl">التالية</span><small>Next</small></button>'+
    '<div class="grow center"><b lang="ar" dir="rtl">صفحة '+ad(pr.page)+'</b> <small class="muted">/ 604 · '+esc(first.tr)+' · Juz '+juz+'</small></div>'+
    '<button class="btn alt" data-a="prev" aria-label="previous"><span lang="ar" dir="rtl">السابقة</span><small>Prev</small></button></div>';
   h+='<div class="row mnav"><label class="sm">السورة · Surah<select id="msur">'+CH.map(function(c){return '<option value="'+c.id+'"'+(c.id===sur[0]?' selected':'')+'>'+c.id+'. '+esc(c.tr)+' / '+esc(c.ar)+'</option>';}).join('')+'</select></label>'+
    '<label class="sm">الجزء · Juz<select id="mjuz">'+JUZ.map(function(p,i){return '<option value="'+p+'"'+(juz===i+1?' selected':'')+'>'+'Juz '+(i+1)+' / جزء '+ad(i+1)+'</option>';}).join('')+'</select></label>'+
    '<label class="sm">صفحة · Page<input id="mpg" type="number" min="1" max="604" value="'+pr.page+'"></label></div>';
-  h+='<div class="row"><input id="msq" class="grow" type="search" placeholder="بحث في القرآن · Search the Quran" dir="auto" value="'+esc(st.search)+'"><button class="btn" data-a="search"><span lang="ar" dir="rtl">بحث</span><small>Search</small></button></div><div id="mres"></div>';
-  h+='<div class="tabs" role="tablist">'+[['read','قراءة','Read'],['memorize','تسميع','Recite'],['mistakes','أخطاء','Mistakes']].map(function(t){return '<button role="tab" class="tab'+(st.mode===t[0]?' on':'')+'" data-mode="'+t[0]+'"><span lang="ar" dir="rtl">'+t[1]+'</span><small>'+t[2]+'</small></button>';}).join('')+'</div>';
+  h+='<div class="row msearch"><input id="msq" class="grow" type="search" placeholder="بحث في القرآن · Search the Quran" dir="auto" value="'+esc(st.search)+'"><button class="btn" data-a="search"><span lang="ar" dir="rtl">بحث</span><small>Search</small></button></div><div id="mres"></div>';
+  h+='<div class="tabs" role="tablist">'+[['read','قراءة','Read'],['memorize','تسميع','Recite'],['mistakes','أخطاء','Mistakes']].map(function(t){return '<button role="tab" class="tab'+(st.mode===t[0]?' on':'')+'" data-mode="'+t[0]+'"><span lang="ar" dir="rtl">'+t[1]+'</span><small>'+t[2]+'</small></button>';}).join('')+'<button class="mini mfoldb" data-a="mfold" aria-expanded="'+(foldMobile?'false':'true')+'"><span lang="ar" dir="rtl">'+(foldMobile?'خيارات':'إخفاء')+'</span> <small>'+(foldMobile?'Options':'Hide')+'</small></button></div>';
   h+=optsBar(pr)+'</div>';
   if(trNote)h+='<div class="note" style="color:var(--bad)">تعذر تحميل الترجمة، تحتاج إنترنت. · Could not load the translation. Internet is needed.</div>';
-  h+='<div class="note muted">نص الآيات حسب الصفحة (ليس تقسيم أسطر المصحف المطبوع). · Ayah text per page, not the printed line layout.</div>';
-  h+='<div class="mpage" id="mpage" style="font-size:'+Math.round(30*pr.zoom)+'px" lang="ar" dir="rtl">';
-  d.verses.forEach(function(v,idx){
+  h+='<div class="note muted">'+(LC[pr.page]?'صفحة المصحف المطبوع: ١٥ سطرًا لكل صفحة بنفس تقسيم مصحف المدينة، بخط KFGQPC حفص. · Printed Madinah layout: 15 lines per page with the same line breaks, in the KFGQPC HAFS face.':'تعذر تحميل تقسيم الأسطر، عرض النص حسب الآيات. · Line layout unavailable, showing ayah text.')+'</div>';
+  var LN=LC[pr.page];
+  var useLines=!!(LN&&LN.lines&&LN.lines.length);
+  h+='<div class="mpage'+(useLines?' lines':'')+'" id="mpage" style="font-size:'+((useLines?26:30))+'px" lang="ar" dir="rtl">';
+  if(useLines){h+=lineBlock(LN,d,sur,pr);}
+  else d.verses.forEach(function(v,idx){
     var n=+v.k.split(':')[1],sid=+v.k.split(':')[0];
     if(n===1){var c=chap(sid);h+='<div class="shead"><span>'+esc(c.ar)+'</span><small>'+esc(c.tr)+' · '+esc(c.en)+' · '+c.v+' ayahs · '+(c.place==='makkah'?'Makkah':'Madinah')+'</small></div>';
       if(sid!==1&&sid!==9)h+='<div class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>';}
@@ -89,6 +178,7 @@ function draw(){
   h+='<p class="muted small">الصوت والترجمة والتفسير تُحمَّل مباشرة من Quran.com وتحتاج إنترنت. نص المصحف وألوان التجويد محفوظة في الموقع. · Audio, English translation (Sahih International) and tafsir are loaded live from Quran.com and need internet. Mushaf text and tajweed colours are stored in the site.</p>';
   h+='</div>';
   D.app.innerHTML=h;
+  refitLater();
   bind();
   if(st.hl){var e=D.app.querySelector('.v.hl');if(e)e.scrollIntoView({block:'center'});}
 }
@@ -156,6 +246,7 @@ function bind(){
       if(a==='next')return go(pr.page+1);if(a==='prev')return go(pr.page-1);
       if(a==='zp'){pr.zoom=Math.min(2,+(pr.zoom+.1).toFixed(2));D.save();return draw();}
       if(a==='zm'){pr.zoom=Math.max(.7,+(pr.zoom-.1).toFixed(2));D.save();return draw();}
+      if(a==='mfold'){st.mtopOpen=!st.mtopOpen;return draw();}
       if(a==='search')return doSearch();
       if(a==='play')return play();
       if(a==='tafsir'){var idx=PC[pr.page].verses.map(function(v){return v.k;}).indexOf(st.sel);var el=document.getElementById('tf');if(el.innerHTML){el.innerHTML='';return;}

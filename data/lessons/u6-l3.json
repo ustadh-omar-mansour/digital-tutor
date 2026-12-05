@@ -1,0 +1,323 @@
+{
+ "lesson": {
+  "id": "u6-l3",
+  "unitId": "u6",
+  "order": 3,
+  "labelAr": "تنوين الكسر 3: من العين إلى الياء",
+  "labelEn": "Kasratan 3: ʿAyn to Yaa",
+  "descAr": "تنوين الكسر كسرتان تحت الحرف الأخير. نقرأه «in».",
+  "descEn": "Kasratan is two kasras under the last letter. It is read \"in\".",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين عليه تنوين كسر، يُقرأ «ʿin».",
+   "noteEn": "ʿAyn with kasratan is read \"ʿin\", the short vowel plus an n sound.",
+   "say": "ʿin",
+   "glyph": "عٍ",
+   "nameAr": "عين بتنوين كسر",
+   "translit": "ʿin",
+   "check": {
+    "kind": "reading",
+    "answer": "ʿin",
+    "distractors": [
+     "ʿan",
+     "ʿun",
+     "ʿa"
+    ]
+   },
+   "id": "u6-l3-c01",
+   "lessonId": "u6-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين عليه تنوين كسر، يُقرأ «ghin».",
+   "noteEn": "Ghayn with kasratan is read \"ghin\", the short vowel plus an n sound.",
+   "say": "ghin",
+   "glyph": "غٍ",
+   "nameAr": "غين بتنوين كسر",
+   "translit": "ghin",
+   "check": {
+    "kind": "reading",
+    "answer": "ghin",
+    "distractors": [
+     "ghan",
+     "ghun",
+     "gha"
+    ]
+   },
+   "id": "u6-l3-c02",
+   "lessonId": "u6-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء عليه تنوين كسر، يُقرأ «fin».",
+   "noteEn": "Faa with kasratan is read \"fin\", the short vowel plus an n sound.",
+   "say": "fin",
+   "glyph": "فٍ",
+   "nameAr": "فاء بتنوين كسر",
+   "translit": "fin",
+   "check": {
+    "kind": "reading",
+    "answer": "fin",
+    "distractors": [
+     "fan",
+     "fun",
+     "fa"
+    ]
+   },
+   "id": "u6-l3-c03",
+   "lessonId": "u6-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف عليه تنوين كسر، يُقرأ «qin».",
+   "noteEn": "Qaaf with kasratan is read \"qin\", the short vowel plus an n sound.",
+   "say": "qin",
+   "glyph": "قٍ",
+   "nameAr": "قاف بتنوين كسر",
+   "translit": "qin",
+   "check": {
+    "kind": "reading",
+    "answer": "qin",
+    "distractors": [
+     "qan",
+     "qun",
+     "qa"
+    ]
+   },
+   "id": "u6-l3-c04",
+   "lessonId": "u6-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف عليه تنوين كسر، يُقرأ «kin».",
+   "noteEn": "Kaaf with kasratan is read \"kin\", the short vowel plus an n sound.",
+   "say": "kin",
+   "glyph": "كٍ",
+   "nameAr": "كاف بتنوين كسر",
+   "translit": "kin",
+   "check": {
+    "kind": "reading",
+    "answer": "kin",
+    "distractors": [
+     "kan",
+     "kun",
+     "ka"
+    ]
+   },
+   "id": "u6-l3-c05",
+   "lessonId": "u6-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام عليه تنوين كسر، يُقرأ «lin».",
+   "noteEn": "Laam with kasratan is read \"lin\", the short vowel plus an n sound.",
+   "say": "lin",
+   "glyph": "لٍ",
+   "nameAr": "لام بتنوين كسر",
+   "translit": "lin",
+   "check": {
+    "kind": "reading",
+    "answer": "lin",
+    "distractors": [
+     "lan",
+     "lun",
+     "la"
+    ]
+   },
+   "id": "u6-l3-c06",
+   "lessonId": "u6-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم عليه تنوين كسر، يُقرأ «min».",
+   "noteEn": "Meem with kasratan is read \"min\", the short vowel plus an n sound.",
+   "say": "min",
+   "glyph": "مٍ",
+   "nameAr": "ميم بتنوين كسر",
+   "translit": "min",
+   "check": {
+    "kind": "reading",
+    "answer": "min",
+    "distractors": [
+     "man",
+     "mun",
+     "ma"
+    ]
+   },
+   "id": "u6-l3-c07",
+   "lessonId": "u6-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون عليه تنوين كسر، يُقرأ «nin».",
+   "noteEn": "Noon with kasratan is read \"nin\", the short vowel plus an n sound.",
+   "say": "nin",
+   "glyph": "نٍ",
+   "nameAr": "نون بتنوين كسر",
+   "translit": "nin",
+   "check": {
+    "kind": "reading",
+    "answer": "nin",
+    "distractors": [
+     "nan",
+     "nun",
+     "na"
+    ]
+   },
+   "id": "u6-l3-c08",
+   "lessonId": "u6-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء عليه تنوين كسر، يُقرأ «hin».",
+   "noteEn": "Haa with kasratan is read \"hin\", the short vowel plus an n sound.",
+   "say": "hin",
+   "glyph": "هٍ",
+   "nameAr": "هاء بتنوين كسر",
+   "translit": "hin",
+   "check": {
+    "kind": "reading",
+    "answer": "hin",
+    "distractors": [
+     "han",
+     "hun",
+     "ha"
+    ]
+   },
+   "id": "u6-l3-c09",
+   "lessonId": "u6-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو عليه تنوين كسر، يُقرأ «win».",
+   "noteEn": "Waaw with kasratan is read \"win\", the short vowel plus an n sound.",
+   "say": "win",
+   "glyph": "وٍ",
+   "nameAr": "واو بتنوين كسر",
+   "translit": "win",
+   "check": {
+    "kind": "reading",
+    "answer": "win",
+    "distractors": [
+     "wan",
+     "wun",
+     "wa"
+    ]
+   },
+   "id": "u6-l3-c10",
+   "lessonId": "u6-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء عليه تنوين كسر، يُقرأ «yin».",
+   "noteEn": "Yaa with kasratan is read \"yin\", the short vowel plus an n sound.",
+   "say": "yin",
+   "glyph": "يٍ",
+   "nameAr": "ياء بتنوين كسر",
+   "translit": "yin",
+   "check": {
+    "kind": "reading",
+    "answer": "yin",
+    "distractors": [
+     "yan",
+     "yun",
+     "ya"
+    ]
+   },
+   "id": "u6-l3-c11",
+   "lessonId": "u6-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

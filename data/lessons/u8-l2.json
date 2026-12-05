@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u8-l2",
+  "unitId": "u8",
+  "order": 2,
+  "labelAr": "المد بـالياء",
+  "labelEn": "Madd with Yaa",
+  "descAr": "بعد الكسرة تأتي ياء ساكنة فنمدّ الصوت حركتين.",
+  "descEn": "After a kasra comes a silent yaa, so hold the sound for two counts.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «mii».",
+   "noteEn": "Meem followed by the yaa of madd is held for two counts: \"mii\".",
+   "say": "mii",
+   "glyph": "مِي",
+   "nameAr": "ميم ممدودة بياء",
+   "translit": "mii",
+   "check": {
+    "kind": "reading",
+    "answer": "mii",
+    "distractors": [
+     "maa",
+     "muu",
+     "mi"
+    ]
+   },
+   "id": "u8-l2-c01",
+   "lessonId": "u8-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «nii».",
+   "noteEn": "Noon followed by the yaa of madd is held for two counts: \"nii\".",
+   "say": "nii",
+   "glyph": "نِي",
+   "nameAr": "نون ممدودة بياء",
+   "translit": "nii",
+   "check": {
+    "kind": "reading",
+    "answer": "nii",
+    "distractors": [
+     "naa",
+     "nuu",
+     "ni"
+    ]
+   },
+   "id": "u8-l2-c02",
+   "lessonId": "u8-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «fii».",
+   "noteEn": "Faa followed by the yaa of madd is held for two counts: \"fii\".",
+   "say": "fii",
+   "glyph": "فِي",
+   "nameAr": "فاء ممدودة بياء",
+   "translit": "fii",
+   "check": {
+    "kind": "reading",
+    "answer": "fii",
+    "distractors": [
+     "faa",
+     "fuu",
+     "fi"
+    ]
+   },
+   "id": "u8-l2-c03",
+   "lessonId": "u8-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «qii».",
+   "noteEn": "Qaaf followed by the yaa of madd is held for two counts: \"qii\".",
+   "say": "qii",
+   "glyph": "قِي",
+   "nameAr": "قاف ممدودة بياء",
+   "translit": "qii",
+   "check": {
+    "kind": "reading",
+    "answer": "qii",
+    "distractors": [
+     "qaa",
+     "quu",
+     "qi"
+    ]
+   },
+   "id": "u8-l2-c04",
+   "lessonId": "u8-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "حِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف حاء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «ḥii».",
+   "noteEn": "Ḥaa followed by the yaa of madd is held for two counts: \"ḥii\".",
+   "say": "ḥii",
+   "glyph": "حِي",
+   "nameAr": "حاء ممدودة بياء",
+   "translit": "ḥii",
+   "check": {
+    "kind": "reading",
+    "answer": "ḥii",
+    "distractors": [
+     "ḥaa",
+     "ḥuu",
+     "ḥi"
+    ]
+   },
+   "id": "u8-l2-c05",
+   "lessonId": "u8-l2",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ذِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ذال وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «dhii».",
+   "noteEn": "Dhaal followed by the yaa of madd is held for two counts: \"dhii\".",
+   "say": "dhii",
+   "glyph": "ذِي",
+   "nameAr": "ذال ممدودة بياء",
+   "translit": "dhii",
+   "check": {
+    "kind": "reading",
+    "answer": "dhii",
+    "distractors": [
+     "dhaa",
+     "dhuu",
+     "dhi"
+    ]
+   },
+   "id": "u8-l2-c06",
+   "lessonId": "u8-l2",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "صِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف صاد وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «ṣii».",
+   "noteEn": "Ṣaad followed by the yaa of madd is held for two counts: \"ṣii\".",
+   "say": "ṣii",
+   "glyph": "صِي",
+   "nameAr": "صاد ممدودة بياء",
+   "translit": "ṣii",
+   "check": {
+    "kind": "reading",
+    "answer": "ṣii",
+    "distractors": [
+     "ṣaa",
+     "ṣuu",
+     "ṣi"
+    ]
+   },
+   "id": "u8-l2-c07",
+   "lessonId": "u8-l2",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ثِي",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ثاء وبعده حرف مد، نمدّ الصوت حركتين فيُقرأ «thii».",
+   "noteEn": "Tha followed by the yaa of madd is held for two counts: \"thii\".",
+   "say": "thii",
+   "glyph": "ثِي",
+   "nameAr": "ثاء ممدودة بياء",
+   "translit": "thii",
+   "check": {
+    "kind": "reading",
+    "answer": "thii",
+    "distractors": [
+     "thaa",
+     "thuu",
+     "thi"
+    ]
+   },
+   "id": "u8-l2-c08",
+   "lessonId": "u8-l2",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

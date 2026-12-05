@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u9-l3",
+  "unitId": "u9",
+  "order": 3,
+  "labelAr": "الشدة مع الضمة",
+  "labelEn": "Shadda with damma",
+  "descAr": "الشدة علامة صغيرة تشبه رأس سين فوق الحرف، وتعني أن الحرف مكرر.",
+  "descEn": "The shadda is a small mark above a letter that means the letter is doubled.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «bbu».",
+   "noteEn": "Ba with a shadda is doubled: \"bbu\".",
+   "say": "bbu",
+   "glyph": "بُّ",
+   "nameAr": "باء مشددة مضمومة",
+   "translit": "bbu",
+   "check": {
+    "kind": "reading",
+    "answer": "bbu",
+    "distractors": [
+     "bu",
+     "bba",
+     "bbi"
+    ]
+   },
+   "id": "u9-l3-c01",
+   "lessonId": "u9-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «ttu».",
+   "noteEn": "Ta with a shadda is doubled: \"ttu\".",
+   "say": "ttu",
+   "glyph": "تُّ",
+   "nameAr": "تاء مشددة مضمومة",
+   "translit": "ttu",
+   "check": {
+    "kind": "reading",
+    "answer": "ttu",
+    "distractors": [
+     "tu",
+     "tta",
+     "tti"
+    ]
+   },
+   "id": "u9-l3-c02",
+   "lessonId": "u9-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف جيم عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «jju».",
+   "noteEn": "Jeem with a shadda is doubled: \"jju\".",
+   "say": "jju",
+   "glyph": "جُّ",
+   "nameAr": "جيم مشددة مضمومة",
+   "translit": "jju",
+   "check": {
+    "kind": "reading",
+    "answer": "jju",
+    "distractors": [
+     "ju",
+     "jja",
+     "jji"
+    ]
+   },
+   "id": "u9-l3-c03",
+   "lessonId": "u9-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف دال عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «ddu».",
+   "noteEn": "Daal with a shadda is doubled: \"ddu\".",
+   "say": "ddu",
+   "glyph": "دُّ",
+   "nameAr": "دال مشددة مضمومة",
+   "translit": "ddu",
+   "check": {
+    "kind": "reading",
+    "answer": "ddu",
+    "distractors": [
+     "du",
+     "dda",
+     "ddi"
+    ]
+   },
+   "id": "u9-l3-c04",
+   "lessonId": "u9-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "رُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف راء عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «rru».",
+   "noteEn": "Raa with a shadda is doubled: \"rru\".",
+   "say": "rru",
+   "glyph": "رُّ",
+   "nameAr": "راء مشددة مضمومة",
+   "translit": "rru",
+   "check": {
+    "kind": "reading",
+    "answer": "rru",
+    "distractors": [
+     "ru",
+     "rra",
+     "rri"
+    ]
+   },
+   "id": "u9-l3-c05",
+   "lessonId": "u9-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «ssu».",
+   "noteEn": "Seen with a shadda is doubled: \"ssu\".",
+   "say": "ssu",
+   "glyph": "سُّ",
+   "nameAr": "سين مشددة مضمومة",
+   "translit": "ssu",
+   "check": {
+    "kind": "reading",
+    "answer": "ssu",
+    "distractors": [
+     "su",
+     "ssa",
+     "ssi"
+    ]
+   },
+   "id": "u9-l3-c06",
+   "lessonId": "u9-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «llu».",
+   "noteEn": "Laam with a shadda is doubled: \"llu\".",
+   "say": "llu",
+   "glyph": "لُّ",
+   "nameAr": "لام مشددة مضمومة",
+   "translit": "llu",
+   "check": {
+    "kind": "reading",
+    "answer": "llu",
+    "distractors": [
+     "lu",
+     "lla",
+     "lli"
+    ]
+   },
+   "id": "u9-l3-c07",
+   "lessonId": "u9-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم عليه شدة، فنقرؤه مرتين: مرة ساكنة ومرة متحركة، «mmu».",
+   "noteEn": "Meem with a shadda is doubled: \"mmu\".",
+   "say": "mmu",
+   "glyph": "مُّ",
+   "nameAr": "ميم مشددة مضمومة",
+   "translit": "mmu",
+   "check": {
+    "kind": "reading",
+    "answer": "mmu",
+    "distractors": [
+     "mu",
+     "mma",
+     "mmi"
+    ]
+   },
+   "id": "u9-l3-c08",
+   "lessonId": "u9-l3",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

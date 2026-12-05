@@ -1,0 +1,267 @@
+{
+ "lesson": {
+  "id": "u3-l1",
+  "unitId": "u3",
+  "order": 1,
+  "labelAr": "الضمة 1: من الألف إلى الذال",
+  "labelEn": "Damma 1: Alif to Dhaal",
+  "descAr": "الضمة واو صغيرة فوق الحرف تعطيه صوت «ُ» قصيرا. نقرأ الحروف بها.",
+  "descEn": "The damma is a small waaw-like mark above a letter that gives it a short \"u\" sound. Read the letters with it.",
+  "status": "draft",
+  "cardCount": 9
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "أُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ألف وفوقه ضمة، يُقرأ «u».",
+   "noteEn": "Alif with a damma is read \"u\".",
+   "say": "u",
+   "glyph": "أُ",
+   "nameAr": "ألف مضمومة",
+   "translit": "u",
+   "check": {
+    "kind": "sound",
+    "answer": "alif",
+    "distractors": [
+     "kaf",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u3-l1-c01",
+   "lessonId": "u3-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء وفوقه ضمة، يُقرأ «bu».",
+   "noteEn": "Ba with a damma is read \"bu\".",
+   "say": "bu",
+   "glyph": "بُ",
+   "nameAr": "باء مضمومة",
+   "translit": "bu",
+   "check": {
+    "kind": "sound",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u3-l1-c02",
+   "lessonId": "u3-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء وفوقه ضمة، يُقرأ «tu».",
+   "noteEn": "Ta with a damma is read \"tu\".",
+   "say": "tu",
+   "glyph": "تُ",
+   "nameAr": "تاء مضمومة",
+   "translit": "tu",
+   "check": {
+    "kind": "sound",
+    "answer": "ta",
+    "distractors": [
+     "ba",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u3-l1-c03",
+   "lessonId": "u3-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ثُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ثاء وفوقه ضمة، يُقرأ «thu».",
+   "noteEn": "Tha with a damma is read \"thu\".",
+   "say": "thu",
+   "glyph": "ثُ",
+   "nameAr": "ثاء مضمومة",
+   "translit": "thu",
+   "check": {
+    "kind": "sound",
+    "answer": "tha",
+    "distractors": [
+     "ba",
+     "ta",
+     "nun"
+    ]
+   },
+   "id": "u3-l1-c04",
+   "lessonId": "u3-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف جيم وفوقه ضمة، يُقرأ «ju».",
+   "noteEn": "Jeem with a damma is read \"ju\".",
+   "say": "ju",
+   "glyph": "جُ",
+   "nameAr": "جيم مضمومة",
+   "translit": "ju",
+   "check": {
+    "kind": "sound",
+    "answer": "jim",
+    "distractors": [
+     "ha",
+     "kha",
+     "ba"
+    ]
+   },
+   "id": "u3-l1-c05",
+   "lessonId": "u3-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "حُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف حاء وفوقه ضمة، يُقرأ «ḥu».",
+   "noteEn": "Ḥaa with a damma is read \"ḥu\".",
+   "say": "ḥu",
+   "glyph": "حُ",
+   "nameAr": "حاء مضمومة",
+   "translit": "ḥu",
+   "check": {
+    "kind": "sound",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u3-l1-c06",
+   "lessonId": "u3-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف خاء وفوقه ضمة، يُقرأ «khu».",
+   "noteEn": "Khaa with a damma is read \"khu\".",
+   "say": "khu",
+   "glyph": "خُ",
+   "nameAr": "خاء مضمومة",
+   "translit": "khu",
+   "check": {
+    "kind": "sound",
+    "answer": "kha",
+    "distractors": [
+     "jim",
+     "ha",
+     "ba"
+    ]
+   },
+   "id": "u3-l1-c07",
+   "lessonId": "u3-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف دال وفوقه ضمة، يُقرأ «du».",
+   "noteEn": "Daal with a damma is read \"du\".",
+   "say": "du",
+   "glyph": "دُ",
+   "nameAr": "دال مضمومة",
+   "translit": "du",
+   "check": {
+    "kind": "sound",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u3-l1-c08",
+   "lessonId": "u3-l1",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ذُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ذال وفوقه ضمة، يُقرأ «dhu».",
+   "noteEn": "Dhaal with a damma is read \"dhu\".",
+   "say": "dhu",
+   "glyph": "ذُ",
+   "nameAr": "ذال مضمومة",
+   "translit": "dhu",
+   "check": {
+    "kind": "sound",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u3-l1-c09",
+   "lessonId": "u3-l1",
+   "order": 9,
+   "audioUrl": ""
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "lesson": {
+  "id": "u12-l3",
+  "unitId": "u12",
+  "order": 3,
+  "labelAr": "اللام الشمسية",
+  "labelEn": "Sun letters",
+  "descAr": "مع الحروف الشمسية لا تُنطق اللام، ويُشدد الحرف الذي بعدها.",
+  "descEn": "With the sun letters the laam is silent and the next letter is doubled.",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلشَّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ash-shamsu» ومعناها: نجم النهار. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ash-shamsu\", which means \"the sun\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "ashshamsu",
+   "glyph": "اَلشَّمْسُ",
+   "nameAr": "اسم معرّف",
+   "translit": "ash-shamsu",
+   "meaningEn": "the sun",
+   "meaningAr": "نجم النهار",
+   "check": {
+    "kind": "meaning",
+    "answer": "the sun",
+    "distractors": [
+     "the religion",
+     "the Lord",
+     "the secret"
+    ]
+   },
+   "id": "u12-l3-c01",
+   "lessonId": "u12-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلنُّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "و",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «an-nuuru» ومعناها: الضوء. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"an-nuuru\", which means \"the light\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "annuuru",
+   "glyph": "اَلنُّورُ",
+   "nameAr": "اسم معرّف",
+   "translit": "an-nuuru",
+   "meaningEn": "the light",
+   "meaningAr": "الضوء",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l3-c02",
+   "lessonId": "u12-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلدِّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "ي",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "نُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ad-diinu» ومعناها: العقيدة. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ad-diinu\", which means \"the religion\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "addiinu",
+   "glyph": "اَلدِّينُ",
+   "nameAr": "اسم معرّف",
+   "translit": "ad-diinu",
+   "meaningEn": "the religion",
+   "meaningAr": "العقيدة",
+   "check": {
+    "kind": "meaning",
+    "answer": "the religion",
+    "distractors": [
+     "the secret",
+     "the clay",
+     "the fire"
+    ]
+   },
+   "id": "u12-l3-c03",
+   "lessonId": "u12-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلرَّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ar-rabbu» ومعناها: السيد المالك. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ar-rabbu\", which means \"the Lord\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "arrabbu",
+   "glyph": "اَلرَّبُّ",
+   "nameAr": "اسم معرّف",
+   "translit": "ar-rabbu",
+   "meaningEn": "the Lord",
+   "meaningAr": "السيد المالك",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l3-c04",
+   "lessonId": "u12-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلسِّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «as-sirru» ومعناها: ما يُخفى. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"as-sirru\", which means \"the secret\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "assirru",
+   "glyph": "اَلسِّرُّ",
+   "nameAr": "اسم معرّف",
+   "translit": "as-sirru",
+   "meaningEn": "the secret",
+   "meaningAr": "ما يُخفى",
+   "check": {
+    "kind": "meaning",
+    "answer": "the secret",
+    "distractors": [
+     "the fire",
+     "the fig",
+     "the patience"
+    ]
+   },
+   "id": "u12-l3-c05",
+   "lessonId": "u12-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلطِّي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «aṭ-ṭiinu» ومعناها: التراب المبلول. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"aṭ-ṭiinu\", which means \"the clay\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "aṭṭiinu",
+   "glyph": "اَلطِّينُ",
+   "nameAr": "اسم معرّف",
+   "translit": "aṭ-ṭiinu",
+   "meaningEn": "the clay",
+   "meaningAr": "التراب المبلول",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l3-c06",
+   "lessonId": "u12-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلنَّا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «an-naaru» ومعناها: اللهب. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"an-naaru\", which means \"the fire\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "annaaru",
+   "glyph": "اَلنَّارُ",
+   "nameAr": "اسم معرّف",
+   "translit": "an-naaru",
+   "meaningEn": "the fire",
+   "meaningAr": "اللهب",
+   "check": {
+    "kind": "meaning",
+    "answer": "the fire",
+    "distractors": [
+     "the patience",
+     "the bear",
+     "the noon"
+    ]
+   },
+   "id": "u12-l3-c07",
+   "lessonId": "u12-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلتِّي",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «at-tiinu» ومعناها: ثمر التين. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"at-tiinu\", which means \"the fig\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "attiinu",
+   "glyph": "اَلتِّينُ",
+   "nameAr": "اسم معرّف",
+   "translit": "at-tiinu",
+   "meaningEn": "the fig",
+   "meaningAr": "ثمر التين",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l3-c08",
+   "lessonId": "u12-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلصَّبْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «aṣ-ṣabru» ومعناها: الصبر على الأمر. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"aṣ-ṣabru\", which means \"the patience\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "aṣṣabru",
+   "glyph": "اَلصَّبْرُ",
+   "nameAr": "اسم معرّف",
+   "translit": "aṣ-ṣabru",
+   "meaningEn": "the patience",
+   "meaningAr": "الصبر على الأمر",
+   "check": {
+    "kind": "meaning",
+    "answer": "the patience",
+    "distractors": [
+     "the noon",
+     "the book",
+     "the door"
+    ]
+   },
+   "id": "u12-l3-c09",
+   "lessonId": "u12-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلدُّ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ad-dubbu» ومعناها: الحيوان الكبير. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"ad-dubbu\", which means \"the bear\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "addubbu",
+   "glyph": "اَلدُّبُّ",
+   "nameAr": "اسم معرّف",
+   "translit": "ad-dubbu",
+   "meaningEn": "the bear",
+   "meaningAr": "الحيوان الكبير",
+   "check": {
+    "kind": "rule",
+    "answer": "solar",
+    "distractors": [
+     "lunar",
+     "ghunna",
+     "qalqala"
+    ]
+   },
+   "id": "u12-l3-c10",
+   "lessonId": "u12-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "اَلظُّهْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «aẓ-ẓuhru» ومعناها: وقت منتصف النهار. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
+   "noteEn": "Read \"aẓ-ẓuhru\", which means \"the noon\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
+   "say": "aẓẓuhru",
+   "glyph": "اَلظُّهْرُ",
+   "nameAr": "اسم معرّف",
+   "translit": "aẓ-ẓuhru",
+   "meaningEn": "the noon",
+   "meaningAr": "وقت منتصف النهار",
+   "check": {
+    "kind": "meaning",
+    "answer": "the noon",
+    "distractors": [
+     "the door",
+     "he wrote",
+     "the moon"
+    ]
+   },
+   "id": "u12-l3-c11",
+   "lessonId": "u12-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

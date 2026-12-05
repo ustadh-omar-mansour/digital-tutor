@@ -1,0 +1,187 @@
+{
+ "lesson": {
+  "id": "u11-l1",
+  "unitId": "u11",
+  "order": 1,
+  "labelAr": "حروف القلقلة",
+  "labelEn": "The qalqala letters",
+  "descAr": "القلقلة نبرة خفيفة تظهر عند سكون واحد من خمسة حروف: ق ط ب ج د.",
+  "descEn": "Qalqala is a small bounce heard when one of five letters has a sukoon: qaf, ṭaa, ba, jeem, daal.",
+  "status": "draft",
+  "cardCount": 6
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "قْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف قاف من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteEn": "Qaaf is a qalqala letter. When it has a sukoon, release it with a small bounce.",
+   "say": "q",
+   "glyph": "قْ",
+   "nameAr": "قاف ساكنة",
+   "translit": "q",
+   "check": {
+    "kind": "sound",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u11-l1-c01",
+   "lessonId": "u11-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "طْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف طاء من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteEn": "Ṭaa is a qalqala letter. When it has a sukoon, release it with a small bounce.",
+   "say": "ṭ",
+   "glyph": "طْ",
+   "nameAr": "طاء ساكنة",
+   "translit": "ṭ",
+   "check": {
+    "kind": "sound",
+    "answer": "ta2",
+    "distractors": [
+     "dha2",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u11-l1-c02",
+   "lessonId": "u11-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "بْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف باء من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteEn": "Ba is a qalqala letter. When it has a sukoon, release it with a small bounce.",
+   "say": "b",
+   "glyph": "بْ",
+   "nameAr": "باء ساكنة",
+   "translit": "b",
+   "check": {
+    "kind": "sound",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u11-l1-c03",
+   "lessonId": "u11-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "جْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف جيم من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteEn": "Jeem is a qalqala letter. When it has a sukoon, release it with a small bounce.",
+   "say": "j",
+   "glyph": "جْ",
+   "nameAr": "جيم ساكنة",
+   "translit": "j",
+   "check": {
+    "kind": "sound",
+    "answer": "jim",
+    "distractors": [
+     "ha",
+     "kha",
+     "ba"
+    ]
+   },
+   "id": "u11-l1-c04",
+   "lessonId": "u11-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "دْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف دال من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteEn": "Daal is a qalqala letter. When it has a sukoon, release it with a small bounce.",
+   "say": "d",
+   "glyph": "دْ",
+   "nameAr": "دال ساكنة",
+   "translit": "d",
+   "check": {
+    "kind": "sound",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u11-l1-c05",
+   "lessonId": "u11-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "قُطْبُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جَدٍّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "«قُطْبُ جَدٍّ» عبارة تجمع حروف القلقلة الخمسة: ق ط ب ج د.",
+   "noteEn": "\"Qutbu jaddin\" is a phrase that holds the five qalqala letters: qaf, ṭaa, ba, jeem, daal.",
+   "say": "qutbu jaddin",
+   "glyph": "قُطْبُ جَدٍّ",
+   "nameAr": "حروف القلقلة",
+   "translit": "qutbu jaddin",
+   "check": {
+    "kind": "qalqala-set",
+    "answer": "qaf ta2 ba jim dal",
+    "distractors": [
+     "qaf kaf ba jim dal",
+     "qaf ta ba jim dal",
+     "qaf ta2 ba ha dal"
+    ]
+   },
+   "id": "u11-l1-c06",
+   "lessonId": "u11-l1",
+   "order": 6,
+   "audioUrl": ""
+  }
+ ]
+}

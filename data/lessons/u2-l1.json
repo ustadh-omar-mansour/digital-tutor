@@ -1,0 +1,267 @@
+{
+ "lesson": {
+  "id": "u2-l1",
+  "unitId": "u2",
+  "order": 1,
+  "labelAr": "الكسرة 1: من الألف إلى الذال",
+  "labelEn": "Kasra 1: Alif to Dhaal",
+  "descAr": "الكسرة خط صغير مائل تحت الحرف يعطيه صوت «ِ» قصيرا. نقرأ الحروف بها.",
+  "descEn": "The kasra is a small slanted line below a letter that gives it a short \"i\" sound. Read the letters with it.",
+  "status": "draft",
+  "cardCount": 9
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "إِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ألف وتحته كسرة، يُقرأ «i».",
+   "noteEn": "Alif with a kasra is read \"i\".",
+   "say": "i",
+   "glyph": "إِ",
+   "nameAr": "ألف مكسورة",
+   "translit": "i",
+   "check": {
+    "kind": "sound",
+    "answer": "alif",
+    "distractors": [
+     "kaf",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u2-l1-c01",
+   "lessonId": "u2-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء وتحته كسرة، يُقرأ «bi».",
+   "noteEn": "Ba with a kasra is read \"bi\".",
+   "say": "bi",
+   "glyph": "بِ",
+   "nameAr": "باء مكسورة",
+   "translit": "bi",
+   "check": {
+    "kind": "sound",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u2-l1-c02",
+   "lessonId": "u2-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء وتحته كسرة، يُقرأ «ti».",
+   "noteEn": "Ta with a kasra is read \"ti\".",
+   "say": "ti",
+   "glyph": "تِ",
+   "nameAr": "تاء مكسورة",
+   "translit": "ti",
+   "check": {
+    "kind": "sound",
+    "answer": "ta",
+    "distractors": [
+     "ba",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u2-l1-c03",
+   "lessonId": "u2-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ثِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ثاء وتحته كسرة، يُقرأ «thi».",
+   "noteEn": "Tha with a kasra is read \"thi\".",
+   "say": "thi",
+   "glyph": "ثِ",
+   "nameAr": "ثاء مكسورة",
+   "translit": "thi",
+   "check": {
+    "kind": "sound",
+    "answer": "tha",
+    "distractors": [
+     "ba",
+     "ta",
+     "nun"
+    ]
+   },
+   "id": "u2-l1-c04",
+   "lessonId": "u2-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف جيم وتحته كسرة، يُقرأ «ji».",
+   "noteEn": "Jeem with a kasra is read \"ji\".",
+   "say": "ji",
+   "glyph": "جِ",
+   "nameAr": "جيم مكسورة",
+   "translit": "ji",
+   "check": {
+    "kind": "sound",
+    "answer": "jim",
+    "distractors": [
+     "ha",
+     "kha",
+     "ba"
+    ]
+   },
+   "id": "u2-l1-c05",
+   "lessonId": "u2-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "حِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف حاء وتحته كسرة، يُقرأ «ḥi».",
+   "noteEn": "Ḥaa with a kasra is read \"ḥi\".",
+   "say": "ḥi",
+   "glyph": "حِ",
+   "nameAr": "حاء مكسورة",
+   "translit": "ḥi",
+   "check": {
+    "kind": "sound",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u2-l1-c06",
+   "lessonId": "u2-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "خِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف خاء وتحته كسرة، يُقرأ «khi».",
+   "noteEn": "Khaa with a kasra is read \"khi\".",
+   "say": "khi",
+   "glyph": "خِ",
+   "nameAr": "خاء مكسورة",
+   "translit": "khi",
+   "check": {
+    "kind": "sound",
+    "answer": "kha",
+    "distractors": [
+     "jim",
+     "ha",
+     "ba"
+    ]
+   },
+   "id": "u2-l1-c07",
+   "lessonId": "u2-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف دال وتحته كسرة، يُقرأ «di».",
+   "noteEn": "Daal with a kasra is read \"di\".",
+   "say": "di",
+   "glyph": "دِ",
+   "nameAr": "دال مكسورة",
+   "translit": "di",
+   "check": {
+    "kind": "sound",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u2-l1-c08",
+   "lessonId": "u2-l1",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ذِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ذال وتحته كسرة، يُقرأ «dhi».",
+   "noteEn": "Dhaal with a kasra is read \"dhi\".",
+   "say": "dhi",
+   "glyph": "ذِ",
+   "nameAr": "ذال مكسورة",
+   "translit": "dhi",
+   "check": {
+    "kind": "sound",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u2-l1-c09",
+   "lessonId": "u2-l1",
+   "order": 9,
+   "audioUrl": ""
+  }
+ ]
+}

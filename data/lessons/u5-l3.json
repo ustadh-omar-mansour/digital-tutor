@@ -1,0 +1,367 @@
+{
+ "lesson": {
+  "id": "u5-l3",
+  "unitId": "u5",
+  "order": 3,
+  "labelAr": "تنوين الفتح 3: من العين إلى الياء",
+  "labelEn": "Fathatan 3: ʿAyn to Yaa",
+  "descAr": "تنوين الفتح فتحتان فوق الحرف الأخير، ويُكتب بعده ألف غالبا. نقرأه «an».",
+  "descEn": "Fathatan is two fathas on the last letter, usually with an alif after it. It is read \"an\".",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «ʿan».",
+   "noteEn": "ʿAyn with fathatan is read \"ʿan\", the short vowel plus an n sound.",
+   "say": "ʿan",
+   "glyph": "عًا",
+   "nameAr": "عين بتنوين فتح",
+   "translit": "ʿan",
+   "check": {
+    "kind": "reading",
+    "answer": "ʿan",
+    "distractors": [
+     "ʿin",
+     "ʿun",
+     "ʿa"
+    ]
+   },
+   "id": "u5-l3-c01",
+   "lessonId": "u5-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «ghan».",
+   "noteEn": "Ghayn with fathatan is read \"ghan\", the short vowel plus an n sound.",
+   "say": "ghan",
+   "glyph": "غًا",
+   "nameAr": "غين بتنوين فتح",
+   "translit": "ghan",
+   "check": {
+    "kind": "reading",
+    "answer": "ghan",
+    "distractors": [
+     "ghin",
+     "ghun",
+     "gha"
+    ]
+   },
+   "id": "u5-l3-c02",
+   "lessonId": "u5-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «fan».",
+   "noteEn": "Faa with fathatan is read \"fan\", the short vowel plus an n sound.",
+   "say": "fan",
+   "glyph": "فًا",
+   "nameAr": "فاء بتنوين فتح",
+   "translit": "fan",
+   "check": {
+    "kind": "reading",
+    "answer": "fan",
+    "distractors": [
+     "fin",
+     "fun",
+     "fa"
+    ]
+   },
+   "id": "u5-l3-c03",
+   "lessonId": "u5-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «qan».",
+   "noteEn": "Qaaf with fathatan is read \"qan\", the short vowel plus an n sound.",
+   "say": "qan",
+   "glyph": "قًا",
+   "nameAr": "قاف بتنوين فتح",
+   "translit": "qan",
+   "check": {
+    "kind": "reading",
+    "answer": "qan",
+    "distractors": [
+     "qin",
+     "qun",
+     "qa"
+    ]
+   },
+   "id": "u5-l3-c04",
+   "lessonId": "u5-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «kan».",
+   "noteEn": "Kaaf with fathatan is read \"kan\", the short vowel plus an n sound.",
+   "say": "kan",
+   "glyph": "كًا",
+   "nameAr": "كاف بتنوين فتح",
+   "translit": "kan",
+   "check": {
+    "kind": "reading",
+    "answer": "kan",
+    "distractors": [
+     "kin",
+     "kun",
+     "ka"
+    ]
+   },
+   "id": "u5-l3-c05",
+   "lessonId": "u5-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «lan».",
+   "noteEn": "Laam with fathatan is read \"lan\", the short vowel plus an n sound.",
+   "say": "lan",
+   "glyph": "لًا",
+   "nameAr": "لام بتنوين فتح",
+   "translit": "lan",
+   "check": {
+    "kind": "reading",
+    "answer": "lan",
+    "distractors": [
+     "lin",
+     "lun",
+     "la"
+    ]
+   },
+   "id": "u5-l3-c06",
+   "lessonId": "u5-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «man».",
+   "noteEn": "Meem with fathatan is read \"man\", the short vowel plus an n sound.",
+   "say": "man",
+   "glyph": "مًا",
+   "nameAr": "ميم بتنوين فتح",
+   "translit": "man",
+   "check": {
+    "kind": "reading",
+    "answer": "man",
+    "distractors": [
+     "min",
+     "mun",
+     "ma"
+    ]
+   },
+   "id": "u5-l3-c07",
+   "lessonId": "u5-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «nan».",
+   "noteEn": "Noon with fathatan is read \"nan\", the short vowel plus an n sound.",
+   "say": "nan",
+   "glyph": "نًا",
+   "nameAr": "نون بتنوين فتح",
+   "translit": "nan",
+   "check": {
+    "kind": "reading",
+    "answer": "nan",
+    "distractors": [
+     "nin",
+     "nun",
+     "na"
+    ]
+   },
+   "id": "u5-l3-c08",
+   "lessonId": "u5-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «han».",
+   "noteEn": "Haa with fathatan is read \"han\", the short vowel plus an n sound.",
+   "say": "han",
+   "glyph": "هًا",
+   "nameAr": "هاء بتنوين فتح",
+   "translit": "han",
+   "check": {
+    "kind": "reading",
+    "answer": "han",
+    "distractors": [
+     "hin",
+     "hun",
+     "ha"
+    ]
+   },
+   "id": "u5-l3-c09",
+   "lessonId": "u5-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «wan».",
+   "noteEn": "Waaw with fathatan is read \"wan\", the short vowel plus an n sound.",
+   "say": "wan",
+   "glyph": "وًا",
+   "nameAr": "واو بتنوين فتح",
+   "translit": "wan",
+   "check": {
+    "kind": "reading",
+    "answer": "wan",
+    "distractors": [
+     "win",
+     "wun",
+     "wa"
+    ]
+   },
+   "id": "u5-l3-c10",
+   "lessonId": "u5-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء عليه تنوين فتح، ويُكتب بعده ألف، يُقرأ «yan».",
+   "noteEn": "Yaa with fathatan is read \"yan\", the short vowel plus an n sound.",
+   "say": "yan",
+   "glyph": "يًا",
+   "nameAr": "ياء بتنوين فتح",
+   "translit": "yan",
+   "check": {
+    "kind": "reading",
+    "answer": "yan",
+    "distractors": [
+     "yin",
+     "yun",
+     "ya"
+    ]
+   },
+   "id": "u5-l3-c11",
+   "lessonId": "u5-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

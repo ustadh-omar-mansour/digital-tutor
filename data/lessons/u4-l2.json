@@ -1,0 +1,271 @@
+{
+ "lesson": {
+  "id": "u4-l2",
+  "unitId": "u4",
+  "order": 2,
+  "labelAr": "السكون بعد الكسرة",
+  "labelEn": "Sukoon after kasra",
+  "descAr": "نقرأ حرفا ساكنا بعد حرف مكسور.",
+  "descEn": "Read a silent letter after a letter with a kasra.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "إِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "خْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "ألف مكسورة ثم خاء عليها سكون، تُقرأ «ikh» دفعة واحدة.",
+   "noteEn": "Alif with a kasra and then Khaa with a sukoon are read together as \"ikh\".",
+   "say": "ikh",
+   "glyph": "إِخْ",
+   "nameAr": "ألف مكسورة ثم خاء ساكنة",
+   "translit": "ikh",
+   "check": {
+    "kind": "reading",
+    "answer": "ikh",
+    "distractors": [
+     "akh",
+     "ukh",
+     "i"
+    ]
+   },
+   "id": "u4-l2-c01",
+   "lessonId": "u4-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "باء مكسورة ثم سين عليها سكون، تُقرأ «bis» دفعة واحدة.",
+   "noteEn": "Ba with a kasra and then Seen with a sukoon are read together as \"bis\".",
+   "say": "bis",
+   "glyph": "بِسْ",
+   "nameAr": "باء مكسورة ثم سين ساكنة",
+   "translit": "bis",
+   "check": {
+    "kind": "reading",
+    "answer": "bis",
+    "distractors": [
+     "bas",
+     "bus",
+     "bi"
+    ]
+   },
+   "id": "u4-l2-c02",
+   "lessonId": "u4-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ثِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "ثاء مكسورة ثم راء عليها سكون، تُقرأ «thir» دفعة واحدة.",
+   "noteEn": "Tha with a kasra and then Raa with a sukoon are read together as \"thir\".",
+   "say": "thir",
+   "glyph": "ثِرْ",
+   "nameAr": "ثاء مكسورة ثم راء ساكنة",
+   "translit": "thir",
+   "check": {
+    "kind": "reading",
+    "answer": "thir",
+    "distractors": [
+     "thar",
+     "thur",
+     "thi"
+    ]
+   },
+   "id": "u4-l2-c03",
+   "lessonId": "u4-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "جيم مكسورة ثم لام عليها سكون، تُقرأ «jil» دفعة واحدة.",
+   "noteEn": "Jeem with a kasra and then Laam with a sukoon are read together as \"jil\".",
+   "say": "jil",
+   "glyph": "جِلْ",
+   "nameAr": "جيم مكسورة ثم لام ساكنة",
+   "translit": "jil",
+   "check": {
+    "kind": "reading",
+    "answer": "jil",
+    "distractors": [
+     "jal",
+     "jul",
+     "ji"
+    ]
+   },
+   "id": "u4-l2-c04",
+   "lessonId": "u4-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "حِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حاء مكسورة ثم فاء عليها سكون، تُقرأ «ḥif» دفعة واحدة.",
+   "noteEn": "Ḥaa with a kasra and then Faa with a sukoon are read together as \"ḥif\".",
+   "say": "ḥif",
+   "glyph": "حِفْ",
+   "nameAr": "حاء مكسورة ثم فاء ساكنة",
+   "translit": "ḥif",
+   "check": {
+    "kind": "reading",
+    "answer": "ḥif",
+    "distractors": [
+     "ḥaf",
+     "ḥuf",
+     "ḥi"
+    ]
+   },
+   "id": "u4-l2-c05",
+   "lessonId": "u4-l2",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "شِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "شين مكسورة ثم باء عليها سكون، تُقرأ «shib» دفعة واحدة.",
+   "noteEn": "Sheen with a kasra and then Ba with a sukoon are read together as \"shib\".",
+   "say": "shib",
+   "glyph": "شِبْ",
+   "nameAr": "شين مكسورة ثم باء ساكنة",
+   "translit": "shib",
+   "check": {
+    "kind": "reading",
+    "answer": "shib",
+    "distractors": [
+     "shab",
+     "shub",
+     "shi"
+    ]
+   },
+   "id": "u4-l2-c06",
+   "lessonId": "u4-l2",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "قاف مكسورة ثم دال عليها سكون، تُقرأ «qid» دفعة واحدة.",
+   "noteEn": "Qaaf with a kasra and then Daal with a sukoon are read together as \"qid\".",
+   "say": "qid",
+   "glyph": "قِدْ",
+   "nameAr": "قاف مكسورة ثم دال ساكنة",
+   "translit": "qid",
+   "check": {
+    "kind": "reading",
+    "answer": "qid",
+    "distractors": [
+     "qad",
+     "qud",
+     "qi"
+    ]
+   },
+   "id": "u4-l2-c07",
+   "lessonId": "u4-l2",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "ميم مكسورة ثم نون عليها سكون، تُقرأ «min» دفعة واحدة.",
+   "noteEn": "Meem with a kasra and then Noon with a sukoon are read together as \"min\".",
+   "say": "min",
+   "glyph": "مِنْ",
+   "nameAr": "ميم مكسورة ثم نون ساكنة",
+   "translit": "min",
+   "check": {
+    "kind": "reading",
+    "answer": "min",
+    "distractors": [
+     "man",
+     "mun",
+     "mi"
+    ]
+   },
+   "id": "u4-l2-c08",
+   "lessonId": "u4-l2",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

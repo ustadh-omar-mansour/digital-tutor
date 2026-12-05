@@ -147,6 +147,714 @@
      "file": "data/lessons/u1-l11.json"
     }
    ]
+  },
+  {
+   "id": "u2",
+   "order": 2,
+   "titleAr": "الكسرة",
+   "titleEn": "Kasra",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u2-l1",
+     "unitId": "u2",
+     "order": 1,
+     "labelAr": "الكسرة 1: من الألف إلى الذال",
+     "labelEn": "Kasra 1: Alif to Dhaal",
+     "descAr": "الكسرة خط صغير مائل تحت الحرف يعطيه صوت «ِ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The kasra is a small slanted line below a letter that gives it a short \"i\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 9,
+     "file": "data/lessons/u2-l1.json"
+    },
+    {
+     "id": "u2-l2",
+     "unitId": "u2",
+     "order": 2,
+     "labelAr": "الكسرة 2: من الراء إلى الظاء",
+     "labelEn": "Kasra 2: Raa to Zaa",
+     "descAr": "الكسرة خط صغير مائل تحت الحرف يعطيه صوت «ِ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The kasra is a small slanted line below a letter that gives it a short \"i\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u2-l2.json"
+    },
+    {
+     "id": "u2-l3",
+     "unitId": "u2",
+     "order": 3,
+     "labelAr": "الكسرة 3: من العين إلى الياء",
+     "labelEn": "Kasra 3: ʿAyn to Yaa",
+     "descAr": "الكسرة خط صغير مائل تحت الحرف يعطيه صوت «ِ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The kasra is a small slanted line below a letter that gives it a short \"i\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u2-l3.json"
+    },
+    {
+     "id": "u2-l4",
+     "unitId": "u2",
+     "order": 4,
+     "labelAr": "الفتحة أم الكسرة",
+     "labelEn": "Fatha or kasra",
+     "descAr": "نفرّق بين الفتحة والكسرة في الحروف نفسها.",
+     "descEn": "Tell the fatha from the kasra on the same letters.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u2-l4.json"
+    },
+    {
+     "id": "u2-l5",
+     "unitId": "u2",
+     "order": 5,
+     "labelAr": "كلمات بالكسرة",
+     "labelEn": "Words with kasra",
+     "descAr": "نقرأ كلمات من ثلاثة مقاطع في وسطها كسرة.",
+     "descEn": "Read three-syllable words with a kasra in the middle.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u2-l5.json"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "order": 3,
+   "titleAr": "الضمة",
+   "titleEn": "Damma",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u3-l1",
+     "unitId": "u3",
+     "order": 1,
+     "labelAr": "الضمة 1: من الألف إلى الذال",
+     "labelEn": "Damma 1: Alif to Dhaal",
+     "descAr": "الضمة واو صغيرة فوق الحرف تعطيه صوت «ُ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The damma is a small waaw-like mark above a letter that gives it a short \"u\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 9,
+     "file": "data/lessons/u3-l1.json"
+    },
+    {
+     "id": "u3-l2",
+     "unitId": "u3",
+     "order": 2,
+     "labelAr": "الضمة 2: من الراء إلى الظاء",
+     "labelEn": "Damma 2: Raa to Zaa",
+     "descAr": "الضمة واو صغيرة فوق الحرف تعطيه صوت «ُ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The damma is a small waaw-like mark above a letter that gives it a short \"u\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u3-l2.json"
+    },
+    {
+     "id": "u3-l3",
+     "unitId": "u3",
+     "order": 3,
+     "labelAr": "الضمة 3: من العين إلى الياء",
+     "labelEn": "Damma 3: ʿAyn to Yaa",
+     "descAr": "الضمة واو صغيرة فوق الحرف تعطيه صوت «ُ» قصيرا. نقرأ الحروف بها.",
+     "descEn": "The damma is a small waaw-like mark above a letter that gives it a short \"u\" sound. Read the letters with it.",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u3-l3.json"
+    },
+    {
+     "id": "u3-l4",
+     "unitId": "u3",
+     "order": 4,
+     "labelAr": "فتحة وكسرة وضمة",
+     "labelEn": "Fatha, kasra, damma",
+     "descAr": "نفرّق بين الحركات الثلاث على الحروف نفسها.",
+     "descEn": "Tell the three short vowels apart on the same letters.",
+     "status": "draft",
+     "cardCount": 12,
+     "file": "data/lessons/u3-l4.json"
+    },
+    {
+     "id": "u3-l5",
+     "unitId": "u3",
+     "order": 5,
+     "labelAr": "كلمات بالضمة",
+     "labelEn": "Words with damma",
+     "descAr": "نقرأ أفعالا تبدأ بضمة وتتبعها كسرة ثم فتحة.",
+     "descEn": "Read verbs that start with a damma, then a kasra, then a fatha.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u3-l5.json"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "order": 4,
+   "titleAr": "السكون",
+   "titleEn": "Sukoon",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u4-l1",
+     "unitId": "u4",
+     "order": 1,
+     "labelAr": "السكون بعد الفتحة",
+     "labelEn": "Sukoon after fatha",
+     "descAr": "السكون دائرة صغيرة فوق الحرف تعني أنه بلا حركة. نقرأه مع الحرف الذي قبله.",
+     "descEn": "The sukoon is a small circle above a letter. It means no vowel, so the letter joins the sound before it.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u4-l1.json"
+    },
+    {
+     "id": "u4-l2",
+     "unitId": "u4",
+     "order": 2,
+     "labelAr": "السكون بعد الكسرة",
+     "labelEn": "Sukoon after kasra",
+     "descAr": "نقرأ حرفا ساكنا بعد حرف مكسور.",
+     "descEn": "Read a silent letter after a letter with a kasra.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u4-l2.json"
+    },
+    {
+     "id": "u4-l3",
+     "unitId": "u4",
+     "order": 3,
+     "labelAr": "السكون بعد الضمة",
+     "labelEn": "Sukoon after damma",
+     "descAr": "نقرأ حرفا ساكنا بعد حرف مضموم.",
+     "descEn": "Read a silent letter after a letter with a damma.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u4-l3.json"
+    },
+    {
+     "id": "u4-l4",
+     "unitId": "u4",
+     "order": 4,
+     "labelAr": "كلمات فيها سكون",
+     "labelEn": "Words with sukoon",
+     "descAr": "نقرأ كلمات تنتهي بحرف ساكن.",
+     "descEn": "Read words that end on a letter with a sukoon.",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u4-l4.json"
+    },
+    {
+     "id": "u4-l5",
+     "unitId": "u4",
+     "order": 5,
+     "labelAr": "السكون في وسط الكلمة",
+     "labelEn": "Sukoon inside words",
+     "descAr": "نقرأ أفعالا فيها سكون في الوسط.",
+     "descEn": "Read verbs with a sukoon in the middle.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u4-l5.json"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "order": 5,
+   "titleAr": "تنوين الفتح",
+   "titleEn": "Fathatan",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u5-l1",
+     "unitId": "u5",
+     "order": 1,
+     "labelAr": "تنوين الفتح 1: من الباء إلى الذال",
+     "labelEn": "Fathatan 1: Ba to Dhaal",
+     "descAr": "تنوين الفتح فتحتان فوق الحرف الأخير، ويُكتب بعده ألف غالبا. نقرأه «an».",
+     "descEn": "Fathatan is two fathas on the last letter, usually with an alif after it. It is read \"an\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u5-l1.json"
+    },
+    {
+     "id": "u5-l2",
+     "unitId": "u5",
+     "order": 2,
+     "labelAr": "تنوين الفتح 2: من الراء إلى الظاء",
+     "labelEn": "Fathatan 2: Raa to Zaa",
+     "descAr": "تنوين الفتح فتحتان فوق الحرف الأخير، ويُكتب بعده ألف غالبا. نقرأه «an».",
+     "descEn": "Fathatan is two fathas on the last letter, usually with an alif after it. It is read \"an\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u5-l2.json"
+    },
+    {
+     "id": "u5-l3",
+     "unitId": "u5",
+     "order": 3,
+     "labelAr": "تنوين الفتح 3: من العين إلى الياء",
+     "labelEn": "Fathatan 3: ʿAyn to Yaa",
+     "descAr": "تنوين الفتح فتحتان فوق الحرف الأخير، ويُكتب بعده ألف غالبا. نقرأه «an».",
+     "descEn": "Fathatan is two fathas on the last letter, usually with an alif after it. It is read \"an\".",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u5-l3.json"
+    },
+    {
+     "id": "u5-l4",
+     "unitId": "u5",
+     "order": 4,
+     "labelAr": "كلمات بـتنوين الفتح",
+     "labelEn": "Words with fathatan",
+     "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+     "descEn": "Read nouns with tanween, built from words in earlier units.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u5-l4.json"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "order": 6,
+   "titleAr": "تنوين الكسر",
+   "titleEn": "Kasratan",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u6-l1",
+     "unitId": "u6",
+     "order": 1,
+     "labelAr": "تنوين الكسر 1: من الباء إلى الذال",
+     "labelEn": "Kasratan 1: Ba to Dhaal",
+     "descAr": "تنوين الكسر كسرتان تحت الحرف الأخير. نقرأه «in».",
+     "descEn": "Kasratan is two kasras under the last letter. It is read \"in\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u6-l1.json"
+    },
+    {
+     "id": "u6-l2",
+     "unitId": "u6",
+     "order": 2,
+     "labelAr": "تنوين الكسر 2: من الراء إلى الظاء",
+     "labelEn": "Kasratan 2: Raa to Zaa",
+     "descAr": "تنوين الكسر كسرتان تحت الحرف الأخير. نقرأه «in».",
+     "descEn": "Kasratan is two kasras under the last letter. It is read \"in\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u6-l2.json"
+    },
+    {
+     "id": "u6-l3",
+     "unitId": "u6",
+     "order": 3,
+     "labelAr": "تنوين الكسر 3: من العين إلى الياء",
+     "labelEn": "Kasratan 3: ʿAyn to Yaa",
+     "descAr": "تنوين الكسر كسرتان تحت الحرف الأخير. نقرأه «in».",
+     "descEn": "Kasratan is two kasras under the last letter. It is read \"in\".",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u6-l3.json"
+    },
+    {
+     "id": "u6-l4",
+     "unitId": "u6",
+     "order": 4,
+     "labelAr": "كلمات بـتنوين الكسر",
+     "labelEn": "Words with kasratan",
+     "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+     "descEn": "Read nouns with tanween, built from words in earlier units.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u6-l4.json"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "order": 7,
+   "titleAr": "تنوين الضم",
+   "titleEn": "Dammatan",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u7-l1",
+     "unitId": "u7",
+     "order": 1,
+     "labelAr": "تنوين الضم 1: من الباء إلى الذال",
+     "labelEn": "Dammatan 1: Ba to Dhaal",
+     "descAr": "تنوين الضم ضمتان فوق الحرف الأخير. نقرأه «un».",
+     "descEn": "Dammatan is two dammas above the last letter. It is read \"un\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u7-l1.json"
+    },
+    {
+     "id": "u7-l2",
+     "unitId": "u7",
+     "order": 2,
+     "labelAr": "تنوين الضم 2: من الراء إلى الظاء",
+     "labelEn": "Dammatan 2: Raa to Zaa",
+     "descAr": "تنوين الضم ضمتان فوق الحرف الأخير. نقرأه «un».",
+     "descEn": "Dammatan is two dammas above the last letter. It is read \"un\".",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u7-l2.json"
+    },
+    {
+     "id": "u7-l3",
+     "unitId": "u7",
+     "order": 3,
+     "labelAr": "تنوين الضم 3: من العين إلى الياء",
+     "labelEn": "Dammatan 3: ʿAyn to Yaa",
+     "descAr": "تنوين الضم ضمتان فوق الحرف الأخير. نقرأه «un».",
+     "descEn": "Dammatan is two dammas above the last letter. It is read \"un\".",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u7-l3.json"
+    },
+    {
+     "id": "u7-l4",
+     "unitId": "u7",
+     "order": 4,
+     "labelAr": "كلمات بـتنوين الضم",
+     "labelEn": "Words with dammatan",
+     "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+     "descEn": "Read nouns with tanween, built from words in earlier units.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u7-l4.json"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "order": 8,
+   "titleAr": "المد",
+   "titleEn": "Madd",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u8-l1",
+     "unitId": "u8",
+     "order": 1,
+     "labelAr": "المد بـالألف",
+     "labelEn": "Madd with Alif",
+     "descAr": "بعد الفتحة تأتي ألف فنمدّ الصوت حركتين.",
+     "descEn": "After a fatha comes an alif, so hold the sound for two counts.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u8-l1.json"
+    },
+    {
+     "id": "u8-l2",
+     "unitId": "u8",
+     "order": 2,
+     "labelAr": "المد بـالياء",
+     "labelEn": "Madd with Yaa",
+     "descAr": "بعد الكسرة تأتي ياء ساكنة فنمدّ الصوت حركتين.",
+     "descEn": "After a kasra comes a silent yaa, so hold the sound for two counts.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u8-l2.json"
+    },
+    {
+     "id": "u8-l3",
+     "unitId": "u8",
+     "order": 3,
+     "labelAr": "المد بـالواو",
+     "labelEn": "Madd with Waaw",
+     "descAr": "بعد الضمة تأتي واو ساكنة فنمدّ الصوت حركتين.",
+     "descEn": "After a damma comes a silent waaw, so hold the sound for two counts.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u8-l3.json"
+    },
+    {
+     "id": "u8-l4",
+     "unitId": "u8",
+     "order": 4,
+     "labelAr": "المدود الثلاثة معا",
+     "labelEn": "The three madd letters together",
+     "descAr": "نفرّق بين المد بالألف والياء والواو.",
+     "descEn": "Tell the alif, yaa and waaw madd apart.",
+     "status": "draft",
+     "cardCount": 12,
+     "file": "data/lessons/u8-l4.json"
+    },
+    {
+     "id": "u8-l5",
+     "unitId": "u8",
+     "order": 5,
+     "labelAr": "كلمات فيها مد",
+     "labelEn": "Words with madd",
+     "descAr": "نقرأ كلمات فيها حرف مد.",
+     "descEn": "Read words that contain a madd letter.",
+     "status": "draft",
+     "cardCount": 12,
+     "file": "data/lessons/u8-l5.json"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "order": 9,
+   "titleAr": "الشدة",
+   "titleEn": "Shadda",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u9-l1",
+     "unitId": "u9",
+     "order": 1,
+     "labelAr": "الشدة مع الفتحة",
+     "labelEn": "Shadda with fatha",
+     "descAr": "الشدة علامة صغيرة تشبه رأس سين فوق الحرف، وتعني أن الحرف مكرر.",
+     "descEn": "The shadda is a small mark above a letter that means the letter is doubled.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u9-l1.json"
+    },
+    {
+     "id": "u9-l2",
+     "unitId": "u9",
+     "order": 2,
+     "labelAr": "الشدة مع الكسرة",
+     "labelEn": "Shadda with kasra",
+     "descAr": "الشدة علامة صغيرة تشبه رأس سين فوق الحرف، وتعني أن الحرف مكرر.",
+     "descEn": "The shadda is a small mark above a letter that means the letter is doubled.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u9-l2.json"
+    },
+    {
+     "id": "u9-l3",
+     "unitId": "u9",
+     "order": 3,
+     "labelAr": "الشدة مع الضمة",
+     "labelEn": "Shadda with damma",
+     "descAr": "الشدة علامة صغيرة تشبه رأس سين فوق الحرف، وتعني أن الحرف مكرر.",
+     "descEn": "The shadda is a small mark above a letter that means the letter is doubled.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u9-l3.json"
+    },
+    {
+     "id": "u9-l4",
+     "unitId": "u9",
+     "order": 4,
+     "labelAr": "كلمات تنتهي بشدة",
+     "labelEn": "Words ending in shadda",
+     "descAr": "نقرأ كلمات تنتهي بحرف مشدد.",
+     "descEn": "Read words that end in a doubled letter.",
+     "status": "draft",
+     "cardCount": 12,
+     "file": "data/lessons/u9-l4.json"
+    },
+    {
+     "id": "u9-l5",
+     "unitId": "u9",
+     "order": 5,
+     "labelAr": "الشدة في وسط الكلمة",
+     "labelEn": "Shadda inside words",
+     "descAr": "نقرأ كلمات فيها حرف مشدد في الوسط.",
+     "descEn": "Read words with a doubled letter in the middle.",
+     "status": "draft",
+     "cardCount": 9,
+     "file": "data/lessons/u9-l5.json"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "order": 10,
+   "titleAr": "الغنة",
+   "titleEn": "Ghunna",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u10-l1",
+     "unitId": "u10",
+     "order": 1,
+     "labelAr": "النون والميم المشددتان",
+     "labelEn": "Doubled Noon and Meem",
+     "descAr": "عند النون أو الميم المشددة نسمع غنة مدتها حركتان.",
+     "descEn": "On a doubled Noon or Meem we hear ghunna, a nasal sound held for two counts.",
+     "status": "draft",
+     "cardCount": 6,
+     "file": "data/lessons/u10-l1.json"
+    },
+    {
+     "id": "u10-l2",
+     "unitId": "u10",
+     "order": 2,
+     "labelAr": "كلمات فيها غنة",
+     "labelEn": "Words with ghunna",
+     "descAr": "نقرأ كلمات فيها نون أو ميم مشددة.",
+     "descEn": "Read words with a doubled Noon or Meem.",
+     "status": "draft",
+     "cardCount": 6,
+     "file": "data/lessons/u10-l2.json"
+    },
+    {
+     "id": "u10-l3",
+     "unitId": "u10",
+     "order": 3,
+     "labelAr": "غنة في القرآن",
+     "labelEn": "Ghunna in the Quran",
+     "descAr": "نجد الغنة في كلمات من سورة البقرة. كل كلمة هنا منقولة من المصحف.",
+     "descEn": "Find the ghunna in words from Surat al-Baqarah. Every word here is copied from the mushaf.",
+     "status": "draft",
+     "cardCount": 4,
+     "file": "data/lessons/u10-l3.json"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "order": 11,
+   "titleAr": "القلقلة",
+   "titleEn": "Qalqala",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u11-l1",
+     "unitId": "u11",
+     "order": 1,
+     "labelAr": "حروف القلقلة",
+     "labelEn": "The qalqala letters",
+     "descAr": "القلقلة نبرة خفيفة تظهر عند سكون واحد من خمسة حروف: ق ط ب ج د.",
+     "descEn": "Qalqala is a small bounce heard when one of five letters has a sukoon: qaf, ṭaa, ba, jeem, daal.",
+     "status": "draft",
+     "cardCount": 6,
+     "file": "data/lessons/u11-l1.json"
+    },
+    {
+     "id": "u11-l2",
+     "unitId": "u11",
+     "order": 2,
+     "labelAr": "كلمات فيها قلقلة",
+     "labelEn": "Words with qalqala",
+     "descAr": "نقرأ كلمات فيها حرف قلقلة ساكن.",
+     "descEn": "Read words with a still qalqala letter.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u11-l2.json"
+    },
+    {
+     "id": "u11-l3",
+     "unitId": "u11",
+     "order": 3,
+     "labelAr": "قلقلة في القرآن",
+     "labelEn": "Qalqala in the Quran",
+     "descAr": "كل كلمة هنا منقولة من سورة البقرة في المصحف.",
+     "descEn": "Every word here is copied from Surat al-Baqarah in the mushaf.",
+     "status": "draft",
+     "cardCount": 4,
+     "file": "data/lessons/u11-l3.json"
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "order": 12,
+   "titleAr": "أداة التعريف",
+   "titleEn": "The definite article",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u12-l1",
+     "unitId": "u12",
+     "order": 1,
+     "labelAr": "أداة التعريف الْ",
+     "labelEn": "The article Al",
+     "descAr": "نتعرف على «الْ» ونقرؤها مع أول كلمات.",
+     "descEn": "Meet \"al\" and read it with the first words.",
+     "status": "draft",
+     "cardCount": 6,
+     "file": "data/lessons/u12-l1.json"
+    },
+    {
+     "id": "u12-l2",
+     "unitId": "u12",
+     "order": 2,
+     "labelAr": "اللام القمرية",
+     "labelEn": "Moon letters",
+     "descAr": "مع الحروف القمرية تُنطق اللام. نقرأ أمثلة.",
+     "descEn": "With the moon letters the laam is pronounced. Read examples.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u12-l2.json"
+    },
+    {
+     "id": "u12-l3",
+     "unitId": "u12",
+     "order": 3,
+     "labelAr": "اللام الشمسية",
+     "labelEn": "Sun letters",
+     "descAr": "مع الحروف الشمسية لا تُنطق اللام، ويُشدد الحرف الذي بعدها.",
+     "descEn": "With the sun letters the laam is silent and the next letter is doubled.",
+     "status": "draft",
+     "cardCount": 11,
+     "file": "data/lessons/u12-l3.json"
+    },
+    {
+     "id": "u12-l4",
+     "unitId": "u12",
+     "order": 4,
+     "labelAr": "الْ في الفاتحة",
+     "labelEn": "Al in Al-Fatiha",
+     "descAr": "كل كلمة هنا منقولة من سورة الفاتحة في المصحف.",
+     "descEn": "Every word here is copied from Surat al-Fatiha in the mushaf.",
+     "status": "draft",
+     "cardCount": 8,
+     "file": "data/lessons/u12-l4.json"
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "order": 13,
+   "titleAr": "الوقف والابتداء",
+   "titleEn": "Stopping and starting",
+   "bookId": "b1",
+   "lessons": [
+    {
+     "id": "u13-l1",
+     "unitId": "u13",
+     "order": 1,
+     "labelAr": "الوقوف على آخر الكلمة",
+     "labelEn": "Stopping on the last letter",
+     "descAr": "عند الوقوف تسقط الحركة الأخيرة وتصير ساكنة، وتنوين الفتح يصير ألفا ممدودة.",
+     "descEn": "When you stop, the last short vowel drops and becomes silent. Fathatan turns into a long aa.",
+     "status": "draft",
+     "cardCount": 10,
+     "file": "data/lessons/u13-l1.json"
+    },
+    {
+     "id": "u13-l2",
+     "unitId": "u13",
+     "order": 2,
+     "labelAr": "علامات الوقف",
+     "labelEn": "Stop signs",
+     "descAr": "نتعرف على علامات الوقف الصغيرة فوق الكلمات في المصحف.",
+     "descEn": "Learn the small stop signs written above words in the mushaf.",
+     "status": "draft",
+     "cardCount": 5,
+     "file": "data/lessons/u13-l2.json"
+    },
+    {
+     "id": "u13-l3",
+     "unitId": "u13",
+     "order": 3,
+     "labelAr": "البدء بهمزة الوصل",
+     "labelEn": "Starting with the joining alif",
+     "descAr": "همزة الوصل تُنطق في بداية الكلام وتسقط في الوصل.",
+     "descEn": "The joining alif is pronounced at the start and dropped when you join to the word before.",
+     "status": "draft",
+     "cardCount": 6,
+     "file": "data/lessons/u13-l3.json"
+    }
+   ]
   }
  ],
  "letters": {
@@ -317,6 +1025,78 @@
    "ar": "ياء",
    "en": "Yaa",
    "say": "ya"
+  }
+ },
+ "marks": {
+  "fatha": {
+   "g": "َ",
+   "ar": "فتحة",
+   "en": "Fatha"
+  },
+  "kasra": {
+   "g": "ِ",
+   "ar": "كسرة",
+   "en": "Kasra"
+  },
+  "damma": {
+   "g": "ُ",
+   "ar": "ضمة",
+   "en": "Damma"
+  },
+  "sukoon": {
+   "g": "ْ",
+   "ar": "سكون",
+   "en": "Sukoon"
+  },
+  "shadda": {
+   "g": "ّ",
+   "ar": "شدة",
+   "en": "Shadda"
+  }
+ },
+ "rules": {
+  "lunar": {
+   "ar": "لام قمرية",
+   "en": "Moon letter"
+  },
+  "solar": {
+   "ar": "لام شمسية",
+   "en": "Sun letter"
+  },
+  "ghunna": {
+   "ar": "غنة",
+   "en": "Ghunna"
+  },
+  "qalqala": {
+   "ar": "قلقلة",
+   "en": "Qalqala"
+  }
+ },
+ "signs": {
+  "must-stop": {
+   "g": "ـۘ",
+   "ar": "م",
+   "en": "stop is required"
+  },
+  "do-not-stop": {
+   "g": "ـۙ",
+   "ar": "لا",
+   "en": "do not stop"
+  },
+  "may-stop": {
+   "g": "ـۚ",
+   "ar": "ج",
+   "en": "stop or continue, both allowed"
+  },
+  "continue-better": {
+   "g": "ـۖ",
+   "ar": "صلى",
+   "en": "continuing is better than stopping"
+  },
+  "stop-better": {
+   "g": "ـۗ",
+   "ar": "قلى",
+   "en": "stopping is better than continuing"
   }
  }
 }

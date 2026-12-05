@@ -1,0 +1,351 @@
+{
+ "lesson": {
+  "id": "u4-l5",
+  "unitId": "u4",
+  "order": 5,
+  "labelAr": "السكون في وسط الكلمة",
+  "labelEn": "Sukoon inside words",
+  "descAr": "نقرأ أفعالا فيها سكون في الوسط.",
+  "descEn": "Read verbs with a sukoon in the middle.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "ذْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "هَ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yadh-habu» ومعناها: يمضي إلى مكان.",
+   "noteEn": "Read \"yadh-habu\", which means \"he goes\".",
+   "say": "yadhhabu",
+   "glyph": "يَذْهَبُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yadh-habu",
+   "meaningEn": "he goes",
+   "meaningAr": "يمضي إلى مكان",
+   "check": {
+    "kind": "meaning",
+    "answer": "he goes",
+    "distractors": [
+     "he studies",
+     "he opens",
+     "he hears"
+    ]
+   },
+   "id": "u4-l5-c01",
+   "lessonId": "u4-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "كْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "تُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yak-tubu» ومعناها: يخط بالقلم.",
+   "noteEn": "Read \"yak-tubu\", which means \"he writes\".",
+   "say": "yaktubu",
+   "glyph": "يَكْتُبُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yak-tubu",
+   "meaningEn": "he writes",
+   "meaningAr": "يخط بالقلم",
+   "check": {
+    "kind": "first",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u4-l5-c02",
+   "lessonId": "u4-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "سُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yad-rusu» ومعناها: يتعلم.",
+   "noteEn": "Read \"yad-rusu\", which means \"he studies\".",
+   "say": "yadrusu",
+   "glyph": "يَدْرُسُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yad-rusu",
+   "meaningEn": "he studies",
+   "meaningAr": "يتعلم",
+   "check": {
+    "kind": "meaning",
+    "answer": "he studies",
+    "distractors": [
+     "he hears",
+     "he looks",
+     "he goes out"
+    ]
+   },
+   "id": "u4-l5-c03",
+   "lessonId": "u4-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "تَ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "حُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yaf-taḥu» ومعناها: يفتح الباب.",
+   "noteEn": "Read \"yaf-taḥu\", which means \"he opens\".",
+   "say": "yaftaḥu",
+   "glyph": "يَفْتَحُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yaf-taḥu",
+   "meaningEn": "he opens",
+   "meaningAr": "يفتح الباب",
+   "check": {
+    "kind": "first",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u4-l5-c04",
+   "lessonId": "u4-l5",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "عُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yas-maʿu» ومعناها: يصغي.",
+   "noteEn": "Read \"yas-maʿu\", which means \"he hears\".",
+   "say": "yasmaʿu",
+   "glyph": "يَسْمَعُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yas-maʿu",
+   "meaningEn": "he hears",
+   "meaningAr": "يصغي",
+   "check": {
+    "kind": "meaning",
+    "answer": "he hears",
+    "distractors": [
+     "he goes out",
+     "he enters",
+     "the book"
+    ]
+   },
+   "id": "u4-l5-c05",
+   "lessonId": "u4-l5",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ظُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yan-ẓuru» ومعناها: يرى بعينه.",
+   "noteEn": "Read \"yan-ẓuru\", which means \"he looks\".",
+   "say": "yanẓuru",
+   "glyph": "يَنْظُرُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yan-ẓuru",
+   "meaningEn": "he looks",
+   "meaningAr": "يرى بعينه",
+   "check": {
+    "kind": "first",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u4-l5-c06",
+   "lessonId": "u4-l5",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "خْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "جُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yakh-ruju» ومعناها: يغادر المكان.",
+   "noteEn": "Read \"yakh-ruju\", which means \"he goes out\".",
+   "say": "yakhruju",
+   "glyph": "يَخْرُجُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yakh-ruju",
+   "meaningEn": "he goes out",
+   "meaningAr": "يغادر المكان",
+   "check": {
+    "kind": "meaning",
+    "answer": "he goes out",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u4-l5-c07",
+   "lessonId": "u4-l5",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "خُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "لُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yad-khulu» ومعناها: يدخل إلى مكان.",
+   "noteEn": "Read \"yad-khulu\", which means \"he enters\".",
+   "say": "yadkhulu",
+   "glyph": "يَدْخُلُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yad-khulu",
+   "meaningEn": "he enters",
+   "meaningAr": "يدخل إلى مكان",
+   "check": {
+    "kind": "first",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u4-l5-c08",
+   "lessonId": "u4-l5",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

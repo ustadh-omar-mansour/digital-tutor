@@ -1,0 +1,339 @@
+{
+ "lesson": {
+  "id": "u11-l2",
+  "unitId": "u11",
+  "order": 2,
+  "labelAr": "كلمات فيها قلقلة",
+  "labelEn": "Words with qalqala",
+  "descAr": "نقرأ كلمات فيها حرف قلقلة ساكن.",
+  "descEn": "Read words with a still qalqala letter.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لِ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "سُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yaj-lisu» ومعناها: يقعد. القلقلة على جيم الساكنة.",
+   "noteEn": "Read \"yaj-lisu\", which means \"he sits\". The qalqala is on the Jeem with a sukoon.",
+   "say": "yajlisu",
+   "glyph": "يَجْلِسُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yaj-lisu",
+   "meaningEn": "he sits",
+   "meaningAr": "يقعد",
+   "check": {
+    "kind": "meaning",
+    "answer": "he sits",
+    "distractors": [
+     "he searches",
+     "he studies",
+     "he jumps"
+    ]
+   },
+   "id": "u11-l2-c01",
+   "lessonId": "u11-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "طْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "خُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yaṭ-bukhu» ومعناها: يُعدّ الطعام. القلقلة على طاء الساكنة.",
+   "noteEn": "Read \"yaṭ-bukhu\", which means \"he cooks\". The qalqala is on the Ṭaa with a sukoon.",
+   "say": "yaṭbukhu",
+   "glyph": "يَطْبُخُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yaṭ-bukhu",
+   "meaningEn": "he cooks",
+   "meaningAr": "يُعدّ الطعام",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "ta2",
+    "distractors": [
+     "dha2",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u11-l2-c02",
+   "lessonId": "u11-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "حَ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "ثُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yab-ḥathu» ومعناها: يفتّش. القلقلة على باء الساكنة.",
+   "noteEn": "Read \"yab-ḥathu\", which means \"he searches\". The qalqala is on the Ba with a sukoon.",
+   "say": "yabḥathu",
+   "glyph": "يَبْحَثُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yab-ḥathu",
+   "meaningEn": "he searches",
+   "meaningAr": "يفتّش",
+   "check": {
+    "kind": "meaning",
+    "answer": "he searches",
+    "distractors": [
+     "he jumps",
+     "creation",
+     "cutting"
+    ]
+   },
+   "id": "u11-l2-c03",
+   "lessonId": "u11-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "سُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yad-rusu» ومعناها: يتعلم. القلقلة على دال الساكنة.",
+   "noteEn": "Read \"yad-rusu\", which means \"he studies\". The qalqala is on the Daal with a sukoon.",
+   "say": "yadrusu",
+   "glyph": "يَدْرُسُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yad-rusu",
+   "meaningEn": "he studies",
+   "meaningAr": "يتعلم",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u11-l2-c04",
+   "lessonId": "u11-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "قْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "فِ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "زُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «yaq-fizu» ومعناها: يثب. القلقلة على قاف الساكنة.",
+   "noteEn": "Read \"yaq-fizu\", which means \"he jumps\". The qalqala is on the Qaaf with a sukoon.",
+   "say": "yaqfizu",
+   "glyph": "يَقْفِزُ",
+   "nameAr": "فعل مضارع",
+   "translit": "yaq-fizu",
+   "meaningEn": "he jumps",
+   "meaningAr": "يثب",
+   "check": {
+    "kind": "meaning",
+    "answer": "he jumps",
+    "distractors": [
+     "cutting",
+     "full moon",
+     "the book"
+    ]
+   },
+   "id": "u11-l2-c05",
+   "lessonId": "u11-l2",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "قْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «khalq» ومعناها: إيجاد الشيء. القلقلة على قاف الساكنة.",
+   "noteEn": "Read \"khalq\", which means \"creation\". The qalqala is on the Qaaf with a sukoon.",
+   "say": "khalq",
+   "glyph": "خَلْقْ",
+   "nameAr": "اسم",
+   "translit": "khalq",
+   "meaningEn": "creation",
+   "meaningAr": "إيجاد الشيء",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u11-l2-c06",
+   "lessonId": "u11-l2",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "طْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "عْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qaṭʿ» ومعناها: فصل الشيء. القلقلة على طاء الساكنة.",
+   "noteEn": "Read \"qaṭʿ\", which means \"cutting\". The qalqala is on the Ṭaa with a sukoon.",
+   "say": "qaṭʿ",
+   "glyph": "قَطْعْ",
+   "nameAr": "اسم",
+   "translit": "qaṭʿ",
+   "meaningEn": "cutting",
+   "meaningAr": "فصل الشيء",
+   "check": {
+    "kind": "meaning",
+    "answer": "cutting",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u11-l2-c07",
+   "lessonId": "u11-l2",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «badr» ومعناها: قمر ليلة الرابع عشر. القلقلة على دال الساكنة.",
+   "noteEn": "Read \"badr\", which means \"full moon\". The qalqala is on the Daal with a sukoon.",
+   "say": "badr",
+   "glyph": "بَدْرْ",
+   "nameAr": "اسم",
+   "translit": "badr",
+   "meaningEn": "full moon",
+   "meaningAr": "قمر ليلة الرابع عشر",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u11-l2-c08",
+   "lessonId": "u11-l2",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

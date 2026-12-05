@@ -1,0 +1,395 @@
+{
+ "lesson": {
+  "id": "u2-l5",
+  "unitId": "u2",
+  "order": 5,
+  "labelAr": "كلمات بالكسرة",
+  "labelEn": "Words with kasra",
+  "descAr": "نقرأ كلمات من ثلاثة مقاطع في وسطها كسرة.",
+  "descEn": "Read three-syllable words with a kasra in the middle.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥasiba» ومعناها: ظنّ.",
+   "noteEn": "Read \"ḥasiba\", which means \"he thought\".",
+   "say": "ḥasiba",
+   "glyph": "حَسِبَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "ḥasiba",
+   "meaningEn": "he thought",
+   "meaningAr": "ظنّ",
+   "check": {
+    "kind": "meaning",
+    "answer": "he thought",
+    "distractors": [
+     "he knew",
+     "he drank",
+     "he understood"
+    ]
+   },
+   "id": "u2-l5-c01",
+   "lessonId": "u2-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "عَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «samiʿa» ومعناها: أصغى بأذنه.",
+   "noteEn": "Read \"samiʿa\", which means \"he heard\".",
+   "say": "samiʿa",
+   "glyph": "سَمِعَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "samiʿa",
+   "meaningEn": "he heard",
+   "meaningAr": "أصغى بأذنه",
+   "check": {
+    "kind": "first",
+    "answer": "sin",
+    "distractors": [
+     "shin",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u2-l5-c02",
+   "lessonId": "u2-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿalima» ومعناها: عرف.",
+   "noteEn": "Read \"ʿalima\", which means \"he knew\".",
+   "say": "ʿalima",
+   "glyph": "عَلِمَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "ʿalima",
+   "meaningEn": "he knew",
+   "meaningAr": "عرف",
+   "check": {
+    "kind": "meaning",
+    "answer": "he knew",
+    "distractors": [
+     "he understood",
+     "he forgot",
+     "he was pleased"
+    ]
+   },
+   "id": "u2-l5-c03",
+   "lessonId": "u2-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «shariba» ومعناها: تناول شرابا.",
+   "noteEn": "Read \"shariba\", which means \"he drank\".",
+   "say": "shariba",
+   "glyph": "شَرِبَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "shariba",
+   "meaningEn": "he drank",
+   "meaningAr": "تناول شرابا",
+   "check": {
+    "kind": "first",
+    "answer": "shin",
+    "distractors": [
+     "sin",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u2-l5-c04",
+   "lessonId": "u2-l5",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fahima» ومعناها: أدرك المعنى.",
+   "noteEn": "Read \"fahima\", which means \"he understood\".",
+   "say": "fahima",
+   "glyph": "فَهِمَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "fahima",
+   "meaningEn": "he understood",
+   "meaningAr": "أدرك المعنى",
+   "check": {
+    "kind": "meaning",
+    "answer": "he understood",
+    "distractors": [
+     "he was pleased",
+     "he grew old",
+     "he was sad"
+    ]
+   },
+   "id": "u2-l5-c05",
+   "lessonId": "u2-l5",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "يَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «nasiya» ومعناها: لم يتذكر.",
+   "noteEn": "Read \"nasiya\", which means \"he forgot\".",
+   "say": "nasiya",
+   "glyph": "نَسِيَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "nasiya",
+   "meaningEn": "he forgot",
+   "meaningAr": "لم يتذكر",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u2-l5-c06",
+   "lessonId": "u2-l5",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "رَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "ضِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "يَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «raḍiya» ومعناها: قَبِل وارتاح.",
+   "noteEn": "Read \"raḍiya\", which means \"he was pleased\".",
+   "say": "raḍiya",
+   "glyph": "رَضِيَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "raḍiya",
+   "meaningEn": "he was pleased",
+   "meaningAr": "قَبِل وارتاح",
+   "check": {
+    "kind": "meaning",
+    "answer": "he was pleased",
+    "distractors": [
+     "he was sad",
+     "he played",
+     "the book"
+    ]
+   },
+   "id": "u2-l5-c07",
+   "lessonId": "u2-l5",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kabira» ومعناها: تقدّم في السن.",
+   "noteEn": "Read \"kabira\", which means \"he grew old\".",
+   "say": "kabira",
+   "glyph": "كَبِرَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "kabira",
+   "meaningEn": "he grew old",
+   "meaningAr": "تقدّم في السن",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u2-l5-c08",
+   "lessonId": "u2-l5",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "زِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "نَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥazina» ومعناها: شعر بالحزن.",
+   "noteEn": "Read \"ḥazina\", which means \"he was sad\".",
+   "say": "ḥazina",
+   "glyph": "حَزِنَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "ḥazina",
+   "meaningEn": "he was sad",
+   "meaningAr": "شعر بالحزن",
+   "check": {
+    "kind": "meaning",
+    "answer": "he was sad",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u2-l5-c09",
+   "lessonId": "u2-l5",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "لَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "عِ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «laʿiba» ومعناها: مارس اللعب.",
+   "noteEn": "Read \"laʿiba\", which means \"he played\".",
+   "say": "laʿiba",
+   "glyph": "لَعِبَ",
+   "nameAr": "فعل ماضٍ",
+   "translit": "laʿiba",
+   "meaningEn": "he played",
+   "meaningAr": "مارس اللعب",
+   "check": {
+    "kind": "first",
+    "answer": "lam",
+    "distractors": [
+     "kaf",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u2-l5-c10",
+   "lessonId": "u2-l5",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

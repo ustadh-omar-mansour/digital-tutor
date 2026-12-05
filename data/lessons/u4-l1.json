@@ -1,0 +1,271 @@
+{
+ "lesson": {
+  "id": "u4-l1",
+  "unitId": "u4",
+  "order": 1,
+  "labelAr": "السكون بعد الفتحة",
+  "labelEn": "Sukoon after fatha",
+  "descAr": "السكون دائرة صغيرة فوق الحرف تعني أنه بلا حركة. نقرأه مع الحرف الذي قبله.",
+  "descEn": "The sukoon is a small circle above a letter. It means no vowel, so the letter joins the sound before it.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "أَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "ألف مفتوحة ثم باء عليها سكون، تُقرأ «ab» دفعة واحدة.",
+   "noteEn": "Alif with a fatha and then Ba with a sukoon are read together as \"ab\".",
+   "say": "ab",
+   "glyph": "أَبْ",
+   "nameAr": "ألف مفتوحة ثم باء ساكنة",
+   "translit": "ab",
+   "check": {
+    "kind": "reading",
+    "answer": "ab",
+    "distractors": [
+     "ib",
+     "ub",
+     "a"
+    ]
+   },
+   "id": "u4-l1-c01",
+   "lessonId": "u4-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "تْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "باء مفتوحة ثم تاء عليها سكون، تُقرأ «bat» دفعة واحدة.",
+   "noteEn": "Ba with a fatha and then Ta with a sukoon are read together as \"bat\".",
+   "say": "bat",
+   "glyph": "بَتْ",
+   "nameAr": "باء مفتوحة ثم تاء ساكنة",
+   "translit": "bat",
+   "check": {
+    "kind": "reading",
+    "answer": "bat",
+    "distractors": [
+     "bit",
+     "but",
+     "ba"
+    ]
+   },
+   "id": "u4-l1-c02",
+   "lessonId": "u4-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "جَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "جيم مفتوحة ثم ميم عليها سكون، تُقرأ «jam» دفعة واحدة.",
+   "noteEn": "Jeem with a fatha and then Meem with a sukoon are read together as \"jam\".",
+   "say": "jam",
+   "glyph": "جَمْ",
+   "nameAr": "جيم مفتوحة ثم ميم ساكنة",
+   "translit": "jam",
+   "check": {
+    "kind": "reading",
+    "answer": "jam",
+    "distractors": [
+     "jim",
+     "jum",
+     "ja"
+    ]
+   },
+   "id": "u4-l1-c03",
+   "lessonId": "u4-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "دال مفتوحة ثم راء عليها سكون، تُقرأ «dar» دفعة واحدة.",
+   "noteEn": "Daal with a fatha and then Raa with a sukoon are read together as \"dar\".",
+   "say": "dar",
+   "glyph": "دَرْ",
+   "nameAr": "دال مفتوحة ثم راء ساكنة",
+   "translit": "dar",
+   "check": {
+    "kind": "reading",
+    "answer": "dar",
+    "distractors": [
+     "dir",
+     "dur",
+     "da"
+    ]
+   },
+   "id": "u4-l1-c04",
+   "lessonId": "u4-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "سين مفتوحة ثم لام عليها سكون، تُقرأ «sal» دفعة واحدة.",
+   "noteEn": "Seen with a fatha and then Laam with a sukoon are read together as \"sal\".",
+   "say": "sal",
+   "glyph": "سَلْ",
+   "nameAr": "سين مفتوحة ثم لام ساكنة",
+   "translit": "sal",
+   "check": {
+    "kind": "reading",
+    "answer": "sal",
+    "distractors": [
+     "sil",
+     "sul",
+     "sa"
+    ]
+   },
+   "id": "u4-l1-c05",
+   "lessonId": "u4-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "فاء مفتوحة ثم نون عليها سكون، تُقرأ «fan» دفعة واحدة.",
+   "noteEn": "Faa with a fatha and then Noon with a sukoon are read together as \"fan\".",
+   "say": "fan",
+   "glyph": "فَنْ",
+   "nameAr": "فاء مفتوحة ثم نون ساكنة",
+   "translit": "fan",
+   "check": {
+    "kind": "reading",
+    "answer": "fan",
+    "distractors": [
+     "fin",
+     "fun",
+     "fa"
+    ]
+   },
+   "id": "u4-l1-c06",
+   "lessonId": "u4-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "كْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "لام مفتوحة ثم كاف عليها سكون، تُقرأ «lak» دفعة واحدة.",
+   "noteEn": "Laam with a fatha and then Kaaf with a sukoon are read together as \"lak\".",
+   "say": "lak",
+   "glyph": "لَكْ",
+   "nameAr": "لام مفتوحة ثم كاف ساكنة",
+   "translit": "lak",
+   "check": {
+    "kind": "reading",
+    "answer": "lak",
+    "distractors": [
+     "lik",
+     "luk",
+     "la"
+    ]
+   },
+   "id": "u4-l1-c07",
+   "lessonId": "u4-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "قْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "نون مفتوحة ثم قاف عليها سكون، تُقرأ «naq» دفعة واحدة.",
+   "noteEn": "Noon with a fatha and then Qaaf with a sukoon are read together as \"naq\".",
+   "say": "naq",
+   "glyph": "نَقْ",
+   "nameAr": "نون مفتوحة ثم قاف ساكنة",
+   "translit": "naq",
+   "check": {
+    "kind": "reading",
+    "answer": "naq",
+    "distractors": [
+     "niq",
+     "nuq",
+     "na"
+    ]
+   },
+   "id": "u4-l1-c08",
+   "lessonId": "u4-l1",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

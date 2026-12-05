@@ -1,0 +1,423 @@
+{
+ "lesson": {
+  "id": "u9-l4",
+  "unitId": "u9",
+  "order": 4,
+  "labelAr": "كلمات تنتهي بشدة",
+  "labelEn": "Words ending in shadda",
+  "descAr": "نقرأ كلمات تنتهي بحرف مشدد.",
+  "descEn": "Read words that end in a doubled letter.",
+  "status": "draft",
+  "cardCount": 12
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "رَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «rabb» ومعناها: سيّد ومالك.",
+   "noteEn": "Read \"rabb\", which means \"lord, master\".",
+   "say": "rabb",
+   "glyph": "رَبّ",
+   "nameAr": "اسم",
+   "translit": "rabb",
+   "meaningEn": "lord, master",
+   "meaningAr": "سيّد ومالك",
+   "check": {
+    "kind": "meaning",
+    "answer": "lord, master",
+    "distractors": [
+     "grandfather",
+     "mother",
+     "bear"
+    ]
+   },
+   "id": "u9-l4-c01",
+   "lessonId": "u9-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "قّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥaqq» ومعناها: ضد الباطل.",
+   "noteEn": "Read \"ḥaqq\", which means \"truth, right\".",
+   "say": "ḥaqq",
+   "glyph": "حَقّ",
+   "nameAr": "اسم",
+   "translit": "ḥaqq",
+   "meaningEn": "truth, right",
+   "meaningAr": "ضد الباطل",
+   "check": {
+    "kind": "first",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u9-l4-c02",
+   "lessonId": "u9-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "جَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "دّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «jadd» ومعناها: أبو الأب أو الأم.",
+   "noteEn": "Read \"jadd\", which means \"grandfather\".",
+   "say": "jadd",
+   "glyph": "جَدّ",
+   "nameAr": "اسم",
+   "translit": "jadd",
+   "meaningEn": "grandfather",
+   "meaningAr": "أبو الأب أو الأم",
+   "check": {
+    "kind": "meaning",
+    "answer": "grandfather",
+    "distractors": [
+     "bear",
+     "pilgrimage",
+     "secret"
+    ]
+   },
+   "id": "u9-l4-c03",
+   "lessonId": "u9-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "أُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «umm» ومعناها: والدة.",
+   "noteEn": "Read \"umm\", which means \"mother\".",
+   "say": "umm",
+   "glyph": "أُمّ",
+   "nameAr": "اسم",
+   "translit": "umm",
+   "meaningEn": "mother",
+   "meaningAr": "والدة",
+   "check": {
+    "kind": "first",
+    "answer": "alif",
+    "distractors": [
+     "kaf",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u9-l4-c04",
+   "lessonId": "u9-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «dubb» ومعناها: حيوان كبير.",
+   "noteEn": "Read \"dubb\", which means \"bear\".",
+   "say": "dubb",
+   "glyph": "دُبّ",
+   "nameAr": "اسم",
+   "translit": "dubb",
+   "meaningEn": "bear",
+   "meaningAr": "حيوان كبير",
+   "check": {
+    "kind": "meaning",
+    "answer": "bear",
+    "distractors": [
+     "secret",
+     "thought, assumption",
+     "jinn"
+    ]
+   },
+   "id": "u9-l4-c05",
+   "lessonId": "u9-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥajj» ومعناها: زيارة مكة في موسمها.",
+   "noteEn": "Read \"ḥajj\", which means \"pilgrimage\".",
+   "say": "ḥajj",
+   "glyph": "حَجّ",
+   "nameAr": "اسم",
+   "translit": "ḥajj",
+   "meaningEn": "pilgrimage",
+   "meaningAr": "زيارة مكة في موسمها",
+   "check": {
+    "kind": "first",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u9-l4-c06",
+   "lessonId": "u9-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «sirr» ومعناها: ما يُخفى.",
+   "noteEn": "Read \"sirr\", which means \"secret\".",
+   "say": "sirr",
+   "glyph": "سِرّ",
+   "nameAr": "اسم",
+   "translit": "sirr",
+   "meaningEn": "secret",
+   "meaningAr": "ما يُخفى",
+   "check": {
+    "kind": "meaning",
+    "answer": "secret",
+    "distractors": [
+     "jinn",
+     "paternal uncle",
+     "line"
+    ]
+   },
+   "id": "u9-l4-c07",
+   "lessonId": "u9-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ظَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ẓann» ومعناها: احتمال في الذهن.",
+   "noteEn": "Read \"ẓann\", which means \"thought, assumption\".",
+   "say": "ẓann",
+   "glyph": "ظَنّ",
+   "nameAr": "اسم",
+   "translit": "ẓann",
+   "meaningEn": "thought, assumption",
+   "meaningAr": "احتمال في الذهن",
+   "check": {
+    "kind": "first",
+    "answer": "dha2",
+    "distractors": [
+     "ta2",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u9-l4-c08",
+   "lessonId": "u9-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "جِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «jinn» ومعناها: مخلوقات خفية.",
+   "noteEn": "Read \"jinn\", which means \"jinn\".",
+   "say": "jinn",
+   "glyph": "جِنّ",
+   "nameAr": "اسم",
+   "translit": "jinn",
+   "meaningEn": "jinn",
+   "meaningAr": "مخلوقات خفية",
+   "check": {
+    "kind": "meaning",
+    "answer": "jinn",
+    "distractors": [
+     "line",
+     "cat",
+     "the book"
+    ]
+   },
+   "id": "u9-l4-c09",
+   "lessonId": "u9-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿamm» ومعناها: أخو الأب.",
+   "noteEn": "Read \"ʿamm\", which means \"paternal uncle\".",
+   "say": "ʿamm",
+   "glyph": "عَمّ",
+   "nameAr": "اسم",
+   "translit": "ʿamm",
+   "meaningEn": "paternal uncle",
+   "meaningAr": "أخو الأب",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u9-l4-c10",
+   "lessonId": "u9-l4",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "طّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «khaṭṭ» ومعناها: أثر ممتد بالقلم.",
+   "noteEn": "Read \"khaṭṭ\", which means \"line\".",
+   "say": "khaṭṭ",
+   "glyph": "خَطّ",
+   "nameAr": "اسم",
+   "translit": "khaṭṭ",
+   "meaningEn": "line",
+   "meaningAr": "أثر ممتد بالقلم",
+   "check": {
+    "kind": "meaning",
+    "answer": "line",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u9-l4-c11",
+   "lessonId": "u9-l4",
+   "order": 11,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "طّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «qiṭṭ» ومعناها: حيوان أليف.",
+   "noteEn": "Read \"qiṭṭ\", which means \"cat\".",
+   "say": "qiṭṭ",
+   "glyph": "قِطّ",
+   "nameAr": "اسم",
+   "translit": "qiṭṭ",
+   "meaningEn": "cat",
+   "meaningAr": "حيوان أليف",
+   "check": {
+    "kind": "first",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u9-l4-c12",
+   "lessonId": "u9-l4",
+   "order": 12,
+   "audioUrl": ""
+  }
+ ]
+}

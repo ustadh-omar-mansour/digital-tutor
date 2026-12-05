@@ -1,0 +1,219 @@
+{
+ "lesson": {
+  "id": "u10-l2",
+  "unitId": "u10",
+  "order": 2,
+  "labelAr": "كلمات فيها غنة",
+  "labelEn": "Words with ghunna",
+  "descAr": "نقرأ كلمات فيها نون أو ميم مشددة.",
+  "descEn": "Read words with a doubled Noon or Meem.",
+  "status": "draft",
+  "cardCount": 6
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "جِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «jinn» ومعناها: مخلوقات خفية.",
+   "noteEn": "Read \"jinn\", which means \"jinn\".",
+   "say": "jinn",
+   "glyph": "جِنّ",
+   "nameAr": "اسم",
+   "translit": "jinn",
+   "meaningEn": "jinn",
+   "meaningAr": "مخلوقات خفية",
+   "check": {
+    "kind": "meaning",
+    "answer": "jinn",
+    "distractors": [
+     "tooth, age",
+     "mother",
+     "paternal uncle"
+    ]
+   },
+   "id": "u10-l2-c01",
+   "lessonId": "u10-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ظَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ẓann» ومعناها: احتمال في الذهن.",
+   "noteEn": "Read \"ẓann\", which means \"thought, assumption\".",
+   "say": "ẓann",
+   "glyph": "ظَنّ",
+   "nameAr": "اسم",
+   "translit": "ẓann",
+   "meaningEn": "thought, assumption",
+   "meaningAr": "احتمال في الذهن",
+   "check": {
+    "kind": "first",
+    "answer": "dha2",
+    "distractors": [
+     "ta2",
+     "sad",
+     "dad"
+    ]
+   },
+   "id": "u10-l2-c02",
+   "lessonId": "u10-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «sinn» ومعناها: سن الفم أو العمر.",
+   "noteEn": "Read \"sinn\", which means \"tooth, age\".",
+   "say": "sinn",
+   "glyph": "سِنّ",
+   "nameAr": "اسم",
+   "translit": "sinn",
+   "meaningEn": "tooth, age",
+   "meaningAr": "سن الفم أو العمر",
+   "check": {
+    "kind": "meaning",
+    "answer": "tooth, age",
+    "distractors": [
+     "paternal uncle",
+     "worry, concern",
+     "the book"
+    ]
+   },
+   "id": "u10-l2-c03",
+   "lessonId": "u10-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "أُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «umm» ومعناها: والدة.",
+   "noteEn": "Read \"umm\", which means \"mother\".",
+   "say": "umm",
+   "glyph": "أُمّ",
+   "nameAr": "اسم",
+   "translit": "umm",
+   "meaningEn": "mother",
+   "meaningAr": "والدة",
+   "check": {
+    "kind": "first",
+    "answer": "alif",
+    "distractors": [
+     "kaf",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u10-l2-c04",
+   "lessonId": "u10-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿamm» ومعناها: أخو الأب.",
+   "noteEn": "Read \"ʿamm\", which means \"paternal uncle\".",
+   "say": "ʿamm",
+   "glyph": "عَمّ",
+   "nameAr": "اسم",
+   "translit": "ʿamm",
+   "meaningEn": "paternal uncle",
+   "meaningAr": "أخو الأب",
+   "check": {
+    "kind": "meaning",
+    "answer": "paternal uncle",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u10-l2-c05",
+   "lessonId": "u10-l2",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "هَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «hamm» ومعناها: قلق وانشغال بال.",
+   "noteEn": "Read \"hamm\", which means \"worry, concern\".",
+   "say": "hamm",
+   "glyph": "هَمّ",
+   "nameAr": "اسم",
+   "translit": "hamm",
+   "meaningEn": "worry, concern",
+   "meaningAr": "قلق وانشغال بال",
+   "check": {
+    "kind": "first",
+    "answer": "hh",
+    "distractors": [
+     "ha",
+     "ayn",
+     "ba"
+    ]
+   },
+   "id": "u10-l2-c06",
+   "lessonId": "u10-l2",
+   "order": 6,
+   "audioUrl": ""
+  }
+ ]
+}

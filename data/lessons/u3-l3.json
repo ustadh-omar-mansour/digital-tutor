@@ -1,0 +1,323 @@
+{
+ "lesson": {
+  "id": "u3-l3",
+  "unitId": "u3",
+  "order": 3,
+  "labelAr": "الضمة 3: من العين إلى الياء",
+  "labelEn": "Damma 3: ʿAyn to Yaa",
+  "descAr": "الضمة واو صغيرة فوق الحرف تعطيه صوت «ُ» قصيرا. نقرأ الحروف بها.",
+  "descEn": "The damma is a small waaw-like mark above a letter that gives it a short \"u\" sound. Read the letters with it.",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين وفوقه ضمة، يُقرأ «ʿu».",
+   "noteEn": "ʿAyn with a damma is read \"ʿu\".",
+   "say": "ʿu",
+   "glyph": "عُ",
+   "nameAr": "عين مضمومة",
+   "translit": "ʿu",
+   "check": {
+    "kind": "sound",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u3-l3-c01",
+   "lessonId": "u3-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين وفوقه ضمة، يُقرأ «ghu».",
+   "noteEn": "Ghayn with a damma is read \"ghu\".",
+   "say": "ghu",
+   "glyph": "غُ",
+   "nameAr": "غين مضمومة",
+   "translit": "ghu",
+   "check": {
+    "kind": "sound",
+    "answer": "ghayn",
+    "distractors": [
+     "ayn",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u3-l3-c02",
+   "lessonId": "u3-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء وفوقه ضمة، يُقرأ «fu».",
+   "noteEn": "Faa with a damma is read \"fu\".",
+   "say": "fu",
+   "glyph": "فُ",
+   "nameAr": "فاء مضمومة",
+   "translit": "fu",
+   "check": {
+    "kind": "sound",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u3-l3-c03",
+   "lessonId": "u3-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف وفوقه ضمة، يُقرأ «qu».",
+   "noteEn": "Qaaf with a damma is read \"qu\".",
+   "say": "qu",
+   "glyph": "قُ",
+   "nameAr": "قاف مضمومة",
+   "translit": "qu",
+   "check": {
+    "kind": "sound",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u3-l3-c04",
+   "lessonId": "u3-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف وفوقه ضمة، يُقرأ «ku».",
+   "noteEn": "Kaaf with a damma is read \"ku\".",
+   "say": "ku",
+   "glyph": "كُ",
+   "nameAr": "كاف مضمومة",
+   "translit": "ku",
+   "check": {
+    "kind": "sound",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u3-l3-c05",
+   "lessonId": "u3-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام وفوقه ضمة، يُقرأ «lu».",
+   "noteEn": "Laam with a damma is read \"lu\".",
+   "say": "lu",
+   "glyph": "لُ",
+   "nameAr": "لام مضمومة",
+   "translit": "lu",
+   "check": {
+    "kind": "sound",
+    "answer": "lam",
+    "distractors": [
+     "kaf",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u3-l3-c06",
+   "lessonId": "u3-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم وفوقه ضمة، يُقرأ «mu».",
+   "noteEn": "Meem with a damma is read \"mu\".",
+   "say": "mu",
+   "glyph": "مُ",
+   "nameAr": "ميم مضمومة",
+   "translit": "mu",
+   "check": {
+    "kind": "sound",
+    "answer": "mim",
+    "distractors": [
+     "nun",
+     "waw",
+     "ba"
+    ]
+   },
+   "id": "u3-l3-c07",
+   "lessonId": "u3-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون وفوقه ضمة، يُقرأ «nu».",
+   "noteEn": "Noon with a damma is read \"nu\".",
+   "say": "nu",
+   "glyph": "نُ",
+   "nameAr": "نون مضمومة",
+   "translit": "nu",
+   "check": {
+    "kind": "sound",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u3-l3-c08",
+   "lessonId": "u3-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء وفوقه ضمة، يُقرأ «hu».",
+   "noteEn": "Haa with a damma is read \"hu\".",
+   "say": "hu",
+   "glyph": "هُ",
+   "nameAr": "هاء مضمومة",
+   "translit": "hu",
+   "check": {
+    "kind": "sound",
+    "answer": "hh",
+    "distractors": [
+     "ha",
+     "ayn",
+     "ba"
+    ]
+   },
+   "id": "u3-l3-c09",
+   "lessonId": "u3-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو وفوقه ضمة، يُقرأ «wu».",
+   "noteEn": "Waaw with a damma is read \"wu\".",
+   "say": "wu",
+   "glyph": "وُ",
+   "nameAr": "واو مضمومة",
+   "translit": "wu",
+   "check": {
+    "kind": "sound",
+    "answer": "waw",
+    "distractors": [
+     "mim",
+     "nun",
+     "ba"
+    ]
+   },
+   "id": "u3-l3-c10",
+   "lessonId": "u3-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء وفوقه ضمة، يُقرأ «yu».",
+   "noteEn": "Yaa with a damma is read \"yu\".",
+   "say": "yu",
+   "glyph": "يُ",
+   "nameAr": "ياء مضمومة",
+   "translit": "yu",
+   "check": {
+    "kind": "sound",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u3-l3-c11",
+   "lessonId": "u3-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

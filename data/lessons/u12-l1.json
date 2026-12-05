@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u12-l1",
+  "unitId": "u12",
+  "order": 1,
+  "labelAr": "أداة التعريف الْ",
+  "labelEn": "The article Al",
+  "descAr": "نتعرف على «الْ» ونقرؤها مع أول كلمات.",
+  "descEn": "Meet \"al\" and read it with the first words.",
+  "status": "draft",
+  "cardCount": 6
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "«الْ» أداة التعريف: ألف ولام ساكنة. تدخل على الاسم وتجعله معرّفا مثل «the» بالإنجليزية.",
+   "noteEn": "\"Al\" is the definite article: an alif and a laam with a sukoon. It works like \"the\" in English and joins the noun.",
+   "say": "al",
+   "glyph": "الْ",
+   "nameAr": "أداة التعريف",
+   "translit": "al",
+   "meaningEn": "the (definite article)",
+   "meaningAr": "أداة التعريف",
+   "check": {
+    "kind": "meaning",
+    "answer": "the",
+    "distractors": [
+     "a",
+     "and",
+     "of"
+    ]
+   },
+   "id": "u12-l1-c01",
+   "lessonId": "u12-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بَا",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «al-baabu» ومعناها: باب البيت. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-baabu\", which means \"the door\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "albaabu",
+   "glyph": "الْبَابُ",
+   "nameAr": "اسم معرّف",
+   "translit": "al-baabu",
+   "meaningEn": "the door",
+   "meaningAr": "باب البيت",
+   "check": {
+    "kind": "meaning",
+    "answer": "the door",
+    "distractors": [
+     "the bread",
+     "the knowledge",
+     "the dawn"
+    ]
+   },
+   "id": "u12-l1-c02",
+   "lessonId": "u12-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جَا",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «al-jaaru» ومعناها: من يسكن بقربك. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-jaaru\", which means \"the neighbour\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "aljaaru",
+   "glyph": "الْجَارُ",
+   "nameAr": "اسم معرّف",
+   "translit": "al-jaaru",
+   "meaningEn": "the neighbour",
+   "meaningAr": "من يسكن بقربك",
+   "check": {
+    "kind": "meaning",
+    "answer": "the neighbour",
+    "distractors": [
+     "the knowledge",
+     "the dawn",
+     "the book"
+    ]
+   },
+   "id": "u12-l1-c03",
+   "lessonId": "u12-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "خُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#a8781f"
+    },
+    {
+     "text": "زُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "تُقرأ «al-khubzu» ومعناها: الطعام. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-khubzu\", which means \"the bread\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "alkhubzu",
+   "glyph": "الْخُبْزُ",
+   "nameAr": "اسم معرّف",
+   "translit": "al-khubzu",
+   "meaningEn": "the bread",
+   "meaningAr": "الطعام",
+   "check": {
+    "kind": "meaning",
+    "answer": "the bread",
+    "distractors": [
+     "the dawn",
+     "the book",
+     "he wrote"
+    ]
+   },
+   "id": "u12-l1-c04",
+   "lessonId": "u12-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "عِلْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «al-ʿilmu» ومعناها: المعرفة. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-ʿilmu\", which means \"the knowledge\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "alʿilmu",
+   "glyph": "الْعِلْمُ",
+   "nameAr": "اسم معرّف",
+   "translit": "al-ʿilmu",
+   "meaningEn": "the knowledge",
+   "meaningAr": "المعرفة",
+   "check": {
+    "kind": "meaning",
+    "answer": "the knowledge",
+    "distractors": [
+     "the book",
+     "he wrote",
+     "the moon"
+    ]
+   },
+   "id": "u12-l1-c05",
+   "lessonId": "u12-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "الْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فَجْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «al-fajru» ومعناها: أول النهار. لامها قمرية، تُنطق.",
+   "noteEn": "Read \"al-fajru\", which means \"the dawn\". Its laam is a moon letter, so the laam is pronounced.",
+   "say": "alfajru",
+   "glyph": "الْفَجْرُ",
+   "nameAr": "اسم معرّف",
+   "translit": "al-fajru",
+   "meaningEn": "the dawn",
+   "meaningAr": "أول النهار",
+   "check": {
+    "kind": "meaning",
+    "answer": "the dawn",
+    "distractors": [
+     "he wrote",
+     "the moon",
+     "the tree"
+    ]
+   },
+   "id": "u12-l1-c06",
+   "lessonId": "u12-l1",
+   "order": 6,
+   "audioUrl": ""
+  }
+ ]
+}

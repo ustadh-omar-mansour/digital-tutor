@@ -1,0 +1,139 @@
+{
+ "lesson": {
+  "id": "u11-l3",
+  "unitId": "u11",
+  "order": 3,
+  "labelAr": "قلقلة في القرآن",
+  "labelEn": "Qalqala in the Quran",
+  "descAr": "كل كلمة هنا منقولة من سورة البقرة في المصحف.",
+  "descEn": "Every word here is copied from Surat al-Baqarah in the mushaf.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يُبْصِرُونَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «yubṣiruuna» ومعناها: يرون. القلقلة على باء.",
+   "noteEn": "Read \"yubṣiruuna\", which means \"they see\". The qalqala is on the Ba.",
+   "say": "yubṣiruuna",
+   "glyph": "يُبْصِرُونَ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "yubṣiruuna",
+   "meaningEn": "they see",
+   "meaningAr": "يرون",
+   "ref": "2:17",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u11-l3-c01",
+   "lessonId": "u11-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "أَبْصَـٰرِهِمْ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «abṣaarihim» ومعناها: أعينهم وقدرتهم على النظر. القلقلة على باء.",
+   "noteEn": "Read \"abṣaarihim\", which means \"their sight\". The qalqala is on the Ba.",
+   "say": "abṣaarihim",
+   "glyph": "أَبْصَـٰرِهِمْ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "abṣaarihim",
+   "meaningEn": "their sight",
+   "meaningAr": "أعينهم وقدرتهم على النظر",
+   "ref": "2:7",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u11-l3-c02",
+   "lessonId": "u11-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَجْعَلُونَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «yajʿaluuna» ومعناها: يضعون. القلقلة على جيم.",
+   "noteEn": "Read \"yajʿaluuna\", which means \"they put\". The qalqala is on the Jeem.",
+   "say": "yajʿaluuna",
+   "glyph": "يَجْعَلُونَ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "yajʿaluuna",
+   "meaningEn": "they put",
+   "meaningAr": "يضعون",
+   "ref": "2:19",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "jim",
+    "distractors": [
+     "ha",
+     "kha",
+     "ba"
+    ]
+   },
+   "id": "u11-l3-c03",
+   "lessonId": "u11-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "وَيَقْطَعُونَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «wa-yaqṭaʿuuna» ومعناها: ويفصلون ويقطعون. القلقلة على قاف.",
+   "noteEn": "Read \"wa-yaqṭaʿuuna\", which means \"and they cut off\". The qalqala is on the Qaaf.",
+   "say": "wayaqṭaʿuuna",
+   "glyph": "وَيَقْطَعُونَ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "wa-yaqṭaʿuuna",
+   "meaningEn": "and they cut off",
+   "meaningAr": "ويفصلون ويقطعون",
+   "ref": "2:27",
+   "check": {
+    "kind": "qalqala-letter",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u11-l3-c04",
+   "lessonId": "u11-l3",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

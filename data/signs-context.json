@@ -1,0 +1,52 @@
+{
+ "continue-better": {
+  "sign": "continue-better",
+  "char": "ۖ",
+  "page": 245,
+  "line": 5,
+  "verse": "12:80",
+  "before": "ٱللَّهُ",
+  "word": "لِى ۖ",
+  "after": "وَهُوَ"
+ },
+ "stop-better": {
+  "sign": "stop-better",
+  "char": "ۗ",
+  "page": 133,
+  "line": 3,
+  "verse": "6:46",
+  "before": "يَأْتِيكُم",
+  "word": "بِهِ ۗ",
+  "after": "ٱنظُرْ"
+ },
+ "may-stop": {
+  "sign": "may-stop",
+  "char": "ۚ",
+  "page": 453,
+  "line": 2,
+  "verse": "38:1",
+  "before": "",
+  "word": "صٓ ۚ",
+  "after": "وَٱلْقُرْءَانِ"
+ },
+ "do-not-stop": {
+  "sign": "do-not-stop",
+  "char": "ۙ",
+  "page": 273,
+  "line": 15,
+  "verse": "16:64",
+  "before": "ٱخْتَلَفُوا۟",
+  "word": "فِيهِ ۙ",
+  "after": "وَهُدًۭى"
+ },
+ "must-stop": {
+  "sign": "must-stop",
+  "char": "ۘ",
+  "page": 399,
+  "line": 6,
+  "verse": "29:26",
+  "before": "لَهُۥ",
+  "word": "لُوطٌۭ ۘ",
+  "after": "وَقَالَ"
+ }
+}

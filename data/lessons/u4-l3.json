@@ -1,0 +1,271 @@
+{
+ "lesson": {
+  "id": "u4-l3",
+  "unitId": "u4",
+  "order": 3,
+  "labelAr": "السكون بعد الضمة",
+  "labelEn": "Sukoon after damma",
+  "descAr": "نقرأ حرفا ساكنا بعد حرف مضموم.",
+  "descEn": "Read a silent letter after a letter with a damma.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "أُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "دْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "ألف مضمومة ثم دال عليها سكون، تُقرأ «ud» دفعة واحدة.",
+   "noteEn": "Alif with a damma and then Daal with a sukoon are read together as \"ud\".",
+   "say": "ud",
+   "glyph": "أُدْ",
+   "nameAr": "ألف مضمومة ثم دال ساكنة",
+   "translit": "ud",
+   "check": {
+    "kind": "reading",
+    "answer": "ud",
+    "distractors": [
+     "ad",
+     "id",
+     "u"
+    ]
+   },
+   "id": "u4-l3-c01",
+   "lessonId": "u4-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "باء مضمومة ثم راء عليها سكون، تُقرأ «bur» دفعة واحدة.",
+   "noteEn": "Ba with a damma and then Raa with a sukoon are read together as \"bur\".",
+   "say": "bur",
+   "glyph": "بُرْ",
+   "nameAr": "باء مضمومة ثم راء ساكنة",
+   "translit": "bur",
+   "check": {
+    "kind": "reading",
+    "answer": "bur",
+    "distractors": [
+     "bar",
+     "bir",
+     "bu"
+    ]
+   },
+   "id": "u4-l3-c02",
+   "lessonId": "u4-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "خاء مضمومة ثم باء عليها سكون، تُقرأ «khub» دفعة واحدة.",
+   "noteEn": "Khaa with a damma and then Ba with a sukoon are read together as \"khub\".",
+   "say": "khub",
+   "glyph": "خُبْ",
+   "nameAr": "خاء مضمومة ثم باء ساكنة",
+   "translit": "khub",
+   "check": {
+    "kind": "reading",
+    "answer": "khub",
+    "distractors": [
+     "khab",
+     "khib",
+     "khu"
+    ]
+   },
+   "id": "u4-l3-c03",
+   "lessonId": "u4-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "دُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "دال مضمومة ثم سين عليها سكون، تُقرأ «dus» دفعة واحدة.",
+   "noteEn": "Daal with a damma and then Seen with a sukoon are read together as \"dus\".",
+   "say": "dus",
+   "glyph": "دُسْ",
+   "nameAr": "دال مضمومة ثم سين ساكنة",
+   "translit": "dus",
+   "check": {
+    "kind": "reading",
+    "answer": "dus",
+    "distractors": [
+     "das",
+     "dis",
+     "du"
+    ]
+   },
+   "id": "u4-l3-c04",
+   "lessonId": "u4-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "رُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "راء مضمومة ثم جيم عليها سكون، تُقرأ «ruj» دفعة واحدة.",
+   "noteEn": "Raa with a damma and then Jeem with a sukoon are read together as \"ruj\".",
+   "say": "ruj",
+   "glyph": "رُجْ",
+   "nameAr": "راء مضمومة ثم جيم ساكنة",
+   "translit": "ruj",
+   "check": {
+    "kind": "reading",
+    "answer": "ruj",
+    "distractors": [
+     "raj",
+     "rij",
+     "ru"
+    ]
+   },
+   "id": "u4-l3-c05",
+   "lessonId": "u4-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "سين مضمومة ثم فاء عليها سكون، تُقرأ «suf» دفعة واحدة.",
+   "noteEn": "Seen with a damma and then Faa with a sukoon are read together as \"suf\".",
+   "say": "suf",
+   "glyph": "سُفْ",
+   "nameAr": "سين مضمومة ثم فاء ساكنة",
+   "translit": "suf",
+   "check": {
+    "kind": "reading",
+    "answer": "suf",
+    "distractors": [
+     "saf",
+     "sif",
+     "su"
+    ]
+   },
+   "id": "u4-l3-c06",
+   "lessonId": "u4-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "تْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "فاء مضمومة ثم تاء عليها سكون، تُقرأ «fut» دفعة واحدة.",
+   "noteEn": "Faa with a damma and then Ta with a sukoon are read together as \"fut\".",
+   "say": "fut",
+   "glyph": "فُتْ",
+   "nameAr": "فاء مضمومة ثم تاء ساكنة",
+   "translit": "fut",
+   "check": {
+    "kind": "reading",
+    "answer": "fut",
+    "distractors": [
+     "fat",
+     "fit",
+     "fu"
+    ]
+   },
+   "id": "u4-l3-c07",
+   "lessonId": "u4-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نُ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "نون مضمومة ثم باء عليها سكون، تُقرأ «nub» دفعة واحدة.",
+   "noteEn": "Noon with a damma and then Ba with a sukoon are read together as \"nub\".",
+   "say": "nub",
+   "glyph": "نُبْ",
+   "nameAr": "نون مضمومة ثم باء ساكنة",
+   "translit": "nub",
+   "check": {
+    "kind": "reading",
+    "answer": "nub",
+    "distractors": [
+     "nab",
+     "nib",
+     "nu"
+    ]
+   },
+   "id": "u4-l3-c08",
+   "lessonId": "u4-l3",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

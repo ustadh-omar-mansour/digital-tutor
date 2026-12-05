@@ -1,0 +1,395 @@
+{
+ "lesson": {
+  "id": "u7-l4",
+  "unitId": "u7",
+  "order": 4,
+  "labelAr": "كلمات بـتنوين الضم",
+  "labelEn": "Words with dammatan",
+  "descAr": "نقرأ أسماء منوّنة من كلمات الوحدات السابقة.",
+  "descEn": "Read nouns with tanween, built from words in earlier units.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "حْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «baḥrun» ومعناها: بحر بالتنوين.",
+   "noteEn": "Read \"baḥrun\", which means \"a sea\".",
+   "say": "baḥrun",
+   "glyph": "بَحْرٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "baḥrun",
+   "meaningEn": "a sea",
+   "meaningAr": "بحر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a sea",
+    "distractors": [
+     "a sun",
+     "a dog",
+     "a heart"
+    ]
+   },
+   "id": "u7-l4-c01",
+   "lessonId": "u7-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «nahrun» ومعناها: نهر بالتنوين.",
+   "noteEn": "Read \"nahrun\", which means \"a river\".",
+   "say": "nahrun",
+   "glyph": "نَهْرٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "nahrun",
+   "meaningEn": "a river",
+   "meaningAr": "نهر بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u7-l4-c02",
+   "lessonId": "u7-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «shamsun» ومعناها: شمس بالتنوين.",
+   "noteEn": "Read \"shamsun\", which means \"a sun\".",
+   "say": "shamsun",
+   "glyph": "شَمْسٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "shamsun",
+   "meaningEn": "a sun",
+   "meaningAr": "شمس بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a sun",
+    "distractors": [
+     "a heart",
+     "knowledge",
+     "a bread"
+    ]
+   },
+   "id": "u7-l4-c03",
+   "lessonId": "u7-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kalbun» ومعناها: كلب بالتنوين.",
+   "noteEn": "Read \"kalbun\", which means \"a dog\".",
+   "say": "kalbun",
+   "glyph": "كَلْبٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "kalbun",
+   "meaningEn": "a dog",
+   "meaningAr": "كلب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u7-l4-c04",
+   "lessonId": "u7-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «qalbun» ومعناها: قلب بالتنوين.",
+   "noteEn": "Read \"qalbun\", which means \"a heart\".",
+   "say": "qalbun",
+   "glyph": "قَلْبٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "qalbun",
+   "meaningEn": "a heart",
+   "meaningAr": "قلب بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a heart",
+    "distractors": [
+     "a bread",
+     "a lock",
+     "a dawn"
+    ]
+   },
+   "id": "u7-l4-c05",
+   "lessonId": "u7-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ʿilmun» ومعناها: علم بالتنوين.",
+   "noteEn": "Read \"ʿilmun\", which means \"knowledge\".",
+   "say": "ʿilmun",
+   "glyph": "عِلْمٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "ʿilmun",
+   "meaningEn": "knowledge",
+   "meaningAr": "علم بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u7-l4-c06",
+   "lessonId": "u7-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "زٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «khubzun» ومعناها: خبز بالتنوين.",
+   "noteEn": "Read \"khubzun\", which means \"a bread\".",
+   "say": "khubzun",
+   "glyph": "خُبْزٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "khubzun",
+   "meaningEn": "a bread",
+   "meaningAr": "خبز بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a bread",
+    "distractors": [
+     "a dawn",
+     "a sin or fault",
+     "the book"
+    ]
+   },
+   "id": "u7-l4-c07",
+   "lessonId": "u7-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قُ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "فْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «quflun» ومعناها: قفل بالتنوين.",
+   "noteEn": "Read \"quflun\", which means \"a lock\".",
+   "say": "quflun",
+   "glyph": "قُفْلٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "quflun",
+   "meaningEn": "a lock",
+   "meaningAr": "قفل بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u7-l4-c08",
+   "lessonId": "u7-l4",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "جْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fajrun» ومعناها: فجر بالتنوين.",
+   "noteEn": "Read \"fajrun\", which means \"a dawn\".",
+   "say": "fajrun",
+   "glyph": "فَجْرٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "fajrun",
+   "meaningEn": "a dawn",
+   "meaningAr": "فجر بالتنوين",
+   "check": {
+    "kind": "meaning",
+    "answer": "a dawn",
+    "distractors": [
+     "the book",
+     "the door",
+     "he wrote"
+    ]
+   },
+   "id": "u7-l4-c09",
+   "lessonId": "u7-l4",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "نْ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بٌ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhanbun» ومعناها: ذنب بالتنوين.",
+   "noteEn": "Read \"dhanbun\", which means \"a sin or fault\".",
+   "say": "dhanbun",
+   "glyph": "ذَنْبٌ",
+   "nameAr": "اسم مرفوع منوّن",
+   "translit": "dhanbun",
+   "meaningEn": "a sin or fault",
+   "meaningAr": "ذنب بالتنوين",
+   "check": {
+    "kind": "first",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ra",
+     "zay"
+    ]
+   },
+   "id": "u7-l4-c10",
+   "lessonId": "u7-l4",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

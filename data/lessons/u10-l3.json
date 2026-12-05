@@ -1,0 +1,139 @@
+{
+ "lesson": {
+  "id": "u10-l3",
+  "unitId": "u10",
+  "order": 3,
+  "labelAr": "غنة في القرآن",
+  "labelEn": "Ghunna in the Quran",
+  "descAr": "نجد الغنة في كلمات من سورة البقرة. كل كلمة هنا منقولة من المصحف.",
+  "descEn": "Find the ghunna in words from Surat al-Baqarah. Every word here is copied from the mushaf.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "إِنَّ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «inna» ومعناها: حرف توكيد. الغنة على نون.",
+   "noteEn": "Read \"inna\", which means \"indeed\". The ghunna is on the Noon.",
+   "say": "inna",
+   "glyph": "إِنَّ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "inna",
+   "meaningEn": "indeed",
+   "meaningAr": "حرف توكيد",
+   "ref": "2:6",
+   "check": {
+    "kind": "ghunna-letter",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u10-l3-c01",
+   "lessonId": "u10-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ثُمَّ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «thumma» ومعناها: حرف عطف. الغنة على ميم.",
+   "noteEn": "Read \"thumma\", which means \"then\". The ghunna is on the Meem.",
+   "say": "thumma",
+   "glyph": "ثُمَّ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "thumma",
+   "meaningEn": "then",
+   "meaningAr": "حرف عطف",
+   "ref": "2:28",
+   "check": {
+    "kind": "ghunna-letter",
+    "answer": "mim",
+    "distractors": [
+     "nun",
+     "waw",
+     "ba"
+    ]
+   },
+   "id": "u10-l3-c02",
+   "lessonId": "u10-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلنَّاسِ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «an-naasi» ومعناها: البشر. الغنة على نون.",
+   "noteEn": "Read \"an-naasi\", which means \"the people\". The ghunna is on the Noon.",
+   "say": "annaasi",
+   "glyph": "ٱلنَّاسِ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "an-naasi",
+   "meaningEn": "the people",
+   "meaningAr": "البشر",
+   "ref": "2:8",
+   "check": {
+    "kind": "ghunna-letter",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u10-l3-c03",
+   "lessonId": "u10-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ٱلْجَنَّةَ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "تُقرأ «al-jannata» ومعناها: دار النعيم. الغنة على نون.",
+   "noteEn": "Read \"al-jannata\", which means \"the Garden\". The ghunna is on the Noon.",
+   "say": "aljannata",
+   "glyph": "ٱلْجَنَّةَ",
+   "nameAr": "كلمة من القرآن",
+   "translit": "al-jannata",
+   "meaningEn": "the Garden",
+   "meaningAr": "دار النعيم",
+   "ref": "2:35",
+   "check": {
+    "kind": "ghunna-letter",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u10-l3-c04",
+   "lessonId": "u10-l3",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

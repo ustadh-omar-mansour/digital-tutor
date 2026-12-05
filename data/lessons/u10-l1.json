@@ -1,0 +1,183 @@
+{
+ "lesson": {
+  "id": "u10-l1",
+  "unitId": "u10",
+  "order": 1,
+  "labelAr": "النون والميم المشددتان",
+  "labelEn": "Doubled Noon and Meem",
+  "descAr": "عند النون أو الميم المشددة نسمع غنة مدتها حركتان.",
+  "descEn": "On a doubled Noon or Meem we hear ghunna, a nasal sound held for two counts.",
+  "status": "draft",
+  "cardCount": 6
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نَّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «nna».",
+   "noteEn": "Noon with a shadda is doubled with ghunna, a nasal sound held for two counts: \"nna\".",
+   "say": "nna",
+   "glyph": "نَّ",
+   "nameAr": "نون مشددة مفتوحة",
+   "translit": "nna",
+   "check": {
+    "kind": "reading",
+    "answer": "nna",
+    "distractors": [
+     "na",
+     "nni",
+     "nnu"
+    ]
+   },
+   "id": "u10-l1-c01",
+   "lessonId": "u10-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نِّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «nni».",
+   "noteEn": "Noon with a shadda is doubled with ghunna, a nasal sound held for two counts: \"nni\".",
+   "say": "nni",
+   "glyph": "نِّ",
+   "nameAr": "نون مشددة مكسورة",
+   "translit": "nni",
+   "check": {
+    "kind": "reading",
+    "answer": "nni",
+    "distractors": [
+     "ni",
+     "nna",
+     "nnu"
+    ]
+   },
+   "id": "u10-l1-c02",
+   "lessonId": "u10-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «nnu».",
+   "noteEn": "Noon with a shadda is doubled with ghunna, a nasal sound held for two counts: \"nnu\".",
+   "say": "nnu",
+   "glyph": "نُّ",
+   "nameAr": "نون مشددة مضمومة",
+   "translit": "nnu",
+   "check": {
+    "kind": "reading",
+    "answer": "nnu",
+    "distractors": [
+     "nu",
+     "nna",
+     "nni"
+    ]
+   },
+   "id": "u10-l1-c03",
+   "lessonId": "u10-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مَّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «mma».",
+   "noteEn": "Meem with a shadda is doubled with ghunna, a nasal sound held for two counts: \"mma\".",
+   "say": "mma",
+   "glyph": "مَّ",
+   "nameAr": "ميم مشددة مفتوحة",
+   "translit": "mma",
+   "check": {
+    "kind": "reading",
+    "answer": "mma",
+    "distractors": [
+     "ma",
+     "mmi",
+     "mmu"
+    ]
+   },
+   "id": "u10-l1-c04",
+   "lessonId": "u10-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مِّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «mmi».",
+   "noteEn": "Meem with a shadda is doubled with ghunna, a nasal sound held for two counts: \"mmi\".",
+   "say": "mmi",
+   "glyph": "مِّ",
+   "nameAr": "ميم مشددة مكسورة",
+   "translit": "mmi",
+   "check": {
+    "kind": "reading",
+    "answer": "mmi",
+    "distractors": [
+     "mi",
+     "mma",
+     "mmu"
+    ]
+   },
+   "id": "u10-l1-c05",
+   "lessonId": "u10-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مُّ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم مشدد: نقرؤه مرتين مع غنة، وهي صوت يخرج من الأنف مدته حركتان، «mmu».",
+   "noteEn": "Meem with a shadda is doubled with ghunna, a nasal sound held for two counts: \"mmu\".",
+   "say": "mmu",
+   "glyph": "مُّ",
+   "nameAr": "ميم مشددة مضمومة",
+   "translit": "mmu",
+   "check": {
+    "kind": "reading",
+    "answer": "mmu",
+    "distractors": [
+     "mu",
+     "mma",
+     "mmi"
+    ]
+   },
+   "id": "u10-l1-c06",
+   "lessonId": "u10-l1",
+   "order": 6,
+   "audioUrl": ""
+  }
+ ]
+}

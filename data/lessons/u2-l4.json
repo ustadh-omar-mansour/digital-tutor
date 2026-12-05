@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u2-l4",
+  "unitId": "u2",
+  "order": 4,
+  "labelAr": "الفتحة أم الكسرة",
+  "labelEn": "Fatha or kasra",
+  "descAr": "نفرّق بين الفتحة والكسرة في الحروف نفسها.",
+  "descEn": "Tell the fatha from the kasra on the same letters.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء مفتوحة، يُقرأ «ba».",
+   "noteEn": "Ba with a fatha is read \"ba\".",
+   "say": "ba",
+   "glyph": "بَ",
+   "nameAr": "باء مفتوحة",
+   "translit": "ba",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c01",
+   "lessonId": "u2-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "بِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف باء مكسورة، يُقرأ «bi».",
+   "noteEn": "Ba with a kasra is read \"bi\".",
+   "say": "bi",
+   "glyph": "بِ",
+   "nameAr": "باء مكسورة",
+   "translit": "bi",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c02",
+   "lessonId": "u2-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء مفتوحة، يُقرأ «ta».",
+   "noteEn": "Ta with a fatha is read \"ta\".",
+   "say": "ta",
+   "glyph": "تَ",
+   "nameAr": "تاء مفتوحة",
+   "translit": "ta",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c03",
+   "lessonId": "u2-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "تِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف تاء مكسورة، يُقرأ «ti».",
+   "noteEn": "Ta with a kasra is read \"ti\".",
+   "say": "ti",
+   "glyph": "تِ",
+   "nameAr": "تاء مكسورة",
+   "translit": "ti",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c04",
+   "lessonId": "u2-l4",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين مفتوحة، يُقرأ «sa».",
+   "noteEn": "Seen with a fatha is read \"sa\".",
+   "say": "sa",
+   "glyph": "سَ",
+   "nameAr": "سين مفتوحة",
+   "translit": "sa",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c05",
+   "lessonId": "u2-l4",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين مكسورة، يُقرأ «si».",
+   "noteEn": "Seen with a kasra is read \"si\".",
+   "say": "si",
+   "glyph": "سِ",
+   "nameAr": "سين مكسورة",
+   "translit": "si",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c06",
+   "lessonId": "u2-l4",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون مفتوحة، يُقرأ «na».",
+   "noteEn": "Noon with a fatha is read \"na\".",
+   "say": "na",
+   "glyph": "نَ",
+   "nameAr": "نون مفتوحة",
+   "translit": "na",
+   "check": {
+    "kind": "mark",
+    "answer": "fatha",
+    "distractors": [
+     "kasra",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c07",
+   "lessonId": "u2-l4",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون مكسورة، يُقرأ «ni».",
+   "noteEn": "Noon with a kasra is read \"ni\".",
+   "say": "ni",
+   "glyph": "نِ",
+   "nameAr": "نون مكسورة",
+   "translit": "ni",
+   "check": {
+    "kind": "mark",
+    "answer": "kasra",
+    "distractors": [
+     "fatha",
+     "damma",
+     "sukoon"
+    ]
+   },
+   "id": "u2-l4-c08",
+   "lessonId": "u2-l4",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

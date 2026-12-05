@@ -1,0 +1,323 @@
+{
+ "lesson": {
+  "id": "u2-l3",
+  "unitId": "u2",
+  "order": 3,
+  "labelAr": "الكسرة 3: من العين إلى الياء",
+  "labelEn": "Kasra 3: ʿAyn to Yaa",
+  "descAr": "الكسرة خط صغير مائل تحت الحرف يعطيه صوت «ِ» قصيرا. نقرأ الحروف بها.",
+  "descEn": "The kasra is a small slanted line below a letter that gives it a short \"i\" sound. Read the letters with it.",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين وتحته كسرة، يُقرأ «ʿi».",
+   "noteEn": "ʿAyn with a kasra is read \"ʿi\".",
+   "say": "ʿi",
+   "glyph": "عِ",
+   "nameAr": "عين مكسورة",
+   "translit": "ʿi",
+   "check": {
+    "kind": "sound",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "hh",
+     "ha"
+    ]
+   },
+   "id": "u2-l3-c01",
+   "lessonId": "u2-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين وتحته كسرة، يُقرأ «ghi».",
+   "noteEn": "Ghayn with a kasra is read \"ghi\".",
+   "say": "ghi",
+   "glyph": "غِ",
+   "nameAr": "غين مكسورة",
+   "translit": "ghi",
+   "check": {
+    "kind": "sound",
+    "answer": "ghayn",
+    "distractors": [
+     "ayn",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u2-l3-c02",
+   "lessonId": "u2-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء وتحته كسرة، يُقرأ «fi».",
+   "noteEn": "Faa with a kasra is read \"fi\".",
+   "say": "fi",
+   "glyph": "فِ",
+   "nameAr": "فاء مكسورة",
+   "translit": "fi",
+   "check": {
+    "kind": "sound",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u2-l3-c03",
+   "lessonId": "u2-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف وتحته كسرة، يُقرأ «qi».",
+   "noteEn": "Qaaf with a kasra is read \"qi\".",
+   "say": "qi",
+   "glyph": "قِ",
+   "nameAr": "قاف مكسورة",
+   "translit": "qi",
+   "check": {
+    "kind": "sound",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "ta"
+    ]
+   },
+   "id": "u2-l3-c04",
+   "lessonId": "u2-l3",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف وتحته كسرة، يُقرأ «ki».",
+   "noteEn": "Kaaf with a kasra is read \"ki\".",
+   "say": "ki",
+   "glyph": "كِ",
+   "nameAr": "كاف مكسورة",
+   "translit": "ki",
+   "check": {
+    "kind": "sound",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u2-l3-c05",
+   "lessonId": "u2-l3",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام وتحته كسرة، يُقرأ «li».",
+   "noteEn": "Laam with a kasra is read \"li\".",
+   "say": "li",
+   "glyph": "لِ",
+   "nameAr": "لام مكسورة",
+   "translit": "li",
+   "check": {
+    "kind": "sound",
+    "answer": "lam",
+    "distractors": [
+     "kaf",
+     "alif",
+     "ba"
+    ]
+   },
+   "id": "u2-l3-c06",
+   "lessonId": "u2-l3",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم وتحته كسرة، يُقرأ «mi».",
+   "noteEn": "Meem with a kasra is read \"mi\".",
+   "say": "mi",
+   "glyph": "مِ",
+   "nameAr": "ميم مكسورة",
+   "translit": "mi",
+   "check": {
+    "kind": "sound",
+    "answer": "mim",
+    "distractors": [
+     "nun",
+     "waw",
+     "ba"
+    ]
+   },
+   "id": "u2-l3-c07",
+   "lessonId": "u2-l3",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون وتحته كسرة، يُقرأ «ni».",
+   "noteEn": "Noon with a kasra is read \"ni\".",
+   "say": "ni",
+   "glyph": "نِ",
+   "nameAr": "نون مكسورة",
+   "translit": "ni",
+   "check": {
+    "kind": "sound",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u2-l3-c08",
+   "lessonId": "u2-l3",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء وتحته كسرة، يُقرأ «hi».",
+   "noteEn": "Haa with a kasra is read \"hi\".",
+   "say": "hi",
+   "glyph": "هِ",
+   "nameAr": "هاء مكسورة",
+   "translit": "hi",
+   "check": {
+    "kind": "sound",
+    "answer": "hh",
+    "distractors": [
+     "ha",
+     "ayn",
+     "ba"
+    ]
+   },
+   "id": "u2-l3-c09",
+   "lessonId": "u2-l3",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو وتحته كسرة، يُقرأ «wi».",
+   "noteEn": "Waaw with a kasra is read \"wi\".",
+   "say": "wi",
+   "glyph": "وِ",
+   "nameAr": "واو مكسورة",
+   "translit": "wi",
+   "check": {
+    "kind": "sound",
+    "answer": "waw",
+    "distractors": [
+     "mim",
+     "nun",
+     "ba"
+    ]
+   },
+   "id": "u2-l3-c10",
+   "lessonId": "u2-l3",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يِ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء وتحته كسرة، يُقرأ «yi».",
+   "noteEn": "Yaa with a kasra is read \"yi\".",
+   "say": "yi",
+   "glyph": "يِ",
+   "nameAr": "ياء مكسورة",
+   "translit": "yi",
+   "check": {
+    "kind": "sound",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u2-l3-c11",
+   "lessonId": "u2-l3",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

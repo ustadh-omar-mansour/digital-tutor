@@ -1,0 +1,239 @@
+{
+ "lesson": {
+  "id": "u6-l2",
+  "unitId": "u6",
+  "order": 2,
+  "labelAr": "تنوين الكسر 2: من الراء إلى الظاء",
+  "labelEn": "Kasratan 2: Raa to Zaa",
+  "descAr": "تنوين الكسر كسرتان تحت الحرف الأخير. نقرأه «in».",
+  "descEn": "Kasratan is two kasras under the last letter. It is read \"in\".",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "رٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف راء عليه تنوين كسر، يُقرأ «rin».",
+   "noteEn": "Raa with kasratan is read \"rin\", the short vowel plus an n sound.",
+   "say": "rin",
+   "glyph": "رٍ",
+   "nameAr": "راء بتنوين كسر",
+   "translit": "rin",
+   "check": {
+    "kind": "reading",
+    "answer": "rin",
+    "distractors": [
+     "ran",
+     "run",
+     "ra"
+    ]
+   },
+   "id": "u6-l2-c01",
+   "lessonId": "u6-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "زٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف زاي عليه تنوين كسر، يُقرأ «zin».",
+   "noteEn": "Zay with kasratan is read \"zin\", the short vowel plus an n sound.",
+   "say": "zin",
+   "glyph": "زٍ",
+   "nameAr": "زاي بتنوين كسر",
+   "translit": "zin",
+   "check": {
+    "kind": "reading",
+    "answer": "zin",
+    "distractors": [
+     "zan",
+     "zun",
+     "za"
+    ]
+   },
+   "id": "u6-l2-c02",
+   "lessonId": "u6-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين عليه تنوين كسر، يُقرأ «sin».",
+   "noteEn": "Seen with kasratan is read \"sin\", the short vowel plus an n sound.",
+   "say": "sin",
+   "glyph": "سٍ",
+   "nameAr": "سين بتنوين كسر",
+   "translit": "sin",
+   "check": {
+    "kind": "reading",
+    "answer": "sin",
+    "distractors": [
+     "san",
+     "sun",
+     "sa"
+    ]
+   },
+   "id": "u6-l2-c03",
+   "lessonId": "u6-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "شٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف شين عليه تنوين كسر، يُقرأ «shin».",
+   "noteEn": "Sheen with kasratan is read \"shin\", the short vowel plus an n sound.",
+   "say": "shin",
+   "glyph": "شٍ",
+   "nameAr": "شين بتنوين كسر",
+   "translit": "shin",
+   "check": {
+    "kind": "reading",
+    "answer": "shin",
+    "distractors": [
+     "shan",
+     "shun",
+     "sha"
+    ]
+   },
+   "id": "u6-l2-c04",
+   "lessonId": "u6-l2",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "صٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف صاد عليه تنوين كسر، يُقرأ «ṣin».",
+   "noteEn": "Ṣaad with kasratan is read \"ṣin\", the short vowel plus an n sound.",
+   "say": "ṣin",
+   "glyph": "صٍ",
+   "nameAr": "صاد بتنوين كسر",
+   "translit": "ṣin",
+   "check": {
+    "kind": "reading",
+    "answer": "ṣin",
+    "distractors": [
+     "ṣan",
+     "ṣun",
+     "ṣa"
+    ]
+   },
+   "id": "u6-l2-c05",
+   "lessonId": "u6-l2",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ضٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ضاد عليه تنوين كسر، يُقرأ «ḍin».",
+   "noteEn": "Ḍaad with kasratan is read \"ḍin\", the short vowel plus an n sound.",
+   "say": "ḍin",
+   "glyph": "ضٍ",
+   "nameAr": "ضاد بتنوين كسر",
+   "translit": "ḍin",
+   "check": {
+    "kind": "reading",
+    "answer": "ḍin",
+    "distractors": [
+     "ḍan",
+     "ḍun",
+     "ḍa"
+    ]
+   },
+   "id": "u6-l2-c06",
+   "lessonId": "u6-l2",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "طٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف طاء عليه تنوين كسر، يُقرأ «ṭin».",
+   "noteEn": "Ṭaa with kasratan is read \"ṭin\", the short vowel plus an n sound.",
+   "say": "ṭin",
+   "glyph": "طٍ",
+   "nameAr": "طاء بتنوين كسر",
+   "translit": "ṭin",
+   "check": {
+    "kind": "reading",
+    "answer": "ṭin",
+    "distractors": [
+     "ṭan",
+     "ṭun",
+     "ṭa"
+    ]
+   },
+   "id": "u6-l2-c07",
+   "lessonId": "u6-l2",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ظٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ظاء عليه تنوين كسر، يُقرأ «ẓin».",
+   "noteEn": "Ẓaa with kasratan is read \"ẓin\", the short vowel plus an n sound.",
+   "say": "ẓin",
+   "glyph": "ظٍ",
+   "nameAr": "ظاء بتنوين كسر",
+   "translit": "ẓin",
+   "check": {
+    "kind": "reading",
+    "answer": "ẓin",
+    "distractors": [
+     "ẓan",
+     "ẓun",
+     "ẓa"
+    ]
+   },
+   "id": "u6-l2-c08",
+   "lessonId": "u6-l2",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

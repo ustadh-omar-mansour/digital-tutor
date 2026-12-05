@@ -1,0 +1,357 @@
+{
+ "lesson": {
+  "id": "u13-l1",
+  "unitId": "u13",
+  "order": 1,
+  "labelAr": "الوقوف على آخر الكلمة",
+  "labelEn": "Stopping on the last letter",
+  "descAr": "عند الوقوف تسقط الحركة الأخيرة وتصير ساكنة، وتنوين الفتح يصير ألفا ممدودة.",
+  "descEn": "When you stop, the last short vowel drops and becomes silent. Fathatan turns into a long aa.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كِتَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "بُ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «kitaabu» تُقرأ «kitaab».",
+   "noteEn": "When you stop on this word, \"kitaabu\" is read \"kitaab\".",
+   "say": "kitaab",
+   "glyph": "كِتَابُ",
+   "nameAr": "الوقوف على الضمة",
+   "translit": "kitaab",
+   "meaningEn": "book",
+   "check": {
+    "kind": "waqf",
+    "answer": "kitaab",
+    "distractors": [
+     "kitaabu",
+     "kitaaba",
+     "kitaabun"
+    ]
+   },
+   "id": "u13-l1-c01",
+   "lessonId": "u13-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَحْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «baḥrun» تُقرأ «baḥr».",
+   "noteEn": "When you stop on this word, \"baḥrun\" is read \"baḥr\".",
+   "say": "baḥr",
+   "glyph": "بَحْرٌ",
+   "nameAr": "الوقوف على تنوين الضم",
+   "translit": "baḥr",
+   "meaningEn": "sea",
+   "check": {
+    "kind": "waqf",
+    "answer": "baḥr",
+    "distractors": [
+     "baḥrun",
+     "baḥra",
+     "baḥrin"
+    ]
+   },
+   "id": "u13-l1-c02",
+   "lessonId": "u13-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَحْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «baḥrin» تُقرأ «baḥr».",
+   "noteEn": "When you stop on this word, \"baḥrin\" is read \"baḥr\".",
+   "say": "baḥr",
+   "glyph": "بَحْرٍ",
+   "nameAr": "الوقوف على تنوين الكسر",
+   "translit": "baḥr",
+   "meaningEn": "of a sea",
+   "check": {
+    "kind": "waqf",
+    "answer": "baḥr",
+    "distractors": [
+     "baḥrin",
+     "baḥra",
+     "baḥrun"
+    ]
+   },
+   "id": "u13-l1-c03",
+   "lessonId": "u13-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "بَحْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «baḥran» تُقرأ «baḥraa».",
+   "noteEn": "When you stop on this word, \"baḥran\" is read \"baḥraa\".",
+   "say": "baḥraa",
+   "glyph": "بَحْرًا",
+   "nameAr": "الوقوف على تنوين الفتح",
+   "translit": "baḥraa",
+   "meaningEn": "a sea",
+   "check": {
+    "kind": "waqf",
+    "answer": "baḥraa",
+    "distractors": [
+     "baḥran",
+     "baḥra",
+     "baḥr"
+    ]
+   },
+   "id": "u13-l1-c04",
+   "lessonId": "u13-l1",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِلْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «ʿilmun» تُقرأ «ʿilm».",
+   "noteEn": "When you stop on this word, \"ʿilmun\" is read \"ʿilm\".",
+   "say": "ʿilm",
+   "glyph": "عِلْمٌ",
+   "nameAr": "الوقوف على تنوين الضم",
+   "translit": "ʿilm",
+   "meaningEn": "knowledge",
+   "check": {
+    "kind": "waqf",
+    "answer": "ʿilm",
+    "distractors": [
+     "ʿilmun",
+     "ʿilma",
+     "ʿilmu"
+    ]
+   },
+   "id": "u13-l1-c05",
+   "lessonId": "u13-l1",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِلْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مٍ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «ʿilmin» تُقرأ «ʿilm».",
+   "noteEn": "When you stop on this word, \"ʿilmin\" is read \"ʿilm\".",
+   "say": "ʿilm",
+   "glyph": "عِلْمٍ",
+   "nameAr": "الوقوف على تنوين الكسر",
+   "translit": "ʿilm",
+   "meaningEn": "of knowledge",
+   "check": {
+    "kind": "waqf",
+    "answer": "ʿilm",
+    "distractors": [
+     "ʿilmin",
+     "ʿilmaa",
+     "ʿilma"
+    ]
+   },
+   "id": "u13-l1-c06",
+   "lessonId": "u13-l1",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "عِلْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مً",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "ا",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «ʿilman» تُقرأ «ʿilmaa».",
+   "noteEn": "When you stop on this word, \"ʿilman\" is read \"ʿilmaa\".",
+   "say": "ʿilmaa",
+   "glyph": "عِلْمًا",
+   "nameAr": "الوقوف على تنوين الفتح",
+   "translit": "ʿilmaa",
+   "meaningEn": "knowledge",
+   "check": {
+    "kind": "waqf",
+    "answer": "ʿilmaa",
+    "distractors": [
+     "ʿilman",
+     "ʿilm",
+     "ʿilma"
+    ]
+   },
+   "id": "u13-l1-c07",
+   "lessonId": "u13-l1",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "قَا",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "لَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «qaala» تُقرأ «qaal».",
+   "noteEn": "When you stop on this word, \"qaala\" is read \"qaal\".",
+   "say": "qaal",
+   "glyph": "قَالَ",
+   "nameAr": "الوقوف على الفتحة",
+   "translit": "qaal",
+   "meaningEn": "he said",
+   "check": {
+    "kind": "waqf",
+    "answer": "qaal",
+    "distractors": [
+     "qaala",
+     "qaalu",
+     "qaali"
+    ]
+   },
+   "id": "u13-l1-c08",
+   "lessonId": "u13-l1",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "يَذْ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بُ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «yadhhabu» تُقرأ «yadhhab».",
+   "noteEn": "When you stop on this word, \"yadhhabu\" is read \"yadhhab\".",
+   "say": "yadhhab",
+   "glyph": "يَذْهَبُ",
+   "nameAr": "الوقوف على الضمة",
+   "translit": "yadhhab",
+   "meaningEn": "he goes",
+   "check": {
+    "kind": "waqf",
+    "answer": "yadhhab",
+    "distractors": [
+     "yadhhabu",
+     "yadhhaba",
+     "yadhhabi"
+    ]
+   },
+   "id": "u13-l1-c09",
+   "lessonId": "u13-l1",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نُو",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رٌ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "عند الوقوف على «nuurun» تُقرأ «nuur».",
+   "noteEn": "When you stop on this word, \"nuurun\" is read \"nuur\".",
+   "say": "nuur",
+   "glyph": "نُورٌ",
+   "nameAr": "الوقوف على تنوين الضم",
+   "translit": "nuur",
+   "meaningEn": "light",
+   "check": {
+    "kind": "waqf",
+    "answer": "nuur",
+    "distractors": [
+     "nuurun",
+     "nuura",
+     "nuuru"
+    ]
+   },
+   "id": "u13-l1-c10",
+   "lessonId": "u13-l1",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}
