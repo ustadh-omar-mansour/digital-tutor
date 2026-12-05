@@ -113,7 +113,9 @@ function fitLines(){
   var rowH=(mp.clientHeight-padT-padB)/15;
   var cap=rowH/1.55;
   if(cap>4&&pageFont>cap)pageFont=cap;
-  lines.forEach(function(l){l.style.fontSize=pageFont.toFixed(2)+'px';});
+  /* one font size and one row height for every row, filled or blank: an even 15-row grid */
+  var allRows=[].slice.call(mp.querySelectorAll('.mline'));
+  allRows.forEach(function(l){l.style.fontSize=pageFont.toFixed(2)+'px';l.style.height=rowH.toFixed(2)+'px';l.style.lineHeight=rowH.toFixed(2)+'px';});
   lines.forEach(function(l){
     var w=l.getBoundingClientRect().width;
     if(w<=0)return;
