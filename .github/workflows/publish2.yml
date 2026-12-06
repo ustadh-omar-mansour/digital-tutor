@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Convert the imla'i sukun (U+0652) to the mushaf sukun (U+06E1) in every mushaf data file
+      - name: Silent-letter mark U+06DF -> U+0652 (the small circle this face draws) + four text repairs
         run: |
           python3 - <<'PY'
-          import glob, json, collections, os
-          OLD, NEW = '\u0652', '\u06e1'
+          import glob, json, collections, os, re
+          OLD, NEW = '\u06df', '\u0652'
           groups = [
               ('pages', sorted(glob.glob('data/mushaf/p*.json'))),
               ('lines', sorted(glob.glob('data/mushaf/lines/p*.json'))),
@@ -41,22 +41,51 @@ jobs:
               ok = delta == want
               report['groups'][name] = {
                   'files': len(files), 'changed_files': changed,
-                  'U0652_before': b[OLD], 'U0652_after': a[OLD],
-                  'U06E1_before': b[NEW], 'U06E1_after': a[NEW],
+                  'U06DF_before': b[OLD], 'U06DF_after': a[OLD],
+                  'U0652_before': b[NEW], 'U0652_after': a[NEW],
+                  'U06E1': a['\u06e1'],
                   'other_codepoints_changed': {k: v for k, v in delta.items() if k not in (OLD, NEW)},
-                  'only_sukun_changed': ok,
+                  'only_that_codepoint_changed': ok,
               }
               report['ok'] = report['ok'] and ok
               tot_b += b[OLD]
               tot_a += a[OLD]
-          report['total_U0652_before'] = tot_b
-          report['total_U0652_after'] = tot_a
-          open('data/mushaf/sukun-report.json', 'w', encoding='utf-8').write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
+          report['total_U06DF_before'] = tot_b
+          report['total_U06DF_after'] = tot_a
+          open('data/mushaf/silent-mark-report.json', 'w', encoding='utf-8').write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
           print(json.dumps(report, ensure_ascii=False, indent=1))
           if not report['ok']:
               raise SystemExit('other codepoints changed, refusing to commit')
+
+          repairs = [
+              ('data/mushaf/p415.json',
+               '\u0641\u06e1\u062a\u064e\u0631\u064e>\u066e\u0670</tajweed>',
+               '\u0641\u06e1\u062a\u064e\u0631\u064e<tajweed class=madda_normal>\u066e\u0670</tajweed>',
+               '32:3 broken tajweed tag'),
+              ('data/mushaf/lines/p223.json',
+               '\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0627\u0647\u064f',
+               '\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0649\u0670\u0647\u064f',
+               'p223 alef maksura'),
+              ('data/mushaf/lines/p225.json',
+               '\u0623\u0646\u0641\u064f\u0633\u0650\u0647\u0650\u0645\u06e1  \u06d6',
+               '\u0623\u0646\u0641\u064f\u0633\u0650\u0647\u0650\u0645\u06e1 \u06d6',
+               'p225 double space'),
+              ('data/mushaf/lines/p379.json',
+               '\u0671\u0644\u06e1\u0639\u064e\u0638\u0650\u064a\u0645\u0650 \u06e9\u200f',
+               '\u0671\u0644\u06e1\u0639\u064e\u0638\u0650\u064a\u0645\u0650 \u06e9',
+               '27:26 trailing RLM'),
+          ]
+          out = []
+          for path, old, new, label in repairs:
+              t = open(path, encoding='utf-8').read()
+              n = t.count(old)
+              if n == 1:
+                  open(path, 'w', encoding='utf-8').write(t.replace(old, new))
+              out.append({'file': path, 'repair': label, 'applied': n == 1, 'matches_found': n})
+          print(json.dumps(out, ensure_ascii=False, indent=1))
+          open('data/mushaf/text-repairs.json', 'w', encoding='utf-8').write(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
           PY
-      - name: Commit the converted data
+      - name: Commit
         run: |
           git config user.name publish-bot
           git config user.email publish-bot@users.noreply.github.com
@@ -64,7 +93,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "nothing to convert"
           else
-            total=$(python3 -c "import json;d=json.load(open('data/mushaf/sukun-report.json'));print(str(d['total_U0652_before'])+' -> '+str(d['total_U0652_after']))")
-            git commit -m "mushaf data: imla'i sukun U+0652 -> mushaf sukun U+06E1 ($total); only that codepoint changed"
+            git commit -m "mushaf data: silent-letter mark U+06DF -> U+0652 (small circle), plus the four text repairs"
             git push
           fi
