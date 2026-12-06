@@ -9,12 +9,19 @@ var st={sel:null,mode:'read',kind:'hifz',hidden:{},hideAll:false,mOnly:false,dim
 var audio=null;
 function P(){var s=D.S();s.prefs=s.prefs||{};var m=s.prefs.m||{},d={page:1,zoom:1,tr:false,nums:true,color:true,cover:'purple',hmode:'word'};for(var k in d){if(!(k in m))m[k]=d[k];}s.prefs.m=m;return m;}
 function ad(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
-function pg(n){return D.fetchJSON('data/mushaf/p'+String(n).padStart(3,'0')+'.json');}
+/* belt-and-braces: any page still holding the imla'i sukun (U+0652) renders with the mushaf sukun (U+06E1) */
+function suk(o){
+  if(typeof o==='string')return o.replace(/\u0652/g,'\u06e1');
+  if(Object.prototype.toString.call(o)==='[object Array]')return o.map(suk);
+  if(o&&typeof o==='object'){var r={};for(var k in o){if(Object.prototype.hasOwnProperty.call(o,k))r[k]=suk(o[k]);}return r;}
+  return o;
+}
+function pg(n){return D.fetchJSON('data/mushaf/p'+String(n).padStart(3,'0')+'.json').then(suk);}
 function loadPage(n){if(PC[n])return Promise.resolve(PC[n]);return pg(n).then(function(d){PC[n]=d;return d;});}
 var LC={};
 function loadLines(n){
   if(n in LC)return Promise.resolve(LC[n]);
-  return D.fetchJSON('data/mushaf/lines/p'+String(n).padStart(3,'0')+'.json').then(function(d){LC[n]=d;return d;}).catch(function(){LC[n]=null;return null;});
+  return D.fetchJSON('data/mushaf/lines/p'+String(n).padStart(3,'0')+'.json').then(suk).then(function(d){LC[n]=d;return d;}).catch(function(){LC[n]=null;return null;});
 }
 var API='https://api.quran.com/api/v4/',TF={};
 /* translation and tafsir are NOT shipped with the site: fetched live from Quran.com, like the reference does */
