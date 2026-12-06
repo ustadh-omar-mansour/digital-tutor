@@ -1,24 +1,70 @@
-name: publish2
+name: sukun
 on:
+  workflow_dispatch:
   push:
     branches: [main]
 permissions:
   contents: write
+concurrency:
+  group: sukun
 jobs:
-  publish:
+  convert:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack
+      - name: Convert the imla'i sukun (U+0652) to the mushaf sukun (U+06E1) in every mushaf data file
         run: |
-          shopt -s nullglob
-          for z in *-site.zip *-patch.zip; do
-            unzip -o "$z" && rm -f "$z"
-          done
-      - name: Commit
+          python3 - <<'PY'
+          import glob, json, collections, os
+          OLD, NEW = '\u0652', '\u06e1'
+          groups = [
+              ('pages', sorted(glob.glob('data/mushaf/p*.json'))),
+              ('lines', sorted(glob.glob('data/mushaf/lines/p*.json'))),
+              ('signs', [p for p in ['data/signs-context.json'] if os.path.exists(p)]),
+          ]
+          report = {'groups': {}, 'ok': True}
+          tot_b = tot_a = 0
+          for name, files in groups:
+              b, a = collections.Counter(), collections.Counter()
+              changed = 0
+              for f in files:
+                  t = open(f, encoding='utf-8').read()
+                  b.update(t)
+                  t2 = t.replace(OLD, NEW)
+                  if t2 != t:
+                      changed += 1
+                      open(f, 'w', encoding='utf-8').write(t2)
+                  a.update(t2)
+              moved = b[OLD] - a[OLD]
+              delta = {cp: a[cp] - b[cp] for cp in set(a) | set(b) if a[cp] != b[cp]}
+              want = {k: v for k, v in {OLD: -moved, NEW: moved}.items() if v}
+              ok = delta == want
+              report['groups'][name] = {
+                  'files': len(files), 'changed_files': changed,
+                  'U0652_before': b[OLD], 'U0652_after': a[OLD],
+                  'U06E1_before': b[NEW], 'U06E1_after': a[NEW],
+                  'other_codepoints_changed': {k: v for k, v in delta.items() if k not in (OLD, NEW)},
+                  'only_sukun_changed': ok,
+              }
+              report['ok'] = report['ok'] and ok
+              tot_b += b[OLD]
+              tot_a += a[OLD]
+          report['total_U0652_before'] = tot_b
+          report['total_U0652_after'] = tot_a
+          open('data/mushaf/sukun-report.json', 'w', encoding='utf-8').write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
+          print(json.dumps(report, ensure_ascii=False, indent=1))
+          if not report['ok']:
+              raise SystemExit('other codepoints changed, refusing to commit')
+          PY
+      - name: Commit the converted data
         run: |
           git config user.name publish-bot
           git config user.email publish-bot@users.noreply.github.com
           git add -A
-          git commit -m "Publish Digital Tutor update" || echo "nothing to commit"
-          git push
+          if git diff --cached --quiet; then
+            echo "nothing to convert"
+          else
+            total=$(python3 -c "import json;d=json.load(open('data/mushaf/sukun-report.json'));print(str(d['total_U0652_before'])+' -> '+str(d['total_U0652_after']))")
+            git commit -m "mushaf data: imla'i sukun U+0652 -> mushaf sukun U+06E1 ($total); only that codepoint changed"
+            git push
+          fi
