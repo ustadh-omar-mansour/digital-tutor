@@ -67,7 +67,9 @@
    "id": "u13-l2-c02",
    "lessonId": "u13-l2",
    "order": 2,
-   "audioUrl": ""
+   "audioUrl": "",
+   "extraNoteAr": "العلامة دي موجودة في الطبعات القديمة من مصحف المدينة، مش في الطبعات الحالية.",
+   "extraNoteEn": "This sign appears in older printings of the Madinah mushaf, not in current ones."
   },
   {
    "type": "sign",
