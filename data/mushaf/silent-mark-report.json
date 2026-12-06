@@ -14,9 +14,9 @@
   "lines": {
    "files": 604,
    "changed_files": 1,
-   "U06DF_before": 5,
+   "U06DF_before": 11,
    "U06DF_after": 0,
-   "U0652_before": 3983,
+   "U0652_before": 3977,
    "U0652_after": 3988,
    "U06E1": 37148,
    "other_codepoints_changed": {},
@@ -35,6 +35,6 @@
   }
  },
  "ok": true,
- "total_U06DF_before": 5,
+ "total_U06DF_before": 11,
  "total_U06DF_after": 0
 }
