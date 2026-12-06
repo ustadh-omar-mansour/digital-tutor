@@ -474,7 +474,7 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 .toast:empty{min-height:0!important;margin:0!important;padding:0!important;border:0!important}
 /* tighter card stage: no dead zone above the glyph */
 .player .stage{padding:4px 8px 2px;display:flex;align-items:center;justify-content:center;min-height:96px}
-.big{line-height:1.75}
+.big{line-height:1.75}.big.signcard{line-height:2.8}
 .cardbox .cmeta{margin-top:4px}
 /* completion screen: one line each, never overlapping */
 .done .bi{display:block}
