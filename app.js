@@ -482,12 +482,14 @@ function run(d,cards,pos,st,mode){
     if(locked||finished||answered[pos])return;answered[pos]=1;locked=true;var c=cards[pos];
     streak++;var last=pos===n-1,qHit=streak%S.prefs.q===0,pts=10,stars=qHit?1:0,won=false,msgs=[];
     var newComplete=mode==='lesson'&&last&&st.progress.completed.indexOf(d.lesson.id)<0;
-    if(chal&&chal.kind==='timer'&&chal.status==='running'){var r=1-chal.pct/100,b=r>=.6?15:r>=.3?10:5,bs=r>=.6?1:0;pts+=b;stars+=bs;done[pos]=1;chal.status='won';SND.win();won=true;msgs.push('⏱️ ممتاز! نجحت في تحدي التايمر (+'+b+(bs?' +1 ★':'')+')! · Timer challenge won!');applyReward(st,b,bs,'timer_bonus','فوز في تحدي التايمر');pts-=b;stars-=bs;bonusTot+=b;}
-    else if(chal&&chal.status==='running'){done[pos]=1;chal.status='won';won=true;pts+=15;SND.win();msgs.push(chal.kind==='thief'?'👮‍♂️ بطل! قبض الشرطي على اللص! (+15) · Caught the thief! (+15)':'🐱 بطل! فاجأت القطة الفأر فأسقط الجبن! (+15) · Saved the cheese! (+15)');applyReward(st,15,0,chal.kind==='thief'?'thief_caught':'cat_mouse_saved',chal.kind==='thief'?'القبض على اللص':'إنقاذ الجبن');pts-=15;bonusTot+=15;}
+    /* a lesson that is already finished awards its points once; replaying keeps the feedback only */
+    var replay=mode==='lesson'&&d.lesson&&st.progress.completed.indexOf(d.lesson.id)>-1;
+    if(chal&&chal.kind==='timer'&&chal.status==='running'){var r=1-chal.pct/100,b=r>=.6?15:r>=.3?10:5,bs=r>=.6?1:0;pts+=b;stars+=bs;done[pos]=1;chal.status='won';SND.win();won=true;msgs.push('⏱️ ممتاز! نجحت في تحدي التايمر (+'+b+(bs?' +1 ★':'')+')! · Timer challenge won!');if(!replay)applyReward(st,b,bs,'timer_bonus','فوز في تحدي التايمر');pts-=b;stars-=bs;if(!replay)bonusTot+=b;}
+    else if(chal&&chal.status==='running'){done[pos]=1;chal.status='won';won=true;pts+=15;SND.win();msgs.push(chal.kind==='thief'?'👮‍♂️ بطل! قبض الشرطي على اللص! (+15) · Caught the thief! (+15)':'🐱 بطل! فاجأت القطة الفأر فأسقط الجبن! (+15) · Saved the cheese! (+15)');if(!replay)applyReward(st,15,0,chal.kind==='thief'?'thief_caught':'cat_mouse_saved',chal.kind==='thief'?'القبض على اللص':'إنقاذ الجبن');pts-=15;if(!replay)bonusTot+=15;}
     cancelAnimationFrame(raf);
     if(chal&&won){updChal();}
-    applyReward(st,pts,stars-(newComplete?0:0),'correct_card','إجابة صحيحة ('+plain(c)+')');
-    g.totalCorrectAnswers++;g.bestStreak=Math.max(g.bestStreak,streak);sess.points+=pts+bonusTot;
+    if(!replay)applyReward(st,pts,stars-(newComplete?0:0),'correct_card','إجابة صحيحة ('+plain(c)+')');
+    g.totalCorrectAnswers++;g.bestStreak=Math.max(g.bestStreak,streak);if(!replay)sess.points+=pts+bonusTot;
     var rr=rev(c);if(mode==='review'&&rr)rr.status='mastered';
     S.attempts.push({sessionId:sess.id,cardId:c.id,result:'correct',ts:new Date().toISOString()});
     SND.ok();
@@ -515,7 +517,9 @@ function run(d,cards,pos,st,mode){
       var prev=st.progress.timings.filter(function(x){return x.lessonId===d.lesson.id;})[0];
       var acc=Math.max(0,1-mis/Math.max(n,1));
       if(prev){var ps=prev.elapsedSeconds/Math.max(prev.cardsCount,1),cs=secs/Math.max(n,1),imp=(ps-cs)/Math.max(ps,.01);if(imp>=.05&&acc>=.8){bonusP=imp>=.2?20:10;bonusS=mis===0?1:0;}}
+      var wasDone=st.progress.completed.indexOf(d.lesson.id)>-1;
       if(newComplete){compl=2;st.progress.completed.push(d.lesson.id);}
+      if(wasDone){bonusP=0;bonusS=0;}
       if(bonusP||bonusS)applyReward(st,bonusP,bonusS,'speed_bonus','مكافأة تحسّن السرعة');
       if(compl)applyReward(st,0,compl,'lesson_complete','إتمام الدرس: '+d.lesson.labelAr);
       st.progress.timings=st.progress.timings.filter(function(x){return x.lessonId!==d.lesson.id;});st.progress.timings.unshift({lessonId:d.lesson.id,elapsedSeconds:secs,cardsCount:n,mistakesCount:mis,speedBonusPoints:bonusP,completedAt:new Date().toISOString()});
