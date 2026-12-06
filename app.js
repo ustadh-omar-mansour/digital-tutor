@@ -31,11 +31,52 @@ function trimHeavy(){
   if(!freed)(S.students||[]).forEach(function(st){(st.boards||[]).forEach(function(bd){if(bd.thumb){freed+=bd.thumb.length;bd.thumb='';}});});
   return freed>0;
 }
+/* ---------- whiteboard pages live in IndexedDB: too heavy for the localStorage blob ---------- */
+var IDBDB=null,IDBOK=false,BOARDS_READY=false;
+function idbOpen(){
+  if(IDBDB)return IDBDB;
+  IDBDB=new Promise(function(res,rej){
+    try{
+      if(!window.indexedDB){rej(new Error('no indexedDB'));return;}
+      var r=indexedDB.open('dtutor',1);
+      r.onupgradeneeded=function(){try{r.result.createObjectStore('kv');}catch(e){}};
+      r.onsuccess=function(){IDBOK=true;res(r.result);};
+      r.onerror=function(){rej(r.error);};
+      r.onblocked=function(){rej(new Error('blocked'));};
+    }catch(e){rej(e);}
+  });
+  return IDBDB;
+}
+function idbPut(k,v){return idbOpen().then(function(db){return new Promise(function(res,rej){var tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=function(){res(true);};tx.onerror=function(){rej(tx.error);};tx.onabort=function(){rej(tx.error);};});});}
+function idbGet(k){return idbOpen().then(function(db){return new Promise(function(res,rej){var tx=db.transaction('kv','readonly');var q=tx.objectStore('kv').get(k);q.onsuccess=function(){res(q.result);};q.onerror=function(){rej(q.error);};});});}
+function boardsSave(){
+  if(!BOARDS_READY||!IDBOK||!S.extra)return;
+  idbPut('boards',{boards:S.extra.boards||[],boardId:S.extra.boardId||null}).catch(function(){});
+}
+var BOARDS_P=idbGet('boards').then(function(v){
+  if(v&&v.boards&&v.boards.length){
+    S.extra.boards=v.boards;
+    if(v.boardId)S.extra.boardId=v.boardId;
+    BOARDS_READY=true;
+  }else{
+    BOARDS_READY=true;
+    boardsSave(); /* first run after the move: carry over whatever the blob held */
+  }
+}).catch(function(){BOARDS_READY=true;});
+function stateText(){
+  var keep=null,strip=(IDBOK&&BOARDS_READY&&S.extra);
+  if(strip){keep=S.extra.boards;S.extra.boards=[];}
+  var txt=null;
+  try{txt=JSON.stringify(S);}catch(e){console.warn('state not serialisable',e);}
+  if(strip)S.extra.boards=keep;
+  return txt;
+}
 function save(){
-  var txt;
-  try{txt=JSON.stringify(S);}catch(e){console.warn('state not serialisable',e);return;}
+  var txt=stateText();
+  if(txt===null)return;
+  boardsSave();
   try{localStorage.setItem(KEY,txt);return;}catch(e){}
-  try{if(trimHeavy()){localStorage.setItem(KEY,JSON.stringify(S));console.warn('storage was full: oldest board thumbnails dropped');return;}}catch(e2){}
+  try{if(trimHeavy()){localStorage.setItem(KEY,stateText());console.warn('storage was full: oldest board thumbnails dropped');return;}}catch(e2){}
   console.warn('storage full: changes kept in memory only');
 }
 function active(){return S.students.filter(function(s){return s.id===S.activeId;})[0]||null;}
@@ -143,6 +184,7 @@ function cardMeta(c){
   if(c.translit)h+='<div class="ctr" lang="en" dir="ltr"><i>'+esc(c.translit)+'</i></div>';
   if(c.meaningAr)h+='<div class="cmean" lang="ar" dir="rtl">'+esc(c.meaningAr)+'</div>';
   if(c.meaningEn)h+='<div class="cmean en" lang="en" dir="ltr">'+esc(c.meaningEn)+'</div>';
+  if(c.extraNoteAr||c.extraNoteEn)h+='<div class="cnote"><span class="ar" lang="ar" dir="rtl">'+esc(c.extraNoteAr||'')+'</span>'+(c.extraNoteEn?'<span class="en" lang="en" dir="ltr">'+esc(c.extraNoteEn)+'</span>':'')+'</div>';
   if(c.ref)h+='<div class="cref">'+esc(c.ref)+'</div>';
   h+='<button class="mini" data-a="hear">🔊 اسمع · Listen</button></div>';
   return h;
@@ -224,11 +266,20 @@ function sayTTS(c){
     window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(e){}
 }
 
+
+/* the spelling circle sukun (U+0652) is not used on this site: everything shown
+   uses the mushaf sukun (U+06E1). Quran text keeps its own marks. */
+function normMarks(o){
+  if(typeof o==='string')return o.replace(/\u0652/g,'\u06E1');
+  if(Object.prototype.toString.call(o)==='[object Array]')return o.map(normMarks);
+  if(o&&typeof o==='object'){var r={};for(var k in o){if(Object.prototype.hasOwnProperty.call(o,k))r[k]=normMarks(o[k]);}return r;}
+  return o;
+}
 function lessonData(id){
   if(id==='lib-cards'){LCACHE['lib-cards']=libLesson();return Promise.resolve(LCACHE['lib-cards']);}
   if(LCACHE[id])return Promise.resolve(LCACHE[id]);
   var meta=allLessons().filter(function(l){return l.id===id;})[0];if(!meta)return Promise.reject(new Error('no lesson '+id));
-  return fetchJSON(meta.file).then(function(d){LCACHE[id]=d;return d;});
+  return fetchJSON(meta.file).then(function(d){d=normMarks(d);LCACHE[id]=d;return d;});
 }
 function stars(n,max){var h='';for(var i=0;i<max;i++)h+=i<n?'★':'<span class="off">★</span>';return '<span class="stars">'+h+'</span>';}
 function fmtT(n){n=Math.max(0,Math.round(n));var m=Math.floor(n/60),s=n%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
@@ -255,7 +306,7 @@ function route(){
   else if(parts[0]==='backup'||parts[0]==='settings'){renderNav('backup');go=backup;}
   else if(parts[0]==='lessons'){renderNav('lessons');go=lessonsPage;}
   else if(parts[0]==='mushaf'&&window.DTMushaf){renderNav('mushaf');go=function(){return window.DTMushaf.render(q);};}
-  else if(parts[0]==='board'&&window.DTBoard){renderNav('board');go=function(){return window.DTBoard.render(q);};}
+  else if(parts[0]==='board'&&window.DTBoard){renderNav('board');go=function(){return BOARDS_P.then(function(){return window.DTBoard.render(q);});};}
   else if(parts[0]==='library'&&window.DTLibrary){renderNav('library');go=function(){return window.DTLibrary.render();};}
   else if(parts[0]==='review'){renderNav('lessons');go=function(){return review();};}
   else if(parts[0]==='lesson'){renderNav('lessons');go=function(){return player(parts[1],q);};}
@@ -459,15 +510,62 @@ function run(d,cards,pos,st,mode){
     return '<div class="chal '+k+' '+s+'"><div class="ct">'+title+'</div><div class="track" dir="ltr"><span class="goal">'+goal+'</span><span class="runner" style="left:'+Math.min(92,pos2)+'%">'+runner+'</span><span class="chaser" style="left:'+Math.max(0,(s==='won'?pos2+8:Math.min(pos2,100)-14))+'%">'+chaser+'</span></div></div>';
   }
   function toastHTML(){if(!toast)return '';return toast.split('\n').map(function(l){var i=l.indexOf(' · ');return i<0?'<div class="tl">'+esc(l)+'</div>':'<div class="bi tl"><span class="ar" lang="ar" dir="rtl">'+esc(l.slice(0,i))+'</span><span class="en" lang="en" dir="ltr">'+esc(l.slice(i+3))+'</span></div>';}).join('');}
+
+/* ---------- card glyph: centre by ink, shrink until it fits ---------- */
+function inkMetrics(span){
+  var cs=getComputedStyle(span),t=span.textContent||'';
+  var fs=parseFloat(cs.fontSize)||40;
+  var cv=document.createElement('canvas').getContext('2d');
+  cv.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
+  var m=cv.measureText(t);
+  var fbA=m.fontBoundingBoxAscent||fs*0.8,fbD=m.fontBoundingBoxDescent||fs*0.25;
+  var pad=Math.ceil(fs*1.2),w=Math.max(8,Math.ceil(m.width)+pad*2),h=pad*2+Math.ceil(fs*2.2);
+  var c2=document.createElement('canvas');c2.width=w;c2.height=h;
+  var g=c2.getContext('2d');g.font=cv.font;g.textBaseline='alphabetic';g.fillStyle='#000';
+  try{g.direction='rtl';}catch(e){}
+  var base=pad+Math.ceil(fs);
+  g.fillText(t,pad,base);
+  var d=g.getImageData(0,0,w,h).data,top=-1,bot=-1,y,x;
+  for(y=0;y<h;y++){for(x=0;x<w;x++){if(d[(y*w+x)*4+3]>8){if(top<0)top=y;bot=y;break;}}}
+  if(top<0)return {asc:fbA,desc:fbD,fbA:fbA,fbD:fbD};
+  return {asc:base-top,desc:bot-base,fbA:fbA,fbD:fbD};
+}
+function fitGlyph(){
+  var stage=document.querySelector('.player>.cardbox .stage')||document.querySelector('.stage');
+  var span=stage&&stage.querySelector('.big');
+  if(!stage||!span||!span.textContent.trim())return;
+  span.style.transform='';
+  var i=0;
+  while(i++<8){
+    var im=inkMetrics(span),room=stage.clientHeight-10;
+    if(im.asc+im.desc<=room)break;
+    var fs=parseFloat(getComputedStyle(span).fontSize)||40;
+    if(fs<=18)break;
+    span.style.fontSize=Math.max(16,Math.floor(fs*room/(im.asc+im.desc)))+'px';
+  }
+  var m2=inkMetrics(span),cs=getComputedStyle(span);
+  var lh=parseFloat(cs.lineHeight)||parseFloat(cs.fontSize)*1.2;
+  var r=span.getBoundingClientRect(),sr=stage.getBoundingClientRect();
+  var baseY=r.top+(lh-m2.fbA-m2.fbD)/2+m2.fbA;
+  var inkTop=baseY-m2.asc,inkBot=baseY+m2.desc;
+  var dy=Math.round((sr.top+sr.bottom)/2-(inkTop+inkBot)/2);
+  if(Math.abs(dy)>0.5)span.style.transform='translateY('+dy+'px)';
+}
+function queueFit(){
+  requestAnimationFrame(fitGlyph);
+  setTimeout(fitGlyph,140);
+  try{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitGlyph);}catch(e){}
+}
   function draw(){
     if(finished)return;
     var c=cards[pos],len=cardLen(c),pctP=Math.round((pos+1)/n*100),flagged=!!(rev(c)&&(rev(c).reason==='flagged'||rev(c).reason==='both'));
-    var h='<div class="wrap player"><div class="hd"><a href="#/lessons" class="muted">← الدروس · Lessons</a><span class="chips"><span class="pill">'+esc(st.name)+'</span><span class="pill">'+g.pointsBalance+' pts</span><span class="pill">'+streak+'/'+S.prefs.q+' 🔥</span><span class="pill">'+g.starsBalance+' ★</span></span></div>';
-    h+='<div class="prog"><i style="width:'+pctP+'%"></i></div><div class="hd"><span>كارت '+(pos+1)+' من '+n+' · Card '+(pos+1)+' of '+n+'</span><span class="chips"><button class="mini" data-a="fm" aria-label="smaller">A−</button><button class="mini" data-a="fp" aria-label="larger">A+</button><button class="mini" data-a="snd" aria-label="sound">'+(S.prefs.sound?'🔊':'🔇')+'</button><select id="qsel" aria-label="streak">'+[2,3,5,10].map(function(v){return '<option value="'+v+'"'+(v===S.prefs.q?' selected':'')+'>⭐ كل '+v+'</option>';}).join('')+'</select></span></div>';
+    var h='<div class="wrap player"><div class="hd"><a href="#/lessons" class="muted backlink"><span class="arw">←</span><span lang="ar" dir="rtl">الدروس</span><span class="en" lang="en"> · Lessons</span></a><span class="chips"><span class="pill">'+esc(st.name)+'</span><span class="pill">'+g.pointsBalance+' pts</span><span class="pill">'+streak+'/'+S.prefs.q+' 🔥</span><span class="pill">'+g.starsBalance+' ★</span></span></div>';
+    h+='<div class="prog"><i style="width:'+pctP+'%"></i></div><div class="hd"><span class="cnt"><span class="txt" lang="ar" dir="rtl">كارت '+(pos+1)+' من '+n+'</span><span class="en" lang="en"> · Card '+(pos+1)+' of '+n+'</span><span class="num">'+(pos+1)+'/'+n+'</span></span><span class="chips"><button class="mini" data-a="fm" aria-label="smaller">A−</button><button class="mini" data-a="fp" aria-label="larger">A+</button><button class="mini" data-a="snd" aria-label="sound">'+(S.prefs.sound?'🔊':'🔇')+'</button><select id="qsel" aria-label="streak">'+[2,3,5,10].map(function(v){return '<option value="'+v+'"'+(v===S.prefs.q?' selected':'')+'>⭐ كل '+v+'</option>';}).join('')+'</select></span></div>';
     h+='<div id="chal">'+chalHTML()+'</div>';
     var gl=cardGlyph(c),hafs=(c.face==='hafs'||c.type==='quran'||c.type==='sign');
     var frag=(c.type==='sign')?signFragment((c.check&&c.check.answer)||'',false):'';
-    h+='<div class="cardbox '+(flash||'')+'"><div class="hd"><b>'+bi(d.lesson.labelAr,d.lesson.labelEn)+'</b></div><div class="stage"><span class="big script'+(hafs?' qface':'')+(len>14?' word':'')+(c.type==='sign'?' signcard':'')+'" style="font-size:'+((c.type==='sign')?'min(34px,8vw)':'min('+Math.round(cardFont(len)*1.4)+'px,20vw)')+'" dir="rtl" lang="ar">'+((c.type==='sign'&&frag)?frag:esc(gl))+'</span></div>';
+    var gs=(c.type==='sign')?'min(34px,8vw)':(len<=2?'min(56vw,340px)':(len<=6?'min(32vw,200px)':(len<=14?'min(21vw,130px)':'min('+Math.round(cardFont(len)*1.4)+'px,16vw)')));
+    h+='<div class="cardbox '+(flash||'')+'"><div class="hd"><b>'+bi(d.lesson.labelAr,d.lesson.labelEn)+'</b></div><div class="stage" style="min-height:'+((c.type==='sign')?'min(34vw,190px)':'min(70vw,400px)')+'"><span class="big script'+(hafs?' qface':'')+(len>14?' word':'')+(c.type==='sign'?' signcard':'')+'" style="font-size:'+gs+'" dir="rtl" lang="ar">'+((c.type==='sign'&&frag)?frag:esc(gl))+'</span></div>';
     h+=cardMeta(c);
     if(checkOpts&&c.check){var ck=c.check.kind||'custom',pr=CPROMPT[ck]||CPROMPT.custom;
       h+='<div class="cprompt bi"><span class="ar" lang="ar" dir="rtl">'+esc(pr[0])+'</span><span class="en" lang="en" dir="ltr">'+esc(pr[1])+'</span></div>';
@@ -479,7 +577,7 @@ function run(d,cards,pos,st,mode){
     h+='<div id="toast" class="toast" role="status">'+toastHTML()+'</div>';
     h+='<div class="row">'+btn('إجابة صحيحة','Correct','data-a="right"'+(reveal?' disabled':''),'good')+btn('أخطأ','Wrong','data-a="wrong"'+(reveal?' disabled':''),'bad')+'</div><div class="row" style="margin-top:8px">'+btn(flagged?'🚩 تم التعليم':'🚩 تعليم للمراجعة',flagged?'Flagged, tap to remove':'Flag for review','data-a="flag"','alt')+'</div></div>';
     h+='<div class="row navrow">'+btn('السابق','Previous','data-a="prev"','alt')+btn('التالي','Next','data-a="next"','alt')+'</div></div>';
-    $app.innerHTML=h;
+    $app.innerHTML=h;queueFit();
     if(pos===0)document.querySelector('[data-a="prev"]').disabled=true;
     document.getElementById('qsel').onchange=function(){S.prefs.q=parseInt(this.value,10);save();draw();};
     wide();
@@ -584,5 +682,5 @@ function backup(){
 window.DT={S:function(){return S;},save:save,active:active,esc:esc,bi:bi,btn:btn,app:$app,fetchJSON:fetchJSON,setCleanup:function(f){cleanup=f;},uid:uid,bindPicker:bindPicker,studentPicker:studentPicker};
 window.addEventListener('hashchange',route);
 document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#/lesson/"],a[href^="#/review"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route();}});
-fetchJSON('data/index.json').then(function(i){INDEX=i;return fetchJSON('data/signs-context.json').then(function(x){SIGNCTX=x||{};}).catch(function(){SIGNCTX={};});}).then(function(){route();}).catch(function(e){$app.textContent='Failed to load: '+e.message;});
+fetchJSON('data/index.json').then(function(i){INDEX=normMarks(i);return fetchJSON('data/signs-context.json').then(function(x){SIGNCTX=x||{};}).catch(function(){SIGNCTX={};});}).then(function(){route();}).catch(function(e){$app.textContent='Failed to load: '+e.message;});
 })();
