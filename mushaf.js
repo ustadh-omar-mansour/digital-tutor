@@ -299,7 +299,7 @@ function bind(){
   };
   var q=document.getElementById('msq');if(q)q.onkeydown=function(e){if(e.key==='Enter')doSearch();};
 }
-function norm(s){return s.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'').replace(/[ٱأإآ]/g,'ا').replace(/ى/g,'ي');}
+function norm(s){return String(s||'').replace(/\u0670/g,'\u0627').replace(/[\u0610-\u061A\u064B-\u065F\u06D6-\u06ED\u0640\u200C\u200D\u200E\u200F]/g,'').replace(/[\u0671\u0622\u0623\u0625]/g,'\u0627').replace(/\u0624/g,'\u0648').replace(/[\u0626\u0649\u06CC]/g,'\u064A').replace(/\u06A9/g,'\u0643').replace(/\s+/g,' ').trim();}
 function doSearch(){
   var q=document.getElementById('msq').value;st.search=q;var nq=norm(q.trim());var out=document.getElementById('mres');
   if(nq.length<2){out.innerHTML='';return;}
