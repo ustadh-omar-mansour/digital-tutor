@@ -47,7 +47,7 @@ h1,h2{margin:.2em 0}
 .stars{color:var(--gold);letter-spacing:2px;white-space:nowrap}.stars .off{color:#d8d2bd}
 .draft{font-size:10px;background:#f6e7c1;color:#7a5b00;border-radius:6px;padding:1px 6px;margin-inline-start:6px}
 .prog{height:8px;background:#ece5d1;border-radius:6px;overflow:hidden;margin:6px 0}.prog i{display:block;height:100%;background:var(--teal)}
-.player .stage{text-align:center;padding:18px 8px 10px}
+.player .stage{text-align:center;padding:26px 8px 10px}
 .big{font-size:104px;line-height:1.5;direction:rtl;display:block;word-spacing:.05em}
 .big.word{font-size:84px}
 .big span{display:inline}
@@ -474,7 +474,7 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 .toast:empty{min-height:0!important;margin:0!important;padding:0!important;border:0!important}
 /* tighter card stage: no dead zone above the glyph */
 .player .stage{padding:4px 8px 2px;display:flex;align-items:center;justify-content:center;min-height:96px}
-.big{line-height:1.05}
+.big{line-height:1.75}
 .cardbox .cmeta{margin-top:4px}
 /* completion screen: one line each, never overlapping */
 .done .bi{display:block}
