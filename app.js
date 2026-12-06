@@ -306,7 +306,7 @@ function route(){
   else if(parts[0]==='students'){renderNav('students');go=function(){return students(parts[1]);};}
   else if(parts[0]==='backup'||parts[0]==='settings'){renderNav('backup');go=backup;}
   else if(parts[0]==='lessons'){renderNav('lessons');go=lessonsPage;}
-  else if(parts[0]==='mushaf'&&window.DTMushaf){renderNav('mushaf');go=function(){return window.DTMushaf.render(q);};}
+  else if(parts[0]==='mushaf'&&window.DTMushaf){renderNav('mushaf');go=function(){var qq=parts[1]?{page:parts[1],v:q.v}:q;return window.DTMushaf.render(qq);};}
   else if(parts[0]==='board'&&window.DTBoard){renderNav('board');go=function(){return BOARDS_P.then(function(){return window.DTBoard.render(q);});};}
   else if(parts[0]==='library'&&window.DTLibrary){renderNav('library');go=function(){return window.DTLibrary.render();};}
   else if(parts[0]==='review'){renderNav('lessons');go=function(){return review();};}
