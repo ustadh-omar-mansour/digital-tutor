@@ -467,7 +467,7 @@ function run(d,cards,pos,st,mode){
     h+='<div id="chal">'+chalHTML()+'</div>';
     var gl=cardGlyph(c),hafs=(c.face==='hafs'||c.type==='quran'||c.type==='sign');
     var frag=(c.type==='sign')?signFragment((c.check&&c.check.answer)||'',false):'';
-    h+='<div class="cardbox '+(flash||'')+'"><div class="hd"><b>'+bi(d.lesson.labelAr,d.lesson.labelEn)+'</b></div><div class="stage"><span class="big script'+(hafs?' qface':'')+(len>14?' word':'')+'" style="font-size:'+((c.type==='sign')?'min(34px,8vw)':'min('+Math.round(cardFont(len)*1.4)+'px,20vw)')+'" dir="rtl" lang="ar">'+((c.type==='sign'&&frag)?frag:esc(gl))+'</span></div>';
+    h+='<div class="cardbox '+(flash||'')+'"><div class="hd"><b>'+bi(d.lesson.labelAr,d.lesson.labelEn)+'</b></div><div class="stage"><span class="big script'+(hafs?' qface':'')+(len>14?' word':'')+(c.type==='sign'?' signcard':'')+'" style="font-size:'+((c.type==='sign')?'min(34px,8vw)':'min('+Math.round(cardFont(len)*1.4)+'px,20vw)')+'" dir="rtl" lang="ar">'+((c.type==='sign'&&frag)?frag:esc(gl))+'</span></div>';
     h+=cardMeta(c);
     if(checkOpts&&c.check){var ck=c.check.kind||'custom',pr=CPROMPT[ck]||CPROMPT.custom;
       h+='<div class="cprompt bi"><span class="ar" lang="ar" dir="rtl">'+esc(pr[0])+'</span><span class="en" lang="en" dir="ltr">'+esc(pr[1])+'</span></div>';
