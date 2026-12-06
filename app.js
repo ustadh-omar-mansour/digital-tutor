@@ -172,8 +172,29 @@ function audIndex(){
   if(AUDIDX)return Promise.resolve(AUDIDX);
   return fetchJSON('data/audio/index.json').then(function(j){AUDIDX=j;return j;}).catch(function(){AUDIDX={};return AUDIDX;});
 }
+var AUDREC={};
+function playRecorded(c){
+  /* a per-card file recorded by the teacher drops in without touching code or rebuilds */
+  var src='data/audio/recorded/'+c.id+'.mp3';
+  if(AUDREC[c.id]==='miss')return Promise.resolve(false);
+  return new Promise(function(res){
+    var a=new Audio();a.preload='auto';a.src=src;
+    var done=false;
+    function ok(){if(done)return;done=true;a.removeEventListener('error',bad);AUDREC[c.id]='hit';AUDEL=a;
+      try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch(e){}
+      clearInterval(AUDTM);var pr=a.play();if(pr&&pr.catch)pr.catch(function(){});
+      res(true);}
+    function bad(){if(done)return;done=true;AUDREC[c.id]='miss';res(false);}
+    a.addEventListener('loadedmetadata',ok);
+    a.addEventListener('error',bad);
+    setTimeout(function(){if(!done){bad();}},2500);
+  });
+}
 function playCard(c){
   if(!c||!c.lessonId||!c.id)return Promise.resolve(false);
+  return playRecorded(c).then(function(hit){if(hit)return true;return playSprite(c);});
+}
+function playSprite(c){
   return audIndex().then(function(ix){
     var L=ix[c.lessonId];if(!L)return false;
     var t=L.c[c.id];if(!t)return false;
