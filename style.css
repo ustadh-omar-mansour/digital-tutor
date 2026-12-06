@@ -5,7 +5,6 @@
 @font-face{font-family:"DT Amiri";src:url(fonts/nn-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"DT Spectral";src:url(fonts/Inter-Variable.ttf);font-weight:100 900;font-display:swap}
 @font-face{font-family:"DT Spectral";src:url(fonts/Cinzel-Variable.ttf);font-weight:400 900;font-display:swap}
-@font-face{font-family:"DT Cairo";src:url(fonts/Cairo-Variable.ttf);font-weight:200 1000}
 @font-face{font-family:"DT Ruqaa";src:url(fonts/katibeh-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"DT Kufi";src:url(fonts/t-notokufi.woff2) format("woff2");font-weight:400;font-display:swap}
 :root{--ink:#092012;--ink2:#405246;--teal:#1F6B4F;--teal2:#0c3d22;--coral:#EA6113;--gold:#EA6113;--gold-deep:#c04d0d;--gold-text:#a8450c;--cream:#fbf7e9;--bg2:#f5efdc;--card:#fefcf4;--line:#ddd7c9;--ok:#1f7a45;--bad:#b3392b;--r:16px}
@@ -553,3 +552,30 @@ body.bfs #app{padding:0}
 .bsb::selection,.btb::selection,.bside ::selection,.btopbar ::selection,.bstrip ::selection{background:transparent}
 .mushaf .mtop .row.mzoomrow>.btn.sq{min-width:44px!important;min-height:44px!important;padding:0!important;font-size:17px!important;flex:0 0 auto}
 .mushaf .mtop .row.mzoomrow{flex-wrap:nowrap}
+
+/* ---------- lesson header: one row per line at every phone width ---------- */
+.player>.hd{flex-wrap:nowrap;min-width:0;gap:6px;align-items:center}
+.player>.hd .backlink{white-space:nowrap;flex:0 0 auto;display:inline-flex;align-items:center}
+.player>.hd .backlink .arw{margin-inline-end:6px}
+.player>.hd .cnt{white-space:nowrap;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;display:inline-block}
+.player>.hd .cnt .num{display:none}
+.player>.hd .chips{flex-wrap:nowrap;flex:0 0 auto;gap:5px}
+.player>.hd select{max-width:112px}
+@media(max-width:430px){
+ .player>.hd .backlink .en,.player>.hd .cnt .en{display:none}
+ .player>.hd .pill{font-size:11px;padding:2px 6px}
+ .player>.hd{gap:5px}
+ .player>.hd select{max-width:90px;font-size:12px}
+}
+@media(max-width:360px){
+ .player>.hd .cnt .num{display:inline}
+ .player>.hd .cnt .txt{display:none}
+ .player>.hd .mini{font-size:12px;padding:3px 6px;min-width:34px}
+ .player>.hd select{max-width:76px;font-size:11.5px}
+}
+/* big card glyph: tight box, ink centred by fitGlyph() in app.js */
+.player>.cardbox .stage .big{line-height:1.1}
+/* short caveat under a card meaning (e.g. an older-printing sign) */
+.cnote{font:13px/1.5 "DT Cairo",sans-serif;color:#5d5a4a;max-width:30em;margin:4px auto 0;text-align:center;display:flex;flex-direction:column;gap:2px}
+.cnote .en{font-size:12px;color:#7a7565}
+@media(max-width:430px){.cnote .en{display:none}}
