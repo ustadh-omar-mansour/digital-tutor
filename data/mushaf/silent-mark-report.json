@@ -2,10 +2,10 @@
  "groups": {
   "pages": {
    "files": 604,
-   "changed_files": 578,
-   "U06DF_before": 4054,
+   "changed_files": 0,
+   "U06DF_before": 0,
    "U06DF_after": 0,
-   "U0652_before": 0,
+   "U0652_before": 4054,
    "U0652_after": 4054,
    "U06E1": 78285,
    "other_codepoints_changed": {},
@@ -13,10 +13,10 @@
   },
   "lines": {
    "files": 604,
-   "changed_files": 573,
-   "U06DF_before": 3988,
+   "changed_files": 0,
+   "U06DF_before": 0,
    "U06DF_after": 0,
-   "U0652_before": 0,
+   "U0652_before": 3988,
    "U0652_after": 3988,
    "U06E1": 37148,
    "other_codepoints_changed": {},
@@ -24,10 +24,10 @@
   },
   "signs": {
    "files": 1,
-   "changed_files": 1,
-   "U06DF_before": 1,
+   "changed_files": 0,
+   "U06DF_before": 0,
    "U06DF_after": 0,
-   "U0652_before": 0,
+   "U0652_before": 1,
    "U0652_after": 1,
    "U06E1": 13,
    "other_codepoints_changed": {},
@@ -35,6 +35,6 @@
   }
  },
  "ok": true,
- "total_U06DF_before": 8043,
+ "total_U06DF_before": 0,
  "total_U06DF_after": 0
 }

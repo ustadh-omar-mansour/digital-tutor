@@ -2,14 +2,14 @@
  {
   "file": "data/mushaf/p415.json",
   "repair": "32:3 broken tajweed tag",
-  "applied": true,
-  "matches_found": 1
+  "applied": false,
+  "matches_found": 0
  },
  {
   "file": "data/mushaf/lines/p223.json",
   "repair": "p223 alef maksura",
-  "applied": true,
-  "matches_found": 1
+  "applied": false,
+  "matches_found": 0
  },
  {
   "file": "data/mushaf/lines/p225.json",
@@ -20,7 +20,7 @@
  {
   "file": "data/mushaf/lines/p379.json",
   "repair": "27:26 trailing RLM",
-  "applied": true,
-  "matches_found": 1
+  "applied": false,
+  "matches_found": 0
  }
 ]
