@@ -1,0 +1,555 @@
+@font-face{font-family:"DT Uthmanic HAFS";src:url(fonts/UthmanicHafs1Ver18.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DT Spectral";src:url(fonts/spectral-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DT Spectral";src:url(fonts/spectral-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"DT Amiri";src:url(fonts/nn-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DT Amiri";src:url(fonts/nn-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"DT Spectral";src:url(fonts/Inter-Variable.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:"DT Spectral";src:url(fonts/Cinzel-Variable.ttf);font-weight:400 900;font-display:swap}
+@font-face{font-family:"DT Cairo";src:url(fonts/Cairo-Variable.ttf);font-weight:200 1000}
+@font-face{font-family:"DT Ruqaa";src:url(fonts/katibeh-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DT Kufi";src:url(fonts/t-notokufi.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--ink:#092012;--ink2:#405246;--teal:#1F6B4F;--teal2:#0c3d22;--coral:#EA6113;--gold:#EA6113;--gold-deep:#c04d0d;--gold-text:#a8450c;--cream:#fbf7e9;--bg2:#f5efdc;--card:#fefcf4;--line:#ddd7c9;--ok:#1f7a45;--bad:#b3392b;--r:16px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "DT Spectral","DT Cairo",system-ui,sans-serif}
+.ar{font-family:"DT Spectral","DT Cairo","DT Amiri",sans-serif}
+.script,.big{font-family:"DT Amiri","Noto Naskh Arabic",serif}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:var(--teal2);color:#fff;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--teal) 0 50%,var(--gold) 50% 100%);display:grid;place-items:center;font:700 24px "DT Amiri";color:#fff}
+.bn{display:flex;flex-direction:column;line-height:1.15}.bn i{font-style:normal;font-size:12px;opacity:.85}
+#nav{display:flex;gap:4px}
+#nav a{color:#fff;text-decoration:none;font-size:12px;padding:6px 8px;border-radius:8px;text-align:center;line-height:1.2}
+#nav a.on{background:rgba(255,255,255,.18)}
+#nav a span{display:block}
+main{max-width:980px;margin:0 auto;padding:14px 14px 30px}
+.foot{text-align:center;font-size:12px;color:#7a7460;padding:14px}
+h1,h2{margin:.2em 0}
+.bi{display:grid;gap:2px 16px;grid-template-columns:1fr}
+.bi .ar{direction:rtl;text-align:right}.bi .en{direction:ltr;text-align:left}
+.wide .bi.side{grid-template-columns:1fr 1fr}
+.wide .bi.side .ar{order:2}.wide .bi.side .en{order:1}
+.cardbox,.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:10px 0}
+.wrap{container-type:inline-size}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.stat{flex:1;min-width:90px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.stat b{display:block;font-size:22px;color:var(--teal)}.stat small{display:block;font-size:11px;color:#6d6853}
+.btn{appearance:none;border:0;border-radius:12px;padding:10px 14px;background:var(--teal);color:#fff;font:600 15px "DT Spectral","DT Cairo";cursor:pointer;text-decoration:none;display:inline-flex;flex-direction:column;align-items:center;line-height:1.25;min-height:48px;justify-content:center}
+.btn small{font-weight:400;font-size:12px;opacity:.9}
+.btn.alt{background:var(--card);color:var(--teal2);border:1.5px solid var(--teal)}
+.btn.bad{background:var(--bad)}.btn.good{background:var(--ok)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}.row>.btn{flex:1;min-width:120px}
+.lessons{display:grid;gap:8px}
+.lrow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+.lrow .n{width:32px;height:32px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-weight:700;color:var(--teal2);flex:none}
+.lrow .t{flex:1}.lrow .t .ar{font-weight:600}.lrow .t .en{font-size:13px;color:#5d5a4a}
+.stars{color:var(--gold);letter-spacing:2px;white-space:nowrap}.stars .off{color:#d8d2bd}
+.draft{font-size:10px;background:#f6e7c1;color:#7a5b00;border-radius:6px;padding:1px 6px;margin-inline-start:6px}
+.prog{height:8px;background:#ece5d1;border-radius:6px;overflow:hidden;margin:6px 0}.prog i{display:block;height:100%;background:var(--teal)}
+.player .stage{text-align:center;padding:26px 8px 10px}
+.big{font-size:104px;line-height:1.5;direction:rtl;display:block;word-spacing:.05em}
+.big.word{font-size:84px}
+.big span{display:inline}
+.note{margin-top:6px;text-align:start}
+.note .bi{background:var(--cream);border-radius:12px;padding:10px 12px}
+.qprompt{font-weight:700}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 16px "DT Spectral","DT Cairo";cursor:pointer;min-height:48px;color:var(--ink)}
+.opt .a{direction:rtl}.opt .e{direction:ltr;color:#4d4a3c;font-weight:500}
+.opt.ok{border-color:var(--ok);background:#e6f6ec}.opt.no{border-color:var(--bad);background:#fbe9e6}
+.fb{margin-top:10px;font-weight:600}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.pill{display:inline-block;font-size:12px;border-radius:999px;padding:2px 10px;background:#e3f1ef;color:var(--teal2)}
+.pill.chk{background:#f6e7c1;color:#7a5b00}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+input[type=text],textarea,select{width:100%;font:16px "DT Spectral","DT Cairo";padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card)}
+textarea{min-height:80px}
+label{font-weight:600;display:block;margin:8px 0 4px}
+.srow{display:flex;gap:8px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px;margin:6px 0}
+.srow.on{border-color:var(--teal);background:#eef7f6}.srow .grow{flex:1}
+.muted{color:#6d6853;font-size:13px}
+.toast{position:static}
+.done{text-align:center}.done .stars{font-size:38px}
+
+.navrow>.btn{min-width:0;padding:8px 6px}
+.pill.chk{display:inline-block;margin-bottom:22px}
+.big.word{line-height:1.9}
+.pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pick .grow{flex:1;min-width:120px}.pick select{width:auto;flex:none}
+.notice{background:#eef7f6}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;color:var(--ink);text-decoration:none;position:relative}
+.tile .ic{font-size:34px}.tile.off{opacity:.55}.tile .soon{font-size:11px;color:#7a5b00;background:#f6e7c1;border-radius:6px;padding:1px 6px;margin-top:4px}
+.mini{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 8px;font:600 13px "DT Spectral","DT Cairo";cursor:pointer;min-height:32px}
+#qsel{width:auto;padding:4px 6px;font-size:13px}
+.toast{min-height:22px;text-align:center;font-size:13px;font-weight:600;color:var(--teal2);margin:4px 0}
+.cardbox.right{outline:3px solid var(--ok)}.cardbox.wrong{outline:3px solid var(--bad);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.chal{border-radius:14px;padding:8px 10px;margin:8px 0;border:2px solid var(--line);background:var(--card)}
+.chal .ct{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:14px}
+.chal .bar{height:10px;background:#ece5d1;border-radius:6px;overflow:hidden;margin-top:6px}.chal .bar i{display:block;height:100%;background:var(--ok)}
+.chal.timer.warn .bar i{background:var(--gold)}.chal.timer.urgent .bar i{background:var(--bad)}.chal.timer.urgent{border-color:var(--bad)}
+.chal.timer.expired{opacity:.6}
+.chal.won{border-color:var(--ok);background:#e6f6ec}.chal.escaped{border-color:var(--bad);background:#fbe9e6}
+.track{position:relative;height:44px;margin-top:6px;border-bottom:3px dashed #cbbf9f}
+.track span{position:absolute;bottom:2px;font-size:28px;transition:none}.track .goal{right:0}
+.shields{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.shield{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.shield .ic{font-size:34px}.shield.own{background:#fff8e1;border-color:var(--gold)}
+.shield.silver{border-top-color:#9aa5b1}.shield.gold{border-top-color:#d4a017}.shield.diamond{border-top-color:#38bdf8}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+
+svg.i{vertical-align:-.2em;display:inline-block}
+.tile .ic svg{width:34px;height:34px;color:var(--teal)}
+.shield .ic svg{width:34px;height:34px}.shield.bronze .ic{color:#b87333}.shield.silver .ic{color:#8c97a3}.shield.gold .ic{color:#d4a017}.shield.diamond .ic{color:#22a6d6}
+.track svg{width:32px;height:32px}
+.chal .ct .bi{flex:1}
+.toast{margin:14px 0 12px;min-height:84px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:#eef7f6;border:1px dashed #b9d9d6;border-radius:12px;padding:8px 12px;text-align:start;font-size:14px}
+.toast:empty{background:transparent;border-color:transparent}
+.toast .tl{margin:0}
+.mini svg{width:18px;height:18px}
+/* mushaf */
+.mushaf .mtop{padding:8px}
+.mushaf .btn{padding:4px 10px;min-height:0;width:auto;flex:none;font-size:14px;border-radius:10px}.mushaf .btn small{font-size:10px}
+.mushaf .mtop .row:first-child .btn{min-width:64px}
+.mushaf label.sm select,.mushaf label.sm input{width:100%}
+.mushaf .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.mushaf .grow{flex:1}.center{text-align:center}
+.mushaf select,.mushaf input[type=number],.mushaf input[type=search]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:100%}
+.mushaf label.sm{display:flex;flex-direction:column;font-size:11px;gap:2px;flex:1;min-width:90px}
+.mushaf label.sm:has(#mpg){flex:0 0 64px;min-width:64px}
+.tabs{display:flex;gap:6px;margin-top:6px}
+.tab{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:3px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.tab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tab small{font-size:11px;opacity:.85}
+.chk{display:inline-flex;gap:4px;align-items:center;font-size:12px}
+.sq{min-width:44px}
+.note{font-size:12px;margin:8px 2px}
+.mpage{background:#fffdf6;border:1px solid var(--line);border-radius:var(--r);padding:16px 14px;font-family:"DT Uthmanic HAFS","Amiri Quran","DT Amiri",serif;line-height:2.1;text-align:justify;margin-top:8px;word-spacing:2px}
+.mpage .shead{display:flex;flex-direction:column;align-items:center;margin:10px 0;padding:8px;border:2px solid var(--gold);border-radius:12px;background:var(--cream);font-weight:700;font-size:1.1em;text-align:center}
+.mpage .shead small{font:12px "DT Spectral","DT Cairo",sans-serif;color:#6b5a2a}
+.mpage .bsm{text-align:center;margin:6px 0;color:var(--teal2)}
+.mpage .v{cursor:pointer;border-radius:6px}
+.mpage .v.sel{background:rgba(184,134,11,.18)}
+.mpage .v.hl{background:rgba(210,85,58,.2)}
+.mpage .v.dim{opacity:.3}
+.mpage .end{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border:1.5px solid var(--gold);border-radius:50%;font-size:.6em;color:var(--gold);vertical-align:middle;font-family:"DT Spectral","DT Cairo",sans-serif;padding:0 2px}
+.mpage .w{cursor:pointer;border-radius:4px;padding:0 1px}
+.mpage .w.hid{color:transparent!important;border:0!important;user-select:none}
+.c-purple{background:#7c5cc4}.c-sky{background:#4aa3d8}.c-mint{background:#4cb88a}.c-sand{background:#d9c08a}
+.mpage .w.hid.c-purple,.mpage .w.hid.c-sky,.mpage .w.hid.c-mint,.mpage .w.hid.c-sand{color:transparent}
+.trl{direction:ltr;text-align:left;font:14px/1.5 "DT Spectral","DT Cairo",sans-serif;color:#44625f;margin:0 0 8px;padding:4px 8px;border-left:3px solid var(--gold)}
+.covers{display:inline-flex;gap:6px}.cv{width:28px;height:28px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}.cv.on{box-shadow:0 0 0 3px var(--ink)}
+.kinds{display:inline-flex;gap:6px}.kd{border:2px solid var(--kc);background:var(--card);color:var(--kc);border-radius:12px;padding:4px 10px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2}.kd.on{background:var(--kc);color:#fff}.kd small{font-size:11px}
+.badge{background:var(--coral);color:#fff;border-radius:99px;padding:0 9px;font-weight:700}
+.mrow{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.mj{flex:1;min-width:150px;text-align:start;background:none;border:0;font:inherit;cursor:pointer}
+.pill{border:1.5px solid var(--kc,#999);background:var(--card);color:var(--kc,#555);border-radius:99px;padding:2px 9px;font:inherit;font-size:12px;cursor:pointer}.pill.on{background:var(--kc);color:#fff}.pill.del{--kc:#888}
+.tafsir{margin-top:8px;padding:10px;background:var(--cream);border-radius:12px;font:19px/1.9 "DT Amiri",serif}
+.tafsir .green{color:var(--teal)}
+.sres{max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.sr{display:block;width:100%;text-align:start;padding:6px 10px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:14px;cursor:pointer}
+.small{font-size:12px}
+/* tajweed colours */
+tajweed.ham_wasl,tajweed.slnt,tajweed.laam_shamsiyah{color:#9aa0a6}
+tajweed.madda_normal{color:#c2410c}tajweed.madda_permissible{color:#d97706}tajweed.madda_necessary{color:#9a1c1c}tajweed.madda_obligatory{color:#b91c1c}
+tajweed.qalaqah{color:#0e7490}tajweed.ikhfa_shafawi,tajweed.ikhfa{color:#be185d}tajweed.iqlab{color:#4d7c0f}
+tajweed.idgham_shafawi,tajweed.idgham_ghunnah,tajweed.idgham_wo_ghunnah,tajweed.idgham_mutajanisayn,tajweed.idgham_mutaqaribain{color:#15803d}tajweed.ghunnah{color:#c2410c}
+.mushaf #msq{flex:1;min-width:0;width:auto}
+.mpage .w.hid{display:inline-block;line-height:1.2;vertical-align:middle;border-radius:6px}
+/* board */
+.board .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:5px 0}
+.board .panel{padding:8px}
+.bt-b{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:3px 9px;font:inherit;font-size:13px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2;color:var(--ink)}
+.bt-b small{font-size:10px;opacity:.8}.bt-b.on{background:var(--teal);color:#fff;border-color:var(--teal)}.bt-b:disabled{opacity:.4}
+.board select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:100%}
+.board label.sm{display:flex;flex-direction:column;font-size:11px;gap:2px}
+.bsw{display:inline-flex;gap:5px}.cdot{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}.cdot.on{box-shadow:0 0 0 3px var(--ink)}
+.stagewrap{margin-top:8px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.stage{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden}
+.bsvg{position:absolute;inset:0;width:1000px;height:640px}
+.bo{position:absolute;cursor:move;line-height:1.3;white-space:nowrap}
+.btxt{direction:rtl;line-height:1.5}
+.bnote{white-space:normal;padding:10px;font-size:22px;line-height:1.5;box-shadow:2px 3px 8px rgba(0,0,0,.2);overflow:hidden;direction:rtl;color:#333}
+.bstk svg{width:100%;height:100%}
+.bo.sel{outline:2px dashed var(--coral);outline-offset:3px}
+.so.sel{filter:drop-shadow(0 0 4px var(--coral))}
+.rz{position:absolute;width:26px;height:26px;background:var(--coral);border-radius:50%;cursor:nwse-resize;border:2px solid #fff;z-index:9}
+.stkbox{background:var(--cream);border-radius:12px;padding:6px 8px;margin:6px 0}.stk{width:44px;height:44px;font-size:26px;border:1px solid var(--line);background:var(--card);border-radius:10px;cursor:pointer;color:var(--teal)}.stk svg{width:28px;height:28px}
+.board.focus{position:fixed;inset:0;z-index:50;background:var(--cream);overflow:auto;padding:8px}
+
+body.solo .top,body.solo .foot{display:none}
+
+/* library */
+.libgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:8px 0}
+.libcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.lib .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:5px 0}.lib .grow{flex:1}
+.lib input[type=search],.lib select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-width:0}
+.lib a.bt-b{text-decoration:none}.lib .badge{background:var(--coral);color:#fff;border-radius:99px;padding:0 9px;font-weight:700}
+
+#app .sm{display:flex;flex-direction:column;font-size:11px;gap:2px}#app .sm select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+
+/* ===== identity: Ustath Omar palette and type, Adab layout ===== */
+h1,h2,.wm,.sec-title{font-family:"DT Spectral","DT Amiri",serif;font-weight:700;color:var(--teal)}
+h1{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.15}
+h2{font-size:1.25rem;line-height:1.25}
+.top{display:block;padding:0;background:#fbf7e9;color:var(--ink);border-bottom:1px solid var(--line)}
+.topin{max-width:980px;margin:0 auto;padding:0 14px;height:60px;display:flex;align-items:center}
+.brand{color:var(--ink);gap:11px}
+.mark{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--teal) 0 50%,var(--gold) 50% 100%);font:inherit}
+.bn{line-height:1.1}
+.bn .wm{font-size:1.2rem;letter-spacing:.2px;color:var(--teal)}.bn .wm em{font-style:normal;color:var(--gold-text)}
+.bn i{font:600 .75rem "DT Amiri",serif;opacity:1;color:var(--ink2);margin-top:2px}
+#nav{display:flex;gap:2px;max-width:980px;margin:0 auto;padding:0 8px;overflow-x:auto;scrollbar-width:none}
+#nav a{color:var(--ink2);font-size:12px;font-weight:600;padding:6px 10px;border-radius:0;border-bottom:3px solid transparent;flex:1;min-height:44px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}
+#nav a.on{background:none;color:var(--teal);border-bottom-color:var(--gold)}
+.mark svg{display:block}
+.foot{background:var(--teal2);color:rgba(250,245,230,.7);margin-top:20px}
+.btn{border-radius:999px;background:var(--teal);color:var(--cream)}
+.btn.alt{background:var(--card);color:var(--teal);border:1.5px solid var(--line)}
+.btn.alt:hover{border-color:var(--teal)}
+.pill{background:#f1ead3;color:var(--gold-text)}
+.prog i,.tab.on{background:var(--teal)}
+.prog i{background:linear-gradient(90deg,var(--gold),var(--gold-deep))}
+.prog{background:var(--muted,#eee7d9)}
+.stat b{color:var(--teal)}
+.pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'%3E%3Cg fill='none' stroke='%230c3d22' stroke-opacity='0.055' stroke-width='1'%3E%3Crect x='24' y='24' width='28' height='28'/%3E%3Crect x='24' y='24' width='28' height='28' transform='rotate(45 38 38)'/%3E%3C/g%3E%3C/svg%3E");background-size:76px 76px}
+/* home, Adab-style: hero, groups, course sections, cards */
+.hero{text-align:center;padding:26px 8px 18px;border-radius:0}
+.hero-mark{width:84px;height:84px;border-radius:26px;background:var(--teal);display:grid;place-items:center;margin:0 auto 12px;box-shadow:0 18px 40px rgba(9,32,18,.28)}
+.hero-mark svg{width:42px;height:42px}
+.hero p{margin:8px auto 0;color:var(--ink2);max-width:34em}
+.overall{max-width:420px;margin:16px auto 0;text-align:start}
+.overall .ov-h{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px;font-size:14px}
+.cont{display:block;max-width:420px;margin:14px auto 0;text-align:center;text-decoration:none;padding:14px;background:var(--teal);color:var(--cream);border-radius:999px;font-weight:700}
+.cont small{display:block;font-weight:400;opacity:.85}
+.grp-h{font-size:1.15rem;margin:26px 0 2px;display:flex;align-items:center;gap:8px}
+.grp-h .i{color:var(--gold-deep)}
+.grp-sub{margin:0 0 10px;color:var(--ink2);font-size:14px}
+.course{margin:12px 0}
+.course-h{font-size:1rem;margin:0}
+.course-sub{margin:0 0 8px;color:var(--ink2);font-size:13px}
+.hcard{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;text-decoration:none;color:var(--ink);min-height:68px;margin:8px 0;transition:transform .2s,box-shadow .2s,border-color .2s}
+.hcard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(9,32,18,.10);border-color:var(--gold)}
+.hcard .icon{width:48px;height:48px;border-radius:50%;background:var(--teal);color:var(--gold);display:grid;place-items:center;flex:none}
+.hcard .icon svg{width:24px;height:24px;color:var(--gold)}
+.hcard .tx{flex:1;min-width:0}
+.hcard .tx b{display:block;font-size:1rem}.hcard .tx small{display:block;color:var(--ink2);font-size:13px}
+.hcard .meta{text-align:center;flex:none;color:var(--teal)}
+.hcard .meta b{display:block;font:700 1.3rem "DT Spectral",serif;line-height:1.1}.hcard .meta span{font-size:12px;color:var(--gold-text)}
+.mpage{background:#fffdf4}
+.mpage .shead,.tafsir,.stkbox{background:var(--cream)}
+.lrow{background:var(--card)}
+.lrow .n{background:var(--bg2);color:var(--teal)}
+.hero .bi .ar,.hero .bi .en{text-align:center}
+.hero h1{margin:.1em 0}
+.hcard .tx *{direction:ltr!important;text-align:start!important}
+.hcard .tx b{font-size:1.02rem}
+.hcard .meta{min-width:64px}
+.grp-h .bi{display:inline-grid;gap:0}.grp-h .bi .ar,.grp-h .bi .en{text-align:start}
+.grp-sub,.course-h,.course-sub{text-align:start!important;direction:ltr!important}
+
+/* ===== signature shapes: star, gold rule, notched cards, weighted actions ===== */
+:root{--ok:#2f7a4a;--bad:#8a3b1f;--star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='black'%3E%3Crect x='4.5' y='4.5' width='15' height='15'/%3E%3Crect x='4.5' y='4.5' width='15' height='15' transform='rotate(45 12 12)'/%3E%3C/g%3E%3C/svg%3E");--chk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E");--crs:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
+/* section headings: star + gold rule */
+h2{display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:14px;height:14px;flex:none;background:var(--gold);-webkit-mask:var(--star) center/contain no-repeat;mask:var(--star) center/contain no-repeat}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent);min-width:16px}
+h2 .bi{display:inline-grid}
+.grp-h .i{display:none}
+/* cards: notched corners, gold edge */
+.panel,.cardbox,.srow,.lrow,.hcard,.shield,.stat,.tile{border-radius:20px 6px 20px 6px;border:1px solid var(--line);position:relative}
+.panel::before,.cardbox::before,.hcard::before{content:"";position:absolute;top:-1px;inset-inline-start:18px;width:44px;height:3px;background:var(--gold);border-radius:0 0 3px 3px}
+.hcard{overflow:hidden}
+.hcard .icon{border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px var(--card),0 0 0 4px var(--gold)}
+.lrow .n{border-radius:50%;background:var(--teal);color:var(--gold);font:700 14px "DT Spectral",serif;box-shadow:0 0 0 2px var(--card),0 0 0 3px var(--gold)}
+.lrow:hover,.hcard:hover{border-color:var(--gold)}
+.notice{background:#f5efdc}
+/* actions: primary = solid green with gold edge, secondary = outline, minor = quiet */
+.btn{border-radius:14px 14px 14px 4px;background:var(--teal);color:var(--cream);box-shadow:0 3px 0 var(--gold-deep);border:0;font-weight:700;min-height:48px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--gold-deep)}
+.btn.alt{background:transparent;color:var(--teal);border:1.5px solid rgba(12,61,34,.4);box-shadow:none;font-weight:600}
+.btn.alt:active{transform:none;background:rgba(12,61,34,.06)}
+.btn:disabled{box-shadow:none}
+.mini,.bt-b,.stk{border-radius:10px 10px 10px 3px;border:1.5px solid var(--line);background:var(--card);color:var(--teal);font-weight:600;min-height:40px}
+.bt-b.on,.tab.on,.kd.on{background:var(--teal);color:var(--cream);border-color:var(--teal);box-shadow:inset 0 -3px 0 var(--gold)}
+.bt-b small,.tab small{opacity:.8}
+.tabs{gap:0;border:1.5px solid var(--line);border-radius:14px 14px 14px 4px;overflow:hidden;background:var(--card)}
+.tab{border:0;border-radius:0;background:transparent;padding:6px 4px;min-height:46px;color:var(--teal);font-weight:600}
+.tab+.tab{border-inline-start:1px solid var(--line)}
+/* choice buttons carry the brand */
+.row>.btn.good{background:var(--teal);color:var(--cream);box-shadow:0 3px 0 var(--gold);position:relative}
+.row>.btn.bad{background:var(--card);color:var(--bad);border:2px solid var(--bad);box-shadow:none}
+.btn.good::before,.btn.bad::before{content:"";width:22px;height:22px;background:currentColor;-webkit-mask:var(--chk) center/contain no-repeat;mask:var(--chk) center/contain no-repeat;margin-bottom:2px}
+.btn.good::before{background:var(--gold)}
+.btn.bad::before{-webkit-mask-image:var(--crs);mask-image:var(--crs)}
+.opts{counter-reset:o}
+.opt{border:1.5px solid var(--line);border-radius:14px 14px 14px 4px;background:var(--card);counter-increment:o;position:relative;padding-inline-start:46px}
+.opt::before{content:counter(o);position:absolute;inset-inline-start:10px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--gold);display:grid;place-items:center;font:700 13px "DT Spectral",serif}
+.opt.ok{border-color:var(--ok);background:#e9f3ea;box-shadow:inset 0 -3px 0 var(--ok)}
+.opt.no{border-color:var(--bad);background:#f6e9e2;box-shadow:inset 0 -3px 0 var(--bad)}
+/* fields: labelled, roomy */
+input[type=text],input[type=number],input[type=search],textarea,select,#app select{min-height:44px;border:1.5px solid var(--line);border-radius:10px 10px 10px 3px;background:var(--card);padding:8px 10px;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold-deep)}
+label.sm,#app .sm,.mushaf label.sm{font:700 11px "DT Spectral","DT Cairo",sans-serif;letter-spacing:.6px;color:var(--gold-text);text-transform:uppercase;gap:4px}
+label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink)}
+/* mushaf: no clipping */
+.mushaf .mnav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mushaf .mnav label.sm:first-child{grid-column:1/-1}
+.mushaf .mnav label.sm,.mushaf .mnav label.sm:has(#mpg){flex:none;min-width:0;width:100%}
+.mushaf .mnav select,.mushaf .mnav input{width:100%;text-overflow:ellipsis}
+.mushaf .row:has(#msq){flex-wrap:wrap}
+.mushaf #msq{flex:1 1 100%;width:100%}
+.mushaf .row:has(#msq)>.btn{flex:1 1 100%}
+/* board palette */
+.bsw{display:flex;flex-direction:column;gap:8px;width:100%}
+.pg small{display:block;font:700 10px "DT Spectral",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--gold-text);margin-bottom:4px}
+.pr{display:flex;flex-wrap:wrap;gap:6px}
+.cdot{width:34px;height:34px;border:2px solid var(--card);box-shadow:0 0 0 1px rgba(9,32,18,.28)}
+.cdot.on{box-shadow:0 0 0 3px var(--gold-deep)}
+.board .row:has(#bpc){display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.board .row:has(#bpc) label.sm{white-space:nowrap;letter-spacing:.3px;min-width:0}
+.board .row:has(#bpc) select{min-width:0;width:100%}
+.board .row:has(#bpc)>.bt-b{min-width:0}
+.board .row:has(#bpc)>.bt-b[data-b=undo]{grid-column:1}.board .row:has(#bpc)>.bt-b[data-b=redo]{grid-column:2}
+.board .row:has(#bpc)>.bt-b[data-b=clear]{grid-column:1/-1}
+.board .row:has(.bsw) label.sm{white-space:nowrap}
+.cname{margin:10px 0 0;text-align:center;font:600 15px "DT Spectral","DT Cairo",sans-serif;color:var(--ink2)}.cname b{color:var(--teal);font-size:17px}.cname i{font-style:normal;color:var(--gold-text)}.checkrow{margin-top:8px;flex-wrap:wrap}.checkrow .opt{flex:1 1 90px;justify-content:center}
+
+/* ---------- board (canvas) ---------- */
+.bwrap{position:relative;display:flex;flex-direction:column;height:calc(100dvh - 168px);min-height:360px;gap:4px;padding-bottom:46px}
+.bcanvas{flex:1;min-height:0;position:relative;overflow:hidden;background:#e7e0cd;border:1px solid var(--line);border-radius:14px}
+.bcanvas canvas{position:absolute;inset:0;display:block;touch-action:none;cursor:crosshair}
+.bov{position:absolute;inset:0;pointer-events:none}
+.bedit{position:absolute;pointer-events:auto;background:rgba(255,255,255,.94);border:1px dashed var(--coral);border-radius:6px;padding:2px 6px;min-width:140px;min-height:1.5em;outline:none;resize:none;direction:rtl;color:#14213d;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.btopbar{display:flex;gap:6px;align-items:center;overflow-x:auto;padding:2px;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+.btopbar select{flex:1 1 auto;min-width:110px;max-width:220px}
+.btopbar .bt-b{flex:0 0 auto}
+.btopbar .bt-b small{white-space:nowrap}
+.btb{position:absolute;left:0;right:0;bottom:0;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 0 0;padding:2px;box-shadow:0 -6px 18px rgba(0,0,0,.10);z-index:3}
+.bhandle{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:none;border:0;font:inherit;color:var(--teal2);padding:8px;cursor:pointer;font-weight:600}
+.bhandle .hico{display:inline-block;transition:transform .2s}
+.btb.open .bhandle .hico{transform:rotate(180deg)}
+.bpanel{display:none;max-height:52vh;overflow:auto;padding:6px 6px 10px}
+.btb.open .bpanel{display:block}
+.brow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:5px 0}
+.bstrip{display:flex;gap:6px;overflow-x:auto;padding:4px}
+.bth{display:flex;flex-direction:column;gap:2px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;cursor:pointer;min-width:74px}
+.bth.on{border-color:var(--coral);box-shadow:0 0 0 2px rgba(234,97,19,.18)}
+.bth img{width:64px;height:42px;object-fit:cover;border-radius:6px;display:block}
+.bth span{font-size:10px;max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink2)}
+.btimer{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:#0c3d22;color:#fff;padding:6px 10px;border-radius:10px;display:flex;gap:10px;align-items:center;pointer-events:auto;font-size:15px}
+.btimer button{background:rgba(255,255,255,.16);border:0;color:#fff;border-radius:7px;padding:3px 8px;font:inherit;font-size:12px;cursor:pointer}
+.btoast{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(12,61,34,.94);color:#fff;padding:8px 14px;border-radius:10px;font-size:14px;transition:opacity .4s;max-width:80%}
+.btoast.out{opacity:0}
+@media(max-width:700px){
+ .bwrap{height:calc(100dvh - 118px);padding-bottom:44px}
+ .btopbar select{max-width:none;flex:1 1 60%}
+ .btopbar .bt-b span{display:none}
+ .btopbar .bt-b{padding:6px 8px}
+ .btopbar .bt-b small{font-size:10px}
+ .bpanel{max-height:42vh}
+}
+
+/* board panel compaction */
+.bpanel{max-height:38vh}
+.bpanel .bt-b{padding:5px 7px}
+.bpanel .bt-b span{font-size:11px;line-height:1.15}
+.bpanel .bt-b small{font-size:9px}
+.bpanel .bsw{display:flex;gap:4px;overflow-x:auto;flex:1 1 100%;padding:3px 0;-webkit-overflow-scrolling:touch}
+.bpanel .pg{display:flex;align-items:center;gap:3px;flex:0 0 auto}
+.bpanel .pg>small{display:none}
+.bpanel .pr{display:flex;gap:3px}
+.bpanel .cdot{width:20px;height:20px;min-width:20px}
+.bpanel .sm{font-size:11px}
+.bpanel select{font-size:12px;padding:4px 6px}
+@media(max-width:700px){.bpanel .cdot{width:26px;height:26px;min-width:26px}}
+
+/* board layout v2: side strips + compact sheet */
+.bwrap{height:calc(100dvh - 150px);padding-bottom:46px;gap:4px}
+.bmiddle{flex:1;min-height:0;display:flex;gap:6px;position:relative}
+.bside{display:flex;flex-direction:column;gap:5px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow-y:auto;flex:0 0 auto;align-items:center}
+.bsb{width:54px;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;border:1px solid var(--line);border-radius:11px;font:600 11px "DT Cairo",sans-serif;color:var(--teal2);cursor:pointer;padding:2px;line-height:1.2}
+.bsb:hover{border-color:var(--teal)}
+.bsb.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.bsb .cdot{width:22px;height:22px;border-radius:50%;display:block;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.bpal{position:absolute;right:66px;top:6px;z-index:6;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:0 12px 30px rgba(0,0,0,.16);max-width:264px}
+.bpal[hidden]{display:none}
+.palg{margin-bottom:7px}
+.palg small{display:block;font:700 10px "DT Spectral",sans-serif;letter-spacing:.5px;color:var(--gold-text);margin-bottom:3px;text-transform:uppercase}
+.palr{display:flex;flex-wrap:wrap;gap:4px}
+.bpal .cdot{width:24px;height:24px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.bpal .cdot.on{box-shadow:0 0 0 2px var(--coral)}
+.btopbar .bt-b{padding:5px 9px}
+.btopbar .bt-b span{font-size:11px}
+.btopbar .bt-b small{font-size:9px}
+@media(max-width:760px){
+  .bside{display:none}
+  .bwrap{height:calc(100dvh - 118px);padding-bottom:44px}
+  .btopbar{flex-wrap:nowrap}
+  .btopbar select{max-width:none;flex:1 1 55%;min-width:0}
+}
+
+/* printed mushaf line layout */
+.mpage.lines{display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100dvh - 220px);padding:14px 16px;line-height:1.45}
+.mline{text-align:right;text-align-last:auto;white-space:nowrap;line-height:1.55;min-height:1.55em}
+.mline .w{white-space:nowrap}
+.mline .sname{display:block;text-align:center;font-size:1.1em;color:var(--teal2);border-bottom:1px solid var(--line);padding-bottom:2px}
+.mline .end{color:var(--gold-text);font-size:.85em}
+@media(max-width:700px){.mpage.lines{min-height:60vh;padding:10px 8px;font-size:20px!important}.mline{line-height:1.9}}
+
+/* phone: compact mushaf controls so the printed page is on the first screen */
+@media(max-width:700px){
+ .mushaf .panel.mtop{padding:8px 8px 6px}
+ .mushaf .mtop .row{gap:6px;margin:0 0 6px}
+ .mushaf .mtop .row>.btn{min-width:0;min-height:34px;padding:3px 8px;font-size:13px;flex:0 0 auto}
+ .mushaf .mtop .row>.btn small{display:none}
+ .mushaf .mtop .grow.center{font-size:13px;line-height:1.2}
+ .mushaf .mtop .grow.center small{display:block;font-size:11px}
+ .mushaf .mnav{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .mushaf .mnav>label:first-child{grid-column:1/-1}
+ .mushaf .mnav label.sm{font-size:11px;line-height:1.2}
+ .mushaf .mnav select,.mushaf .mnav input{min-height:34px;font-size:13px;padding:2px 6px;margin-top:2px}
+ .mushaf .mtop input[type=search]{min-height:36px;font-size:13px;padding:4px 8px}
+ .mushaf .mtop .row>.btn[data-a=search]{min-height:36px}
+ .mushaf .mtop .tabs{margin-top:0}
+ .mushaf .mtop .tab{min-height:36px;padding:2px;font-size:13px}
+ .mushaf .mtop .tab small{font-size:10px}
+ .mushaf .mtop .opts{gap:4px;margin-top:4px}
+ .mushaf .mtop .opts .row{gap:6px;margin:0;align-items:center}
+ .mushaf .mtop .opts .row>.btn{min-width:0;min-height:32px;padding:2px 8px;font-size:13px}
+ .mushaf .mtop .opts label.chk{font-size:12px;min-height:0;gap:3px}
+ .mushaf .mtop .opts label.chk small{font-size:10px}
+ .mushaf .note.muted{font-size:11px;margin:6px 2px}
+}
+
+@media(max-width:700px){
+ .mushaf #msur,.mushaf #mjuz,.mushaf #mpg{min-height:34px!important;font-size:13px!important;padding:2px 6px!important}
+ .mushaf #msq{min-height:36px!important;font-size:13px!important;flex:1 1 55%;min-width:0}
+ .mushaf .mtop .row>.btn[data-a=search]{flex:0 0 auto!important;min-width:70px;padding:4px 10px}
+ .mushaf .mtop .opts label.chk{flex:0 0 auto;padding:4px 8px;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+ .mushaf .mtop .opts label.chk input{width:16px;height:16px;margin:0}
+ .mushaf .note.muted{font-size:10.5px;line-height:1.35}
+}
+
+/* Quran text inside a lesson card uses the mushaf face; everything else uses the UI Arabic face */
+.qface{font-family:"DT Uthmanic HAFS","DT Amiri","Noto Naskh Arabic",serif}
+
+/* HAFS ONLY: no fallback face may take over any character on the mushaf page */
+.mpage,.mpage .w,.mpage .end,.mpage .sname,.mpage .bsm{font-family:"DT Uthmanic HAFS"!important}
+
+@media(max-width:700px){.mline{line-height:1.6}}
+
+.mpage.lines .bsm{display:block;text-align:center;color:var(--teal2)}
+
+.mpage.lines{overflow:hidden}
+.mline .end{display:inline-block}
+
+.mline.mid{text-align:center!important;text-align-last:center!important}
+.mline.mid .bsm{display:inline-block;color:var(--teal2);font-size:1em}
+/* card meta (new lesson schema) */
+.cmeta{margin:8px 0 0;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.cmeta .cnm{font:700 18px "DT Spectral","DT Cairo",sans-serif;color:var(--teal)}
+.cmeta .ctr{font:15px "DT Spectral","DT Cairo",sans-serif;color:var(--gold-text)}
+.cmeta .cmean{font:15px/1.6 "DT Spectral","DT Cairo",sans-serif;color:var(--ink2)}
+.cmeta .cmean.en{direction:ltr}
+.cmeta .cref{font:12px "DT Spectral","DT Cairo",sans-serif;color:var(--gold-text);letter-spacing:.4px}
+.cmeta .mini{margin-top:6px}
+.cprompt{margin:12px 0 2px;text-align:center}
+.cprompt .ar{display:block;font:700 16px "DT Spectral","DT Cairo",sans-serif;color:var(--teal)}
+.cprompt .en{display:block;font:13px "DT Spectral","DT Cairo",sans-serif;color:var(--ink2)}
+.checkrow .opt.hasg{gap:10px;justify-content:center}
+.checkrow .opt .og{font:700 32px "DT Amiri","Noto Naskh Arabic",serif;line-height:1.1;color:var(--teal)}
+.checkrow .opt .ol{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25;gap:1px}
+.checkrow .opt .ol b{font:600 15px "DT Spectral","DT Cairo",sans-serif;color:var(--ink)}
+.checkrow .opt .ol small{font:12px "DT Spectral","DT Cairo",sans-serif;color:var(--ink2)}
+/* waqf marks: the tatweel base stays invisible so only the mark shows */
+/* real mushaf fragments for the waqf signs */
+.sgfrag{font-family:"DT Uthmanic HAFS"!important;display:inline-block;line-height:1.9;white-space:nowrap;max-width:100%}
+.sgfrag b{font-weight:400}
+.sgfrag .sgmark{font-style:normal;color:var(--gold-text);text-shadow:0 0 0 var(--gold-text)}
+.sgfrag.one{line-height:1.7}
+.checkrow .opt .sgfrag{font-size:22px;line-height:1.6}
+.toast:empty{min-height:0!important;margin:0!important;padding:0!important;border:0!important}
+/* tighter card stage: no dead zone above the glyph */
+.player .stage{padding:4px 8px 2px;display:flex;align-items:center;justify-content:center;min-height:96px}
+.big{line-height:1.75}.big.signcard{line-height:2.8}
+.cardbox .cmeta{margin-top:4px}
+/* completion screen: one line each, never overlapping */
+.done .bi{display:block}
+.done .bi .ar,.done .bi .en{display:block;text-align:center}
+/* phone: board toolbar gets its own row and the canvas fills the screen without page scroll */
+@media(max-width:700px){
+ .btopbar{flex-wrap:wrap;gap:6px}
+ .btopbar select{flex:1 1 100%;max-width:none}
+ .btopbar .bt-b{flex:1 1 0;min-width:0;padding:8px 4px}
+ .btopbar .bt-b span{display:none}
+ .btopbar .bt-b small{font-size:11px}
+ .bwrap{height:calc(100dvh - 214px);min-height:320px;padding-bottom:44px}
+}
+/* phone: mushaf options start folded so the printed page is on the first screen */
+@media(max-width:700px){
+ .mushaf .mtop.fold .mnav,.mushaf .mtop.fold .msearch,.mushaf .mtop.fold .opts{display:none}
+ .mushaf .mtop .tabs{display:flex;gap:6px;align-items:center}
+ .mushaf .mtop .mfoldb{margin-inline-start:auto;min-height:34px;padding:4px 10px;font-size:12px}
+}
+/* phone: drawing tools and colours in two fixed bars at the bottom of the board */
+@media(max-width:700px){
+ .bside{display:flex!important;flex-direction:row!important;position:fixed;left:0;right:0;z-index:7;
+   background:var(--card);border-top:1px solid var(--line);border-radius:0;padding:5px 6px;gap:5px;
+   overflow-x:auto;overflow-y:hidden;align-items:center;-webkit-overflow-scrolling:touch}
+ #bsideL{bottom:48px;box-shadow:0 -2px 8px rgba(0,0,0,.06)}
+ #bsideR{bottom:0}
+ .bside .bsb{flex:1 1 0;min-width:0;min-height:42px;padding:4px 2px;font-size:10.5px;line-height:1.1}
+ .bside{gap:4px!important;padding:5px 4px!important}
+ .bside .bsb span{font-size:11px}
+ .btb{bottom:96px}
+ .btb .bhandle{display:none}
+ .bwrap{height:calc(100dvh - 264px)!important;min-height:280px;padding-bottom:0!important}
+}
+@media(max-width:700px){ .btb{position:fixed;left:0;right:0;bottom:96px;z-index:6} }
+@media(max-width:700px){
+ .btb{border-radius:14px 14px 0 0}
+}
+
+.btb .bhandle{display:none}
+.btb:not(.open){background:none;border:0;box-shadow:none}
+
+/* board: full screen (button in the tool bar; header, nav, board picker hidden, tools stay) */
+body.bfs .top,body.bfs .foot,body.bfs .btopbar,body.bfs .bstrip{display:none!important}
+body.bfs .bwrap{position:fixed;inset:0;z-index:60;height:100dvh!important;min-height:0!important;padding:6px 6px 0!important;background:var(--cream);gap:4px}
+body.bfs .bmiddle{min-height:0}
+body.bfs .bcanvas{border-radius:10px}
+body.bfs #app{padding:0}
+@media(max-width:700px){
+  body.bfs .bwrap{padding:4px 4px 98px!important}
+  body.bfs .btb{bottom:96px}
+}
+
+/* ===== tester fixes ===== */
+/* answer reveal on the card */
+.opt.right{border-color:#1F6B4F!important;background:#e8f4ee!important;box-shadow:inset 0 0 0 2px #1F6B4F}
+.opt.bad{border-color:#b3261e!important;background:#fdeceb!important;opacity:.82}
+.reveal{margin:10px 0 2px;background:#e8f4ee;border:1px solid #1F6B4F;border-radius:12px;padding:10px 12px;text-align:center;color:#0c3d22}
+.reveal .bi .ar{font-size:17px;font-weight:700}
+.reveal .bi .en{font-size:13px;font-weight:600}
+.gnote{background:#fdf3e3;border:1px solid #e8cfa8;border-radius:12px;padding:8px 10px;margin:0 0 10px;font-size:13px;line-height:1.5;color:#6b4a12}
+.draftlist{margin-top:6px}
+/* touch targets 44px and english text 13px under buttons and chips */
+.mini{min-height:44px;min-width:44px;font-size:14px;padding:6px 10px}
+.cmeta .mini{min-height:44px;padding:8px 14px}
+.btn small{font-size:13px}
+.pill small{font-size:13px}
+.hd a.muted{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-size:13px}
+/* mushaf zoom always on the page */
+.mushaf .mzoomrow{display:flex;gap:6px;align-items:center;margin:4px 0 2px}
+.mushaf .mzoomrow .sq{min-width:44px;min-height:44px;padding:0;font-size:17px}
+/* board text tool */
+.bedit{background:#fff;border:2px solid #EA6113;border-radius:8px;padding:4px 8px;color:#14213d;min-width:160px;min-height:2.2em;box-shadow:none;outline:none}
+.bedit::placeholder{color:#8a8674;font-size:15px;font-family:"DT Cairo",sans-serif;font-weight:400}
+/* no text selection on the board tool bars */
+.bwrap,.bside,.bsb,.btb,.bpanel,.btopbar,.bstrip,.bcanvas{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.bsb::selection,.btb::selection,.bside ::selection,.btopbar ::selection,.bstrip ::selection{background:transparent}
+.mushaf .mtop .row.mzoomrow>.btn.sq{min-width:44px!important;min-height:44px!important;padding:0!important;font-size:17px!important;flex:0 0 auto}
+.mushaf .mtop .row.mzoomrow{flex-wrap:nowrap}
