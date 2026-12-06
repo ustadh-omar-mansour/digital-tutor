@@ -166,6 +166,38 @@ function signFragment(key,only){
 }
 function cardGlyph(c){return (c.glyph||'').trim()||(c.segments||[]).map(function(s){return s.text;}).join('');}
 function cardSay(c){return (c.say||c.translit||cardGlyph(c)||'').trim();}
+/* card audio: one recorded clip per card, cut from a per-lesson sprite (see data/audio/index.json) */
+var AUDIDX=null,AUDEL=null,AUDTM=0;
+function audIndex(){
+  if(AUDIDX)return Promise.resolve(AUDIDX);
+  return fetchJSON('data/audio/index.json').then(function(j){AUDIDX=j;return j;}).catch(function(){AUDIDX={};return AUDIDX;});
+}
+function playCard(c){
+  if(!c||!c.lessonId||!c.id)return Promise.resolve(false);
+  return audIndex().then(function(ix){
+    var L=ix[c.lessonId];if(!L)return false;
+    var t=L.c[c.id];if(!t)return false;
+    try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch(e){}
+    if(!AUDEL){AUDEL=new Audio();AUDEL.preload='auto';}
+    if(AUDEL.getAttribute('data-src')!==L.f){AUDEL.setAttribute('data-src',L.f);AUDEL.src=L.f;}
+    var start=t[0]/1000,end=(t[0]+t[1])/1000;
+    clearInterval(AUDTM);
+    function seek(){try{AUDEL.currentTime=start;}catch(e){}}
+    seek();
+    AUDTM=setInterval(function(){
+      if(AUDEL.paused||AUDEL.ended){clearInterval(AUDTM);return;}
+      if(AUDEL.currentTime>=end-0.03){AUDEL.pause();clearInterval(AUDTM);}
+    },30);
+    var pr=AUDEL.play();
+    if(pr&&pr.catch)pr.catch(function(){clearInterval(AUDTM);});
+    return true;
+  }).catch(function(){return false;});
+}
+function sayTTS(c){
+  try{var t=cardSay(c);if(!t)return;var u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.8;
+    var vs=window.speechSynthesis.getVoices().filter(function(x){return /^ar/i.test(x.lang);});if(vs.length)u.voice=vs[0];
+    window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(e){}
+}
 
 function lessonData(id){
   if(id==='lib-cards'){LCACHE['lib-cards']=libLesson();return Promise.resolve(LCACHE['lib-cards']);}
@@ -357,7 +389,7 @@ function run(d,cards,pos,st,mode){
     if(v===c.check.answer){verified[pos]=1;checkOpts=null;right();}
     else{recordMistake(c);SND.bad();revealAnswer(c,v);}
   }
-  function hear(){try{var c=cards[pos],t=cardSay(c);var u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.8;var vs=window.speechSynthesis.getVoices().filter(function(x){return /^ar/i.test(x.lang);});if(vs.length)u.voice=vs[0];window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(e){}}
+  function hear(){var c=cards[pos];if(!c)return;playCard(c).then(function(ok){if(!ok)sayTTS(c);});}
   function rev(c){return st.reviews.filter(function(r){return r.cardId===c.id;})[0];}
   function stop(){cancelAnimationFrame(raf);clearTimeout(advT);clearTimeout(toastT);chal=null;}
   function persist(){sess.seconds=Math.round((Date.now()-t0)/1000);if(!sessSaved&&(sess.points||sess.stars)){S.sessions.push(sess);sessSaved=true;}save();}
