@@ -25,7 +25,7 @@
    "glyph": "الْ",
    "nameAr": "أداة التعريف",
    "translit": "al",
-   "meaningEn": "the (definite article)",
+   "meaningEn": "the",
    "meaningAr": "أداة التعريف",
    "check": {
     "kind": "meaning",
@@ -70,7 +70,7 @@
     "answer": "the door",
     "distractors": [
      "the bread",
-     "the knowledge",
+     "knowledge",
      "the dawn"
     ]
    },
@@ -107,7 +107,7 @@
     "kind": "meaning",
     "answer": "the neighbour",
     "distractors": [
-     "the knowledge",
+     "knowledge",
      "the dawn",
      "the book"
     ]
@@ -144,7 +144,7 @@
    "nameAr": "اسم معرّف",
    "translit": "al-khubzu",
    "meaningEn": "the bread",
-   "meaningAr": "الطعام",
+   "meaningAr": "ما يُخبز من الدقيق",
    "check": {
     "kind": "meaning",
     "answer": "the bread",
@@ -181,11 +181,11 @@
    "glyph": "الْعِلْمُ",
    "nameAr": "اسم معرّف",
    "translit": "al-ʿilmu",
-   "meaningEn": "the knowledge",
+   "meaningEn": "knowledge",
    "meaningAr": "المعرفة",
    "check": {
     "kind": "meaning",
-    "answer": "the knowledge",
+    "answer": "knowledge",
     "distractors": [
      "the book",
      "he wrote",

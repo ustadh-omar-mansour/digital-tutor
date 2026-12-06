@@ -185,7 +185,7 @@
     "distractors": [
      "the fire",
      "the fig",
-     "the patience"
+     "patience"
     ]
    },
    "id": "u12-l3-c05",
@@ -251,9 +251,9 @@
     "kind": "meaning",
     "answer": "the fire",
     "distractors": [
-     "the patience",
+     "patience",
      "the bear",
-     "the noon"
+     "midday"
     ]
    },
    "id": "u12-l3-c07",
@@ -313,13 +313,13 @@
    "glyph": "اَلصَّبْرُ",
    "nameAr": "اسم معرّف",
    "translit": "aṣ-ṣabru",
-   "meaningEn": "the patience",
+   "meaningEn": "patience",
    "meaningAr": "الصبر على الأمر",
    "check": {
     "kind": "meaning",
-    "answer": "the patience",
+    "answer": "patience",
     "distractors": [
-     "the noon",
+     "midday",
      "the book",
      "the door"
     ]
@@ -381,11 +381,11 @@
    "glyph": "اَلظُّهْرُ",
    "nameAr": "اسم معرّف",
    "translit": "aẓ-ẓuhru",
-   "meaningEn": "the noon",
-   "meaningAr": "وقت منتصف النهار",
+   "meaningEn": "midday",
+   "meaningAr": "منتصف النهار، ووقت صلاة الظهر",
    "check": {
     "kind": "meaning",
-    "answer": "the noon",
+    "answer": "midday",
     "distractors": [
      "the door",
      "he wrote",

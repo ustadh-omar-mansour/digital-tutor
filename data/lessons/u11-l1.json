@@ -19,7 +19,7 @@
      "color": "#0c3d22"
     }
    ],
-   "noteAr": "حرف قاف من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteAr": "حرف قاف من حروف القلقلة. إذا سكن نخرجه بنبرة خفيفة.",
    "noteEn": "Qaaf is a qalqala letter. When it has a sukoon, release it with a small bounce.",
    "say": "q",
    "glyph": "قْ",
@@ -47,7 +47,7 @@
      "color": "#0c3d22"
     }
    ],
-   "noteAr": "حرف طاء من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteAr": "حرف طاء من حروف القلقلة. إذا سكن نخرجه بنبرة خفيفة.",
    "noteEn": "Ṭaa is a qalqala letter. When it has a sukoon, release it with a small bounce.",
    "say": "ṭ",
    "glyph": "طْ",
@@ -75,7 +75,7 @@
      "color": "#0c3d22"
     }
    ],
-   "noteAr": "حرف باء من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteAr": "حرف باء من حروف القلقلة. إذا سكن نخرجه بنبرة خفيفة.",
    "noteEn": "Ba is a qalqala letter. When it has a sukoon, release it with a small bounce.",
    "say": "b",
    "glyph": "بْ",
@@ -103,7 +103,7 @@
      "color": "#0c3d22"
     }
    ],
-   "noteAr": "حرف جيم من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteAr": "حرف جيم من حروف القلقلة. إذا سكن نخرجه بنبرة خفيفة.",
    "noteEn": "Jeem is a qalqala letter. When it has a sukoon, release it with a small bounce.",
    "say": "j",
    "glyph": "جْ",
@@ -131,7 +131,7 @@
      "color": "#0c3d22"
     }
    ],
-   "noteAr": "حرف دال من حروف القلقلة. إذا سكن نخرجه بنبرة قوية.",
+   "noteAr": "حرف دال من حروف القلقلة. إذا سكن نخرجه بنبرة خفيفة.",
    "noteEn": "Daal is a qalqala letter. When it has a sukoon, release it with a small bounce.",
    "say": "d",
    "glyph": "دْ",

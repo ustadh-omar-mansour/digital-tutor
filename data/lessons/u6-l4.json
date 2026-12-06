@@ -117,7 +117,7 @@
     "distractors": [
      "of a heart",
      "of knowledge",
-     "of a bread"
+     "of bread"
     ]
    },
    "id": "u6-l4-c03",
@@ -191,9 +191,9 @@
     "kind": "meaning",
     "answer": "of a heart",
     "distractors": [
-     "of a bread",
+     "of bread",
      "of a lock",
-     "of a dawn"
+     "of dawn"
     ]
    },
    "id": "u6-l4-c05",
@@ -261,14 +261,14 @@
    "glyph": "خُبْزٍ",
    "nameAr": "اسم مجرور منوّن",
    "translit": "khubzin",
-   "meaningEn": "of a bread",
+   "meaningEn": "of bread",
    "meaningAr": "خبز بالتنوين",
    "check": {
     "kind": "meaning",
-    "answer": "of a bread",
+    "answer": "of bread",
     "distractors": [
-     "of a dawn",
-     "of a sin or fault",
+     "of dawn",
+     "of sin",
      "the book"
     ]
    },
@@ -337,11 +337,11 @@
    "glyph": "فَجْرٍ",
    "nameAr": "اسم مجرور منوّن",
    "translit": "fajrin",
-   "meaningEn": "of a dawn",
+   "meaningEn": "of dawn",
    "meaningAr": "فجر بالتنوين",
    "check": {
     "kind": "meaning",
-    "answer": "of a dawn",
+    "answer": "of dawn",
     "distractors": [
      "the book",
      "the door",
@@ -375,7 +375,7 @@
    "glyph": "ذَنْبٍ",
    "nameAr": "اسم مجرور منوّن",
    "translit": "dhanbin",
-   "meaningEn": "of a sin or fault",
+   "meaningEn": "of sin",
    "meaningAr": "ذنب بالتنوين",
    "check": {
     "kind": "first",

@@ -40,7 +40,7 @@
     "answer": "the door",
     "distractors": [
      "the bread",
-     "the knowledge",
+     "knowledge",
      "the dawn"
     ]
    },
@@ -151,7 +151,7 @@
    "glyph": "الْعِلْمُ",
    "nameAr": "اسم معرّف",
    "translit": "al-ʿilmu",
-   "meaningEn": "the knowledge",
+   "meaningEn": "knowledge",
    "meaningAr": "المعرفة",
    "check": {
     "kind": "rule",
@@ -196,7 +196,7 @@
     "answer": "the dawn",
     "distractors": [
      "the dog",
-     "the roses",
+     "the rose",
      "the ink"
     ]
    },
@@ -232,7 +232,7 @@
    "nameAr": "اسم معرّف",
    "translit": "al-qamaru",
    "meaningEn": "the moon",
-   "meaningAr": "ضوء الليل",
+   "meaningAr": "جرم منير في السماء",
    "check": {
     "kind": "rule",
     "answer": "lunar",
@@ -270,7 +270,7 @@
    "nameAr": "اسم معرّف",
    "translit": "al-kalbu",
    "meaningEn": "the dog",
-   "meaningAr": "الحيوان الأليف",
+   "meaningAr": "حيوان أليف ينبح",
    "check": {
     "kind": "meaning",
     "answer": "the dog",
@@ -307,8 +307,8 @@
    "glyph": "الْوَرْدُ",
    "nameAr": "اسم معرّف",
    "translit": "al-wardu",
-   "meaningEn": "the roses",
-   "meaningAr": "الزهور",
+   "meaningEn": "the rose",
+   "meaningAr": "الورد",
    "check": {
     "kind": "rule",
     "answer": "lunar",

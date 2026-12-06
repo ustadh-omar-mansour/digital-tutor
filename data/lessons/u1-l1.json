@@ -20,7 +20,7 @@
     }
    ],
    "noteAr": "حرف ألف: بلا نقاط، ومثاله أول حرف في «أرنب».",
-   "noteEn": "Alif has no dots and makes a long \"aa\" when it carries a sound.",
+   "noteEn": "Alif has no dots. It has no short vowel of its own: after a fatha it stretches the \"a\" into a long \"aa\".",
    "say": "a",
    "check": {
     "kind": "letter",

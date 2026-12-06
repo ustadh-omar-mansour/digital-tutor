@@ -24,16 +24,16 @@
     }
    ],
    "noteAr": "تُقرأ «jinn» ومعناها: مخلوقات خفية.",
-   "noteEn": "Read \"jinn\", which means \"jinn\".",
+   "noteEn": "Read \"jinn\", which means \"hidden spirits\".",
    "say": "jinn",
    "glyph": "جِنّ",
    "nameAr": "اسم",
    "translit": "jinn",
-   "meaningEn": "jinn",
+   "meaningEn": "jinn (spirits)",
    "meaningAr": "مخلوقات خفية",
    "check": {
     "kind": "meaning",
-    "answer": "jinn",
+    "answer": "jinn (spirits)",
     "distractors": [
      "tooth, age",
      "mother",

@@ -117,7 +117,7 @@
     "distractors": [
      "a heart",
      "knowledge",
-     "a bread"
+     "bread"
     ]
    },
    "id": "u7-l4-c03",
@@ -191,9 +191,9 @@
     "kind": "meaning",
     "answer": "a heart",
     "distractors": [
-     "a bread",
+     "bread",
      "a lock",
-     "a dawn"
+     "dawn"
     ]
    },
    "id": "u7-l4-c05",
@@ -261,14 +261,14 @@
    "glyph": "خُبْزٌ",
    "nameAr": "اسم مرفوع منوّن",
    "translit": "khubzun",
-   "meaningEn": "a bread",
+   "meaningEn": "bread",
    "meaningAr": "خبز بالتنوين",
    "check": {
     "kind": "meaning",
-    "answer": "a bread",
+    "answer": "bread",
     "distractors": [
-     "a dawn",
-     "a sin or fault",
+     "dawn",
+     "sin",
      "the book"
     ]
    },
@@ -337,11 +337,11 @@
    "glyph": "فَجْرٌ",
    "nameAr": "اسم مرفوع منوّن",
    "translit": "fajrun",
-   "meaningEn": "a dawn",
+   "meaningEn": "dawn",
    "meaningAr": "فجر بالتنوين",
    "check": {
     "kind": "meaning",
-    "answer": "a dawn",
+    "answer": "dawn",
     "distractors": [
      "the book",
      "the door",
@@ -375,7 +375,7 @@
    "glyph": "ذَنْبٌ",
    "nameAr": "اسم مرفوع منوّن",
    "translit": "dhanbun",
-   "meaningEn": "a sin or fault",
+   "meaningEn": "sin",
    "meaningAr": "ذنب بالتنوين",
    "check": {
     "kind": "first",
