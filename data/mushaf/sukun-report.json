@@ -1,0 +1,37 @@
+{
+ "groups": {
+  "pages": {
+   "files": 604,
+   "changed_files": 604,
+   "U0652_before": 78285,
+   "U0652_after": 0,
+   "U06E1_before": 0,
+   "U06E1_after": 78285,
+   "other_codepoints_changed": {},
+   "only_sukun_changed": true
+  },
+  "lines": {
+   "files": 604,
+   "changed_files": 604,
+   "U0652_before": 37148,
+   "U0652_after": 0,
+   "U06E1_before": 0,
+   "U06E1_after": 37148,
+   "other_codepoints_changed": {},
+   "only_sukun_changed": true
+  },
+  "signs": {
+   "files": 1,
+   "changed_files": 0,
+   "U0652_before": 0,
+   "U0652_after": 0,
+   "U06E1_before": 13,
+   "U06E1_after": 13,
+   "other_codepoints_changed": {},
+   "only_sukun_changed": true
+  }
+ },
+ "ok": true,
+ "total_U0652_before": 115433,
+ "total_U0652_after": 0
+}
