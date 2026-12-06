@@ -20,9 +20,24 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function blank(){return {v:2,activeId:null,students:[],sessions:[],attempts:[],prefs:{q:3,sound:true,font:1},extra:{}};}
 function G0(){return {starsBalance:0,totalStarsEarned:0,pointsBalance:0,totalCorrectAnswers:0,bestStreak:0,ownedShields:[],featuredShieldId:null,certificates:[],log:[]};}
 function normStudent(s){s.g=Object.assign(G0(),s.g||{});s.reviews=s.reviews||[];s.marks=s.marks||[];s.progress=s.progress||{completed:[],timings:[],last:null};return s;}
-function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===2){s=Object.assign(blank(),s);s.students.forEach(normStudent);return s;}}catch(e){}return blank();}
+function load(){var raw=null;try{raw=localStorage.getItem(KEY);var s=JSON.parse(raw);if(s&&s.v===2){s=Object.assign(blank(),s);s.students.forEach(normStudent);return s;}}catch(e){try{if(raw)localStorage.setItem(KEY+':corrupt',raw.slice(0,200000));}catch(e2){}console.warn('state unreadable, starting fresh (backup kept)');}return blank();}
 var S=load();
-function save(){localStorage.setItem(KEY,JSON.stringify(S));}
+/* thumbnails are the heavy part of saved state; drop the oldest ones before giving up on a full quota */
+function trimHeavy(){
+  var freed=0;
+  (S.students||[]).forEach(function(st){
+    if(st.boards&&st.boards.length){st.boards.forEach(function(bd,i){if(i>=8&&bd.thumb){freed+=bd.thumb.length;bd.thumb='';}});}
+  });
+  if(!freed)(S.students||[]).forEach(function(st){(st.boards||[]).forEach(function(bd){if(bd.thumb){freed+=bd.thumb.length;bd.thumb='';}});});
+  return freed>0;
+}
+function save(){
+  var txt;
+  try{txt=JSON.stringify(S);}catch(e){console.warn('state not serialisable',e);return;}
+  try{localStorage.setItem(KEY,txt);return;}catch(e){}
+  try{if(trimHeavy()){localStorage.setItem(KEY,JSON.stringify(S));console.warn('storage was full: oldest board thumbnails dropped');return;}}catch(e2){}
+  console.warn('storage full: changes kept in memory only');
+}
 function active(){return S.students.filter(function(s){return s.id===S.activeId;})[0]||null;}
 function realStudents(){return S.students.filter(function(s){return !s.guest;});}
 function guestStudent(){
