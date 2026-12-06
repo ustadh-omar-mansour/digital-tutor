@@ -2,10 +2,10 @@
  "groups": {
   "pages": {
    "files": 604,
-   "changed_files": 0,
-   "U06DF_before": 0,
+   "changed_files": 1,
+   "U06DF_before": 1,
    "U06DF_after": 0,
-   "U0652_before": 4054,
+   "U0652_before": 4053,
    "U0652_after": 4054,
    "U06E1": 78285,
    "other_codepoints_changed": {},
@@ -35,6 +35,6 @@
   }
  },
  "ok": true,
- "total_U06DF_before": 0,
+ "total_U06DF_before": 1,
  "total_U06DF_after": 0
 }
