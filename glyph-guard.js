@@ -54,6 +54,30 @@ const checkCard = (inkOfSrc) => {
            skew: Math.round(Math.abs(above - below)), stageH: Math.round(sr.height) };
 };
 
+
+/* the site must show the mushaf sukun (U+06E1), never the spelling circle (U+0652),
+   and the card font must actually draw it (not .notdef / tofu) */
+const checkMarks = () => {
+  const stage = document.querySelector('.player>.cardbox .stage') || document.querySelector('.stage');
+  const span = stage && stage.querySelector('.big');
+  const fam = span ? getComputedStyle(span).fontFamily : getComputedStyle(document.body).fontFamily;
+  const px = span ? parseFloat(getComputedStyle(span).fontSize) : 40;
+  const raster = (ch) => {
+    const c = document.createElement('canvas'); c.width = c.height = Math.max(48, Math.ceil(px * 1.6));
+    const g = c.getContext('2d');
+    g.font = Math.min(64, px) + 'px ' + fam; g.textBaseline = 'middle'; g.fillStyle = '#000';
+    try { g.direction = 'rtl'; } catch (e) {}
+    g.fillText(ch, c.width / 2, c.height / 2);
+    const d = g.getImageData(0, 0, c.width, c.height).data;
+    let ink = 0, sig = '';
+    for (let i = 3; i < d.length; i += 4) { if (d[i] > 8) { ink++; sig += '1'; } else sig += '0'; }
+    return { ink, sig };
+  };
+  const real = raster('\u06E1'), notdef = raster('\uE000');
+  return { circle: (document.body.innerText || '').indexOf('\u0652') > -1,
+           tofu: real.ink === 0 || real.sig === notdef.sig, font: fam };
+};
+
 const checkHeader = () => {
   const rows = [...document.querySelectorAll('.player>.hd')];
   const out = { rows: rows.map(h => Math.round(h.getBoundingClientRect().height)), pillRows: 0, cntH: 0, cardTop: null };
@@ -85,6 +109,11 @@ const checkHeader = () => {
       });
       if (!sig) break;
       cardViews++;
+      if (cardViews === 1 || guard === 0) {
+        const mk = await p.evaluate(checkMarks);
+        if (mk.circle) fails.push({ id, why: 'spelling circle sukun U+0652 shown', txt: '', fs: '', overTop: 0, overBot: 0, above: 0, below: 0 });
+        if (mk.tofu) fails.push({ id, why: 'mushaf sukun U+06E1 not drawn by ' + mk.font, txt: '', fs: '', overTop: 0, overBot: 0, above: 0, below: 0 });
+      }
       const r = await p.evaluate(checkCard, inkOf.toString());
       if (r && (r.overTop > 0.5 || r.overBot > 0.5)) fails.push(Object.assign({ id, why: 'clipped' }, r));
       else if (r && r.skew > Math.max(8, Math.round(r.stageH * 0.16))) fails.push(Object.assign({ id, why: 'off-centre' }, r));
