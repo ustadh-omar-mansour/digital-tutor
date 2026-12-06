@@ -1,87 +1,47 @@
-name: sukun
+name: search-index
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
   contents: write
 concurrency:
-  group: sukun
+  group: search-index
 jobs:
-  convert:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Silent-letter mark U+06DF -> U+0652 (the small circle this face draws) + four text repairs
+      - name: Rebuild data/mushaf/search.json from the page text with norm()
         run: |
           python3 - <<'PY'
-          import glob, json, collections, os, re
-          OLD, NEW = '\u06df', '\u0652'
-          groups = [
-              ('pages', sorted(glob.glob('data/mushaf/p*.json'))),
-              ('lines', sorted(glob.glob('data/mushaf/lines/p*.json'))),
-              ('signs', [p for p in ['data/signs-context.json'] if os.path.exists(p)]),
-          ]
-          report = {'groups': {}, 'ok': True}
-          tot_b = tot_a = 0
-          for name, files in groups:
-              b, a = collections.Counter(), collections.Counter()
-              changed = 0
-              for f in files:
-                  t = open(f, encoding='utf-8').read()
-                  b.update(t)
-                  t2 = t.replace(OLD, NEW)
-                  if t2 != t:
-                      changed += 1
-                      open(f, 'w', encoding='utf-8').write(t2)
-                  a.update(t2)
-              moved = b[OLD] - a[OLD]
-              delta = {cp: a[cp] - b[cp] for cp in set(a) | set(b) if a[cp] != b[cp]}
-              want = {k: v for k, v in {OLD: -moved, NEW: moved}.items() if v}
-              ok = delta == want
-              report['groups'][name] = {
-                  'files': len(files), 'changed_files': changed,
-                  'U06DF_before': b[OLD], 'U06DF_after': a[OLD],
-                  'U0652_before': b[NEW], 'U0652_after': a[NEW],
-                  'U06E1': a['\u06e1'],
-                  'other_codepoints_changed': {k: v for k, v in delta.items() if k not in (OLD, NEW)},
-                  'only_that_codepoint_changed': ok,
-              }
-              report['ok'] = report['ok'] and ok
-              tot_b += b[OLD]
-              tot_a += a[OLD]
-          report['total_U06DF_before'] = tot_b
-          report['total_U06DF_after'] = tot_a
-          open('data/mushaf/silent-mark-report.json', 'w', encoding='utf-8').write(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
-          print(json.dumps(report, ensure_ascii=False, indent=1))
-          if not report['ok']:
-              raise SystemExit('other codepoints changed, refusing to commit')
-
-          repairs = [
-              ('data/mushaf/p415.json',
-               '\u0641\u06e1\u062a\u064e\u0631\u064e>\u066e\u0670</tajweed>',
-               '\u0641\u06e1\u062a\u064e\u0631\u064e<tajweed class=madda_normal>\u066e\u0670</tajweed>',
-               '32:3 broken tajweed tag'),
-              ('data/mushaf/lines/p223.json',
-               '\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0627\u0647\u064f',
-               '\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0649\u0670\u0647\u064f',
-               'p223 alef maksura'),
-              ('data/mushaf/lines/p225.json',
-               '\u0623\u0646\u0641\u064f\u0633\u0650\u0647\u0650\u0645\u06e1  \u06d6',
-               '\u0623\u0646\u0641\u064f\u0633\u0650\u0647\u0650\u0645\u06e1 \u06d6',
-               'p225 double space'),
-              ('data/mushaf/lines/p379.json',
-               '\u0671\u0644\u06e1\u0639\u064e\u0638\u0650\u064a\u0645\u0650 \u06e9\u200f',
-               '\u0671\u0644\u06e1\u0639\u064e\u0638\u0650\u064a\u0645\u0650 \u06e9',
-               '27:26 trailing RLM'),
-          ]
+          import glob, json, re
+          DEL = re.compile('[\u0610-\u061A\u064B-\u065F\u06D6-\u06ED\u0640\u200C\u200D\u200E\u200F]')
+          TR = str.maketrans({0x0671: 0x0627, 0x0622: 0x0627, 0x0623: 0x0627, 0x0625: 0x0627,
+                              0x0624: 0x0648, 0x0626: 0x064A, 0x0649: 0x064A, 0x06CC: 0x064A, 0x06A9: 0x0643})
+          def norm(s):
+              s = str(s or '').replace('\u0670', '\u0627')
+              s = DEL.sub('', s)
+              s = s.translate(TR)
+              return re.sub(r'\s+', ' ', s).strip()
           out = []
-          for path, old, new, label in repairs:
-              t = open(path, encoding='utf-8').read()
-              n = t.count(old)
-              if n == 1:
-                  open(path, 'w', encoding='utf-8').write(t.replace(old, new))
-              out.append({'file': path, 'repair': label, 'applied': n == 1, 'matches_found': n})
-          print(json.dumps(out, ensure_ascii=False, indent=1))
-          open('data/mushaf/text-repairs.json', 'w', encoding='utf-8').write(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
+          for pg in range(1, 605):
+              d = json.load(open('data/mushaf/p%03d.json' % pg, encoding='utf-8'))
+              for v in d['verses']:
+                  out.append([v['k'], pg, norm(v['u'])])
+          assert len(out) == 6236, len(out)
+          bad = [x for x in out if '  ' in x[2] or x[2] != x[2].strip() or DEL.search(x[2])]
+          assert not bad, bad[:3]
+          byk = {x[0]: x[2] for x in out}
+          spot = [('الكتاب', '2:2'), ('العالمين', '1:2'), ('لا ريب فيه', '2:2')]
+          for needle, key in spot:
+              hits = [x[0] for x in out if needle in x[2]]
+              assert hits and hits[0] == key, (needle, hits[:3])
+          new = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+          old = open('data/mushaf/search.json', encoding='utf-8').read()
+          print('entries', len(out), 'changed', new != old)
+          if new != old:
+              open('data/mushaf/search.json', 'w', encoding='utf-8').write(new)
           PY
       - name: Commit
         run: |
@@ -89,8 +49,8 @@ jobs:
           git config user.email publish-bot@users.noreply.github.com
           git add -A
           if git diff --cached --quiet; then
-            echo "nothing to convert"
+            echo "index already current"
           else
-            git commit -m "mushaf data: silent-letter mark U+06DF -> U+0652 (small circle), plus the four text repairs"
+            git commit -m "mushaf: rebuild the search index with the new norm()"
             git push
           fi
