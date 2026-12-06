@@ -591,3 +591,14 @@ body.bfs #app{padding:0}
 .player>.cardbox>.row+.row{margin-top:10px!important}
 .player>.hd .chips{flex:0 1 auto;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .player>.hd .chips::-webkit-scrollbar{display:none}
+
+/* header survives a large font scale: rows grow, nothing clips or runs off-screen */
+.top .topin{height:auto;min-height:46px;padding-top:6px;padding-bottom:6px;align-items:center}
+.top .brand{flex:0 1 auto;min-width:0}
+.top .bn{min-width:0}
+.top .bn .wm,.top .bn i{overflow:hidden;text-overflow:ellipsis}
+#nav{flex-wrap:wrap;row-gap:0;overflow-x:auto;scrollbar-width:none}
+#nav::-webkit-scrollbar{display:none}
+#nav a{white-space:nowrap}
+/* long bilingual labels wrap instead of pushing the page sideways at a large font scale */
+.bi,.bi .ar,.bi .en,.lrow .t,.lrow .t .ar,.lrow .t .en,.cardbox .hd b{min-width:0;overflow-wrap:anywhere;word-break:normal}
