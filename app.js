@@ -192,7 +192,11 @@ function playRecorded(c){
 }
 function playCard(c){
   if(!c||!c.lessonId||!c.id)return Promise.resolve(false);
-  return playRecorded(c).then(function(hit){if(hit)return true;return playSprite(c);});
+  return audIndex().then(function(ix){
+    var rec=(ix&&ix.rec)||[];
+    if(rec.indexOf(c.id)<0)return playSprite(c);   /* no recording yet: go straight to the sprite, no probe */
+    return playRecorded(c).then(function(hit){return hit?true:playSprite(c);});
+  }).catch(function(){return false;});
 }
 function playSprite(c){
   return audIndex().then(function(ix){
