@@ -76,7 +76,7 @@ function lineBlock(LN,d,sur,pr){
   for(var li=1;li<=15;li++){
     var l=byN[li],bn=banners[li];
     out+='<div class="mline'+(bn&&bn.t==='bsm'?' mid':'')+'">';
-    if(!l){if(bn&&bn.t==='name'){out+='<span class="sname">'+esc(chap(bn.s).ar)+'</span>';}else if(bn&&bn.t==='bsm'&&bn.s!==9){out+='<span class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
+    if(!l){if(bn&&bn.t==='name'){out+='<span class="sname">'+esc(chap(bn.s).ar)+'</span>';}else if(bn&&bn.t==='bsm'&&bn.s!==9){out+='<span class="bsm">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ</span>';}out+='</div>';continue;}
     out+=l.w.map(function(w){
       if(w.e)return '<span class="end">'+esc(w.t)+'</span> ';
       var cls='w';
@@ -183,7 +183,7 @@ function draw(){
   else d.verses.forEach(function(v,idx){
     var n=+v.k.split(':')[1],sid=+v.k.split(':')[0];
     if(n===1){var c=chap(sid);h+='<div class="shead"><span>'+esc(c.ar)+'</span><small>'+esc(c.tr)+' · '+esc(c.en)+' · '+c.v+' ayahs · '+(c.place==='makkah'?'Makkah':'Madinah')+'</small></div>';
-      if(sid!==1&&sid!==9)h+='<div class="bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>';}
+      if(sid!==1&&sid!==9)h+='<div class="bsm">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ</div>';}
     var cls='v'+(st.sel===v.k?' sel':'')+(st.hl===v.k?' hl':'');
     if(st.mode==='mistakes'&&st.dim&&!marks().some(function(m){return m.k===v.k;}))cls+=' dim';
     h+='<span class="'+cls+'" data-v="'+v.k+'">';
