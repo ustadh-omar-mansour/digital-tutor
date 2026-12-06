@@ -181,7 +181,31 @@ function edGeom(o){
 function placeEditor(){
   if(!openEd||!openObj)return;
   var g=edGeom(openObj);
-  openEd.style.left=g.left+'px';openEd.style.top=g.py+'px';openEd.style.width=g.w+'px';openEd.style.font=g.fs+'px '+faceCss(openObj.f);
+  openEd.style.left=g.left+'px';openEd.style.top=g.py+'px';openEd.style.font=g.fs+'px '+faceCss(openObj.f);
+  fitEditor();
+}
+/* keep the typing box readable and above the keyboard: grow it to the text, then pull it into the visible band */
+function fitEditor(){
+  var ed=openEd;if(!ed||!ovEl)return;
+  var vv=window.visualViewport,visH=vv?vv.height:window.innerHeight,offT=vv?vv.offsetTop:0;
+  var box=ovEl.getBoundingClientRect();
+  var pageW=Math.max(160,box.width-8);
+  var g=document.createElement('canvas').getContext('2d');
+  g.font=ed.style.font;
+  var need=160;
+  String(ed.value||'').split('\n').forEach(function(l){need=Math.max(need,Math.ceil(g.measureText(l||' ').width)+18);});
+  var w=Math.min(pageW,need);
+  ed.style.width=w+'px';
+  var left=Math.min(Math.max(4,(parseFloat(ed.style.left)||0)),Math.max(4,box.width-w-4));
+  ed.style.left=left+'px';
+  ed.style.height='auto';
+  var maxH=Math.max(88,Math.min(box.height-8,Math.round(visH*0.42)));
+  var h=Math.min(ed.scrollHeight,maxH);
+  ed.style.height=h+'px';
+  ed.style.overflowY=ed.scrollHeight>maxH+1?'auto':'hidden';
+  var r=ed.getBoundingClientRect();
+  var over=r.bottom-(offT+visH-10);
+  if(over>0){var top=Math.max(2,(parseFloat(ed.style.top)||0)-over);ed.style.top=top+'px';}
 }
 function noScroll(){
   try{if(wrapEl){wrapEl.scrollLeft=0;wrapEl.scrollTop=0;}if(ovEl){ovEl.scrollLeft=0;ovEl.scrollTop=0;}}catch(e){}
@@ -196,12 +220,14 @@ function openEditor(o){
   ed.rows=1;
   var g0=edGeom(o);
   ed.style.font=g0.fs+'px '+faceCss(o.f);
-  ed.style.width=g0.w+'px';ed.style.maxWidth='calc(100% - 8px)';
+  ed.style.maxWidth='100%';
   ed.style.left=g0.left+'px';ed.style.top=g0.py+'px';
   ovEl.appendChild(ed);
   openEd=ed;openObj=o;
   noScroll();
-  ed.addEventListener('scroll',noScroll,{passive:true});
+  fitEditor();
+  ed.addEventListener('input',fitEditor);
+  if(window.visualViewport){window.visualViewport.addEventListener('resize',fitEditor);window.visualViewport.addEventListener('scroll',fitEditor);}
   try{cv.style.willChange='transform';lv.style.willChange='transform';}catch(e){}
   requestAnimationFrame(function(){draw();});
   setTimeout(function(){draw();},160);
@@ -209,7 +235,9 @@ function openEditor(o){
   setTimeout(function(){armed=true;},200);
   function close(save){
     if(closed)return;closed=true;
-    var v=ed.value;ed.remove();if(openEd===ed){openEd=null;openObj=null;}
+    var v=ed.value;ed.removeEventListener('input',fitEditor);
+    if(window.visualViewport){window.visualViewport.removeEventListener('resize',fitEditor);window.visualViewport.removeEventListener('scroll',fitEditor);}
+    ed.remove();if(openEd===ed){openEd=null;openObj=null;}
     try{cv.style.willChange='';lv.style.willChange='';}catch(e){}
     if(!save||!v.trim()){cur().objs=cur().objs.filter(function(x){return x!==o;});T.sel=null;}
     else o.text=v;
