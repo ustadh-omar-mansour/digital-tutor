@@ -233,6 +233,8 @@ function lessonData(id){
 function stars(n,max){var h='';for(var i=0;i<max;i++)h+=i<n?'★':'<span class="off">★</span>';return '<span class="stars">'+h+'</span>';}
 function fmtT(n){n=Math.max(0,Math.round(n));var m=Math.floor(n/60),s=n%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
 /* ---------- nav / router ---------- */
+function hafsCss(){if(hafsCss.done)return;hafsCss.done=1;var l=document.createElement('link');l.rel='stylesheet';l.href='fonts/fonts/fonts/hafs-font.css';document.head.appendChild(l);}
+
 function renderNav(route){
   var items=[['#/','الرئيسية','Home','home'],['#/lessons','الدروس','Lessons','lessons'],['#/students','الطلاب','Students','students'],['#/backup','الإعدادات','Settings','backup']];
   $nav.innerHTML=items.map(function(i){return '<a href="'+i[0]+'" class="'+(route===i[3]?'on':'')+'"><span lang="ar" dir="rtl">'+i[1]+'</span><span>'+i[2]+'</span></a>';}).join('');
@@ -247,6 +249,7 @@ function route(){
   var h=location.hash.replace(/^#/,'')||'/';var q={};var qi=h.indexOf('?');
   if(qi>-1){h.slice(qi+1).split('&').forEach(function(p){var kv=p.split('=');q[kv[0]]=decodeURIComponent(kv[1]||'');});h=h.slice(0,qi);}
   var parts=h.split('/').filter(Boolean),go;
+  if(parts[0]==='mushaf'||parts[0]==='lesson')hafsCss();
   if(!parts.length){renderNav('home');go=home;}
   else if(parts[0]==='students'){renderNav('students');go=function(){return students(parts[1]);};}
   else if(parts[0]==='backup'||parts[0]==='settings'){renderNav('backup');go=backup;}
