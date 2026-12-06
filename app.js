@@ -368,7 +368,7 @@ function students(id){
     (s.id===S.activeId?'<span class="pill">نشط · Active</span>':'<button class="btn alt" data-act="use" data-id="'+s.id+'"><span lang="ar" dir="rtl">اختيار</span><small>Select</small></button>')+
     '<button class="btn alt" data-act="ren" data-id="'+s.id+'"><span lang="ar" dir="rtl">تعديل الاسم</span><small>Rename</small></button><button class="btn alt" data-act="del" data-id="'+s.id+'"><span lang="ar" dir="rtl">حذف</span><small>Delete</small></button></div>';});
   var gst=S.students.filter(function(s){return s.guest;})[0];
-  var gnote=(!realStudents().length&&gst)?'<p class="gnote">'+bi('مفيش طالب مسجل لسه: تقدّم الضيف ('+gst.g.pointsBalance+' نقطة و'+gst.g.starsBalance+' نجمة) هيتنقل تلقائيًا لأول طالب تضيفه.','No student yet: the guest progress ('+gst.g.pointsBalance+' points, '+gst.g.starsBalance+' stars) moves to the first student you add.')+'</p>':'';
+  var gnote=(!realStudents().length&&gst)?'<div class="gnote">'+bi('مفيش طالب مسجل لسه: تقدّم الضيف ('+gst.g.pointsBalance+' نقطة و'+gst.g.starsBalance+' نجمة) هيتنقل تلقائيًا لأول طالب تضيفه.','No student yet: the guest progress ('+gst.g.pointsBalance+' points, '+gst.g.starsBalance+' stars) moves to the first student you add.')+'</div>':'';
   h+='<div class="panel"><h2>'+bi('طالب جديد','New student')+'</h2>'+gnote+'<label for="nm">الاسم · Name</label><input type="text" id="nm" autocomplete="off"><label for="lv">المستوى · Level</label><select id="lv"><option value="kids">أطفال · Kids</option><option value="adults">كبار · Adults</option></select><p>'+btn('إضافة','Add','data-act="add"')+'</p></div></div>';
   $app.innerHTML=h;
   $app.onclick=function(e){var b=e.target.closest('[data-act]');if(!b)return;var a=b.dataset.act,id=b.dataset.id;
