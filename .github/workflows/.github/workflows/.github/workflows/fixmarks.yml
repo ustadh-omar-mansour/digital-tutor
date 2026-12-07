@@ -1,0 +1,86 @@
+name: fix-marks
+on:
+  workflow_dispatch:
+  push:
+    branches: [mark-fix]
+permissions:
+  contents: write
+concurrency:
+  group: fix-marks
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove the extra meem marks from the mushaf line words
+        run: |
+          python3 - <<'PY2'
+          import json, glob
+          M = '\u06ed'   # small low meem  -> only authentic after kasratan (iqlab below)
+          E2 = '\u06e2'  # small high meem -> only authentic after noon / fathatan / dammatan
+          def fix(t):
+              out = []
+              for i, ch in enumerate(t):
+                  p = t[i-1] if i else ''
+                  if ch == M and p in ('\u064b', '\u064c'):
+                      continue
+                  if ch == E2 and p == '\u064d':
+                      continue
+                  out.append(ch)
+              return ''.join(out)
+          files = sorted(glob.glob('data/mushaf/lines/p*.json'))
+          changed = 0
+          pending = 0
+          for f in files:
+              d = json.load(open(f, encoding='utf-8'))
+              for ln in d['lines']:
+                  for w in ln['w']:
+                      nt = fix(w['t'])
+                      if nt != w['t']:
+                          pending += 1
+                          w['t'] = nt
+              if pending:
+                  json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
+          print('files', len(files), 'words changed', pending)
+          if pending == 0:
+              print('nothing to fix; exiting')
+              raise SystemExit(0)
+          tot = {'m': 0, 'e': 0}
+          pages = {'m': 0, 'e': 0}
+          for f in files:
+              d = json.load(open(f, encoding='utf-8'))
+              for ln in d['lines']:
+                  for w in ln['w']:
+                      tot['m'] += w['t'].count(M)
+                      tot['e'] += w['t'].count(E2)
+          for f in sorted(glob.glob('data/mushaf/p*.json')):
+              for v in json.load(open(f, encoding='utf-8'))['verses']:
+                  pages['m'] += v['u'].count(M)
+                  pages['e'] += v['u'].count(E2)
+          print('lines', tot, 'pages', pages)
+          assert tot['m'] == pages['m'] == 99, (tot, pages)
+          assert tot['e'] == pages['e'] == 510, (tot, pages)
+          for f in sorted(glob.glob('data/mushaf/p*.json')):
+              P = json.load(open(f, encoding='utf-8'))
+              pg = P['page']
+              L = json.load(open('data/mushaf/lines/p%03d.json' % pg, encoding='utf-8'))
+              byv = {}
+              for ln in L['lines']:
+                  for w in ln['w']:
+                      if w.get('e'):
+                          continue
+                      byv[w['v']] = byv.get(w['v'], '') + w['t']
+              assert len(L['lines']) == len(json.load(open('data/mushaf/lines/p%03d.json' % pg, encoding='utf-8'))['lines'])
+              for v in P['verses']:
+                  assert byv[v['k']].count(M) == v['u'].count(M), (pg, v['k'], 'M')
+                  assert byv[v['k']].count(E2) == v['u'].count(E2), (pg, v['k'], 'E2')
+          print('verified: 99 / 510, per-verse counts match the page field')
+          PY2
+      - name: Commit
+        run: |
+          git config user.name publish-bot
+          git config user.email publish-bot@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "data: keep only the authentic meem marks in the mushaf line words (U+06ED after kasratan, U+06E2 after noon/fathatan/dammatan)"
+          git push
