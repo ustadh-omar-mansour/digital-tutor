@@ -122,7 +122,7 @@ var AC=null;
 function tone(f,d,t,v){if(!S.prefs.sound)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.type=t||'sine';o.frequency.value=f;g.gain.value=v||.08;o.connect(g);g.connect(AC.destination);var n=AC.currentTime;g.gain.setValueAtTime(v||.08,n);g.gain.exponentialRampToValueAtTime(.0001,n+d);o.start(n);o.stop(n+d);}catch(e){}}
 var SND={ok:function(){tone(660,.12);setTimeout(function(){tone(880,.16);},110);},bad:function(){tone(180,.3,'sawtooth',.07);},win:function(){[523,659,784,1046].forEach(function(f,i){setTimeout(function(){tone(f,.18);},i*110);});},lose:function(){tone(300,.15,'square',.06);setTimeout(function(){tone(200,.25,'square',.06);},140);},tick:function(){tone(1000,.05,'square',.04);}};
 /* ---------- data ---------- */
-var APPVER='20261207c';
+var APPVER='20261207d';
 function fetchJSON(u){var url=u+(u.indexOf('?')>-1?'&':'?')+'v='+APPVER;return fetch(url).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json();});}
 function allLessons(){var o=[];INDEX.units.forEach(function(u){u.lessons.forEach(function(l){o.push(l);});});return o;}
 function libCards(){
