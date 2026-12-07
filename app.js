@@ -268,10 +268,12 @@ function sayTTS(c){
 }
 
 
-/* the spelling circle sukun (U+0652) is not used on this site: everything shown
-   uses the mushaf sukun (U+06E1). Quran text keeps its own marks. */
+/* two-way sukun normalisation, for lesson data only (mushaf data is not passed
+   through this: it already carries the mushaf sukun U+06E1 and the silent-letter
+   circle U+0652). U+06DF, which this face draws as a big dashed ring, becomes the
+   circle U+0652; the plain spelling sukun U+0652 becomes the mushaf sukun U+06E1. */
 function normMarks(o){
-  if(typeof o==='string')return o.replace(/\u0652/g,'\u06E1');
+  if(typeof o==='string')return o.replace(/[\u0652\u06DF]/g,function(c){return c==='\u06DF'?'\u0652':'\u06E1';});
   if(Object.prototype.toString.call(o)==='[object Array]')return o.map(normMarks);
   if(o&&typeof o==='object'){var r={};for(var k in o){if(Object.prototype.hasOwnProperty.call(o,k))r[k]=normMarks(o[k]);}return r;}
   return o;
