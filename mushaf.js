@@ -38,7 +38,7 @@ function render(q){
   var pr=P();
   if(q&&q.page)pr.page=clamp(q.page);
   st.hl=q&&q.v?q.v:null;
-  var run=function(){return Promise.all([CH?1:D.fetchJSON('data/mushaf/chapters.json').then(function(c){CH=c;}),loadPage(pr.page),loadLines(pr.page)]).then(function(){return draw();});};
+  var run=function(){return Promise.all([CH?1:D.fetchJSON('data/mushaf/chapters.json').then(function(c){CH=c;}),loadPage(pr.page),loadLines(pr.page),pr.page<604?loadLines(pr.page+1):1]).then(function(){return draw();});};
   D.setCleanup(function(){stopAudio();});
   return run();
 }
@@ -66,6 +66,21 @@ function lineBlock(LN,d,sur,pr){
     if(byN[l.n-2]||byN[l.n-1])return;
     banners[l.n-2]={t:'name',s:S};banners[l.n-1]={t:'bsm',s:S};
   });
+  /* QCF print: sura starting at the very top of a page with one empty row above its first word.
+     If the sura has a basmala that row holds the basmala and the name sits on the last row of the
+     previous page; suras 1 and 9 have no basmala, so their name takes that top row itself. */
+  if(!byN[1]&&byN[2]){
+    var w1=byN[2].w&&byN[2].w[0],m1=w1&&/^(\d+):1$/.exec(String(w1.v||''));
+    if(m1&&w1.i===0){var S1=+m1[1];if(S1===1||S1===9)banners[1]={t:'name',s:S1};}
+  }
+  if(!byN[15]){
+    var NX=LC[pr.page+1];
+    if(NX&&NX.lines){
+      var nr={};NX.lines.forEach(function(l){if(l.w&&l.w.length)nr[l.n]=l;});
+      var keys=Object.keys(nr).map(Number),frow=keys.length?Math.min.apply(null,keys):0;
+      if(frow===2){var w2=nr[2].w[0],m2=/^(\d+):1$/.exec(String(w2.v||''));if(m2&&w2.i===0)banners[15]={t:'name',s:+m2[1]};}
+    }
+  }
   for(var li=1;li<=15;li++){
     var l=byN[li],bn=banners[li];
     out+='<div class="mline'+(bn&&bn.t==='bsm'?' mid':'')+'">';
@@ -279,7 +294,7 @@ function bind(){
     if(b=t.closest('[data-del]')){var s=stud();s.marks=s.marks.filter(function(m){return m.id!==b.dataset.del;});D.save();return draw();}
     if(b=t.closest('[data-sw]')){var p=b.dataset.sw.split('|');marks().forEach(function(m){if(m.id===p[0])m.kind=p[1];});D.save();return draw();}
     if(b=t.closest('[data-go]')){var m2=marks().filter(function(m){return m.id===b.dataset.go;})[0];if(m2){pr.page=m2.page;D.save();return Promise.all([loadPage(m2.page),loadLines(m2.page)]).then(function(){st.hl=m2.k;draw();});}}
-    if(b=t.closest('[data-sr]')){var r=b.dataset.sr.split('|');pr.page=clamp(r[1]);st.hl=r[0];st.sel=r[0];D.save();return Promise.all([loadPage(pr.page),loadLines(pr.page)]).then(function(){draw();});}
+    if(b=t.closest('[data-sr]')){var r=b.dataset.sr.split('|');pr.page=clamp(r[1]);st.hl=r[0];st.sel=r[0];D.save();return Promise.all([loadPage(pr.page),loadLines(pr.page),pr.page<604?loadLines(pr.page+1):1]).then(function(){draw();});}
     if(b=t.closest('.w')){var k=b.dataset.k,i=+b.dataset.i;
       if(st.mode==='mistakes'){if(st.mOnly){st.hidden[k+':'+i+':peek']=!st.hidden[k+':'+i+':peek'];return draw();}return toggleMark(k,i);}
       if(st.mode==='memorize'){if(pr.hmode==='ayah'){st.hidden[k]=!st.hidden[k];}else{st.hidden[k+':'+i]=!st.hidden[k+':'+i];}return draw();}
