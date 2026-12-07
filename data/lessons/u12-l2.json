@@ -15,7 +15,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -30,7 +30,7 @@
    "noteAr": "تُقرأ «al-baabu» ومعناها: باب البيت. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-baabu\", which means \"the door\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "albaabu",
-   "glyph": "الْبَابُ",
+   "glyph": "ٱلْبَابُ",
    "nameAr": "اسم معرّف",
    "translit": "al-baabu",
    "meaningEn": "the door",
@@ -53,7 +53,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -68,7 +68,7 @@
    "noteAr": "تُقرأ «al-jaaru» ومعناها: من يسكن بقربك. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-jaaru\", which means \"the neighbour\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "aljaaru",
-   "glyph": "الْجَارُ",
+   "glyph": "ٱلْجَارُ",
    "nameAr": "اسم معرّف",
    "translit": "al-jaaru",
    "meaningEn": "the neighbour",
@@ -91,7 +91,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -110,7 +110,7 @@
    "noteAr": "تُقرأ «al-khubzu» ومعناها: الطعام. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-khubzu\", which means \"the bread\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alkhubzu",
-   "glyph": "الْخُبْزُ",
+   "glyph": "ٱلْخُبْزُ",
    "nameAr": "اسم معرّف",
    "translit": "al-khubzu",
    "meaningEn": "the bread",
@@ -133,7 +133,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -148,7 +148,7 @@
    "noteAr": "تُقرأ «al-ʿilmu» ومعناها: المعرفة. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-ʿilmu\", which means \"the knowledge\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alʿilmu",
-   "glyph": "الْعِلْمُ",
+   "glyph": "ٱلْعِلْمُ",
    "nameAr": "اسم معرّف",
    "translit": "al-ʿilmu",
    "meaningEn": "knowledge",
@@ -171,7 +171,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -186,7 +186,7 @@
    "noteAr": "تُقرأ «al-fajru» ومعناها: أول النهار. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-fajru\", which means \"the dawn\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alfajru",
-   "glyph": "الْفَجْرُ",
+   "glyph": "ٱلْفَجْرُ",
    "nameAr": "اسم معرّف",
    "translit": "al-fajru",
    "meaningEn": "the dawn",
@@ -209,7 +209,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -228,7 +228,7 @@
    "noteAr": "تُقرأ «al-qamaru» ومعناها: ضوء الليل. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-qamaru\", which means \"the moon\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alqamaru",
-   "glyph": "الْقَمَرُ",
+   "glyph": "ٱلْقَمَرُ",
    "nameAr": "اسم معرّف",
    "translit": "al-qamaru",
    "meaningEn": "the moon",
@@ -251,7 +251,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -266,7 +266,7 @@
    "noteAr": "تُقرأ «al-kalbu» ومعناها: الحيوان الأليف. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-kalbu\", which means \"the dog\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alkalbu",
-   "glyph": "الْكَلْبُ",
+   "glyph": "ٱلْكَلْبُ",
    "nameAr": "اسم معرّف",
    "translit": "al-kalbu",
    "meaningEn": "the dog",
@@ -289,7 +289,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -304,7 +304,7 @@
    "noteAr": "تُقرأ «al-wardu» ومعناها: الزهور. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-wardu\", which means \"the roses\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alwardu",
-   "glyph": "الْوَرْدُ",
+   "glyph": "ٱلْوَرْدُ",
    "nameAr": "اسم معرّف",
    "translit": "al-wardu",
    "meaningEn": "the rose",
@@ -327,7 +327,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -342,7 +342,7 @@
    "noteAr": "تُقرأ «al-ḥibru» ومعناها: سائل الكتابة. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-ḥibru\", which means \"the ink\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alḥibru",
-   "glyph": "الْحِبْرُ",
+   "glyph": "ٱلْحِبْرُ",
    "nameAr": "اسم معرّف",
    "translit": "al-ḥibru",
    "meaningEn": "the ink",
@@ -365,7 +365,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "الْ",
+     "text": "ٱلْ",
      "color": "#0c3d22"
     },
     {
@@ -380,7 +380,7 @@
    "noteAr": "تُقرأ «al-ghaaru» ومعناها: كهف في الجبل. لامها قمرية، تُنطق.",
    "noteEn": "Read \"al-ghaaru\", which means \"the cave\". Its laam is a moon letter, so the laam is pronounced.",
    "say": "alghaaru",
-   "glyph": "الْغَارُ",
+   "glyph": "ٱلْغَارُ",
    "nameAr": "اسم معرّف",
    "translit": "al-ghaaru",
    "meaningEn": "the cave",
