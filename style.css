@@ -439,7 +439,7 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 /* HAFS ONLY: no fallback face may take over any character on the mushaf page */
 .mpage,.mpage .w,.mpage .sname,.mpage .bsm{font-family:"DT Uthmanic HAFS"!important}
 /* ayah numbers: plain digits, no rosette glyph and no ring, sitting on the same line as the words */
-.mpage .end{font-family:"DT Cairo","DT Spectral",sans-serif!important}
+.mpage .end{font-family:"DT Spectral","DT Cairo",sans-serif!important}
 
 @media(max-width:700px){.mline{line-height:1.6}}
 
