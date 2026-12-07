@@ -12,11 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Restore the silent-letter marks in the tajweed text and fix the 11:13 line word
+      - name: Make the sukun marks in the tajweed text match the page text
         run: |
           python3 - <<'PY2'
           import json, glob, re, difflib
           CLS = {'\u06e1', '\u0652', '\u06e0'}
+          SENT = '\u0001'
           TAG = re.compile(r'</?tajweed[^>]*>|<span class=end>[^<]*</span>')
 
           def strip_tags(t):
@@ -38,11 +39,21 @@ jobs:
                       chars[idx[si]] = u[ui]; n += 1
               return ''.join(chars), n, True
 
+          def norm_map(s):
+              out = []; imap = []
+              for i, ch in enumerate(s):
+                  if ch in CLS:
+                      out.append(SENT); imap.append(i)
+                  elif ch == '\u200c':
+                      continue
+                  else:
+                      out.append(ch); imap.append(i)
+              return ''.join(out), imap
+
           def pass2(u, t):
               s, idx = strip_tags(t)
-              A = ''.join('\u0001' if ch in CLS else ('' if ch == '\u200c' else ch) for ch in s)
-              B = ''.join('\u0001' if ch in CLS else ('' if ch == '\u200c' else ch) for ch in u)
-              amap = [i for i, ch in enumerate(s) if ch != '\u200c']
+              A, imap = norm_map(s)
+              B, _ = norm_map(u)
               sm = difflib.SequenceMatcher(None, A, B, autojunk=False)
               chars = list(t); n = 0
               for tag, i1, i2, j1, j2 in sm.get_opcodes():
@@ -50,30 +61,48 @@ jobs:
                       continue
                   for k in range(i2 - i1):
                       ai = i1 + k; bi = j1 + k
-                      if A[ai] != '\u0001' or B[bi] != '\u0001':
+                      if A[ai] != SENT or B[bi] != SENT:
                           continue
-                      si = amap[ai]
+                      si = imap[ai]
                       if s[si] != u[bi]:
                           chars[idx[si]] = u[bi]; n += 1
               return ''.join(chars), n
 
-          tot = 0; vers = 0; flagged = []
+          def pass3(u, t):
+              """drop marks the page text does not have (never touches letters)"""
+              s, idx = strip_tags(t)
+              A, imap = norm_map(s)
+              B, _ = norm_map(u)
+              sm = difflib.SequenceMatcher(None, A, B, autojunk=False)
+              drop = []
+              for tag, i1, i2, j1, j2 in sm.get_opcodes():
+                  if tag in ('delete', 'replace'):
+                      for k in range(i1, i2):
+                          if A[k] == SENT:
+                              drop.append(idx[imap[k]])
+              if not drop:
+                  return t, 0
+              drop = set(drop)
+              return ''.join(c for i, c in enumerate(t) if i not in drop), len(drop)
+
+          tot1 = tot2 = tot3 = 0; vers = 0
           for f in sorted(glob.glob('data/mushaf/p*.json')):
               d = json.load(open(f, encoding='utf-8')); ch = False
               for v in d['verses']:
                   u = v.get('u', ''); t = v.get('t', '') or ''
                   if not t:
                       continue
-                  nt, n, ok = pass1(u, t)
+                  nt, n1, ok = pass1(u, t)
+                  n2 = n3 = 0
                   if not ok:
-                      nt, n = pass2(u, t)
-                      if n == 0:
-                          flagged.append(v['k'])
-                  if n:
-                      v['t'] = nt; tot += n; vers += 1; ch = True
+                      nt, n2 = pass2(u, t)
+                  nt, n3 = pass3(u, nt)
+                  if n1 or n2 or n3:
+                      v['t'] = nt; vers += 1; ch = True
+                      tot1 += n1; tot2 += n2; tot3 += n3
               if ch:
                   json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
-          print('tajweed: marks corrected', tot, 'in verses', vers, 'unresolved', flagged)
+          print('tajweed marks: replaced', tot1 + tot2, 'removed', tot3, 'in verses', vers)
 
           lp = 'data/mushaf/lines/p223.json'
           ld = json.load(open(lp, encoding='utf-8')); fixed = 0
@@ -85,20 +114,27 @@ jobs:
               json.dump(ld, open(lp, 'w', encoding='utf-8'), ensure_ascii=False)
           print('11:13 line word fixed:', fixed)
 
-          per = {c: 0 for c in CLS}
+          per = {c: 0 for c in CLS}; bad = []
           for f in sorted(glob.glob('data/mushaf/p*.json')):
               d = json.load(open(f, encoding='utf-8'))
               for v in d['verses']:
                   t = v.get('t', '') or ''
+                  if not t:
+                      continue
                   for c in CLS:
                       per[c] += t.count(c)
-          print('tajweed totals:', {hex(ord(k)): v for k, v in per.items()})
+                  if [c for c in t if c in CLS] != [c for c in v.get('u', '') if c in CLS]:
+                      bad.append(v['k'])
+                  o = len(re.findall(r'<tajweed[ >]', t)); cl = t.count('</tajweed>')
+                  assert o == cl, (v['k'], o, cl)
+          print('tajweed totals:', {hex(ord(k)): v for k, v in per.items()}, 'verses still differing:', bad)
+          assert per['\u06e1'] == 37148, per
           assert per['\u0652'] == 3988, per
-          assert per['\u06e1'] == 37149, per
-          assert per['\u06e0'] == 67, per
+          assert per['\u06e0'] == 66, per
+          assert bad == [], bad[:5]
           w = [x['t'] for ln in json.load(open(lp, encoding='utf-8'))['lines'] for x in ln['w'] if x['v'] == '11:13']
           assert w and w[2].startswith('\u0671'), w[:4]
-          print('verified: tajweed silent-letter marks restored, 11:13 word fixed')
+          print('verified: sukun sequence in the tajweed text matches the page text in all 6236 verses')
           PY2
       - name: Commit
         run: |
@@ -106,5 +142,5 @@ jobs:
           git config user.email publish-bot@users.noreply.github.com
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git commit -m "data: restore the silent-letter marks in the tajweed text and fix the 11:13 line word"
+          git commit -m "data: make the sukun marks in the tajweed text match the page text"
           git push
