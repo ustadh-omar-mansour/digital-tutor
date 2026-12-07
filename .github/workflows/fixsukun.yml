@@ -1,0 +1,110 @@
+name: fix-sukun
+on:
+  workflow_dispatch:
+  push:
+    branches: [mark-fix]
+permissions:
+  contents: write
+concurrency:
+  group: fix-sukun
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore the silent-letter marks in the tajweed text and fix the 11:13 line word
+        run: |
+          python3 - <<'PY2'
+          import json, glob, re, difflib
+          CLS = {'\u06e1', '\u0652', '\u06e0'}
+          TAG = re.compile(r'</?tajweed[^>]*>|<span class=end>[^<]*</span>')
+
+          def strip_tags(t):
+              out = []; idx = []; i = 0
+              for m in TAG.finditer(t):
+                  out.append(t[i:m.start()]); idx.extend(range(i, m.start())); i = m.end()
+              out.append(t[i:]); idx.extend(range(i, len(t)))
+              return ''.join(out), idx
+
+          def pass1(u, t):
+              s, idx = strip_tags(t)
+              spos = [i for i, ch in enumerate(s) if ch in CLS]
+              upos = [i for i, ch in enumerate(u) if ch in CLS]
+              if len(spos) != len(upos):
+                  return t, 0, False
+              chars = list(t); n = 0
+              for si, ui in zip(spos, upos):
+                  if s[si] != u[ui]:
+                      chars[idx[si]] = u[ui]; n += 1
+              return ''.join(chars), n, True
+
+          def pass2(u, t):
+              s, idx = strip_tags(t)
+              A = ''.join('\u0001' if ch in CLS else ('' if ch == '\u200c' else ch) for ch in s)
+              B = ''.join('\u0001' if ch in CLS else ('' if ch == '\u200c' else ch) for ch in u)
+              amap = [i for i, ch in enumerate(s) if ch != '\u200c']
+              sm = difflib.SequenceMatcher(None, A, B, autojunk=False)
+              chars = list(t); n = 0
+              for tag, i1, i2, j1, j2 in sm.get_opcodes():
+                  if tag != 'equal':
+                      continue
+                  for k in range(i2 - i1):
+                      ai = i1 + k; bi = j1 + k
+                      if A[ai] != '\u0001' or B[bi] != '\u0001':
+                          continue
+                      si = amap[ai]
+                      if s[si] != u[bi]:
+                          chars[idx[si]] = u[bi]; n += 1
+              return ''.join(chars), n
+
+          tot = 0; vers = 0; flagged = []
+          for f in sorted(glob.glob('data/mushaf/p*.json')):
+              d = json.load(open(f, encoding='utf-8')); ch = False
+              for v in d['verses']:
+                  u = v.get('u', ''); t = v.get('t', '') or ''
+                  if not t:
+                      continue
+                  nt, n, ok = pass1(u, t)
+                  if not ok:
+                      nt, n = pass2(u, t)
+                      if n == 0:
+                          flagged.append(v['k'])
+                  if n:
+                      v['t'] = nt; tot += n; vers += 1; ch = True
+              if ch:
+                  json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
+          print('tajweed: marks corrected', tot, 'in verses', vers, 'unresolved', flagged)
+
+          lp = 'data/mushaf/lines/p223.json'
+          ld = json.load(open(lp, encoding='utf-8')); fixed = 0
+          for ln in ld['lines']:
+              for w in ln['w']:
+                  if w['v'] == '11:13' and w['t'].startswith('\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0649'):
+                      w['t'] = '\u0671' + w['t'][1:]; fixed += 1
+          if fixed:
+              json.dump(ld, open(lp, 'w', encoding='utf-8'), ensure_ascii=False)
+          print('11:13 line word fixed:', fixed)
+
+          per = {c: 0 for c in CLS}
+          for f in sorted(glob.glob('data/mushaf/p*.json')):
+              d = json.load(open(f, encoding='utf-8'))
+              for v in d['verses']:
+                  t = v.get('t', '') or ''
+                  for c in CLS:
+                      per[c] += t.count(c)
+          print('tajweed totals:', {hex(ord(k)): v for k, v in per.items()})
+          assert per['\u0652'] == 3988, per
+          assert per['\u06e1'] == 37149, per
+          assert per['\u06e0'] == 67, per
+          w = [x['t'] for ln in json.load(open(lp, encoding='utf-8'))['lines'] for x in ln['w'] if x['v'] == '11:13']
+          assert w and w[2].startswith('\u0671'), w[:4]
+          print('verified: tajweed silent-letter marks restored, 11:13 word fixed')
+          PY2
+      - name: Commit
+        run: |
+          git config user.name publish-bot
+          git config user.email publish-bot@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "data: restore the silent-letter marks in the tajweed text and fix the 11:13 line word"
+          git push
