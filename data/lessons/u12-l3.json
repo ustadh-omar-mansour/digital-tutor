@@ -15,7 +15,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلشَّ",
+     "text": "ٱلشَّ",
      "color": "#0c3d22"
     },
     {
@@ -30,7 +30,7 @@
    "noteAr": "تُقرأ «ash-shamsu» ومعناها: نجم النهار. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"ash-shamsu\", which means \"the sun\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "ashshamsu",
-   "glyph": "اَلشَّمْسُ",
+   "glyph": "ٱلشَّمْسُ",
    "nameAr": "اسم معرّف",
    "translit": "ash-shamsu",
    "meaningEn": "the sun",
@@ -53,7 +53,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلنُّ",
+     "text": "ٱلنُّ",
      "color": "#0c3d22"
     },
     {
@@ -68,7 +68,7 @@
    "noteAr": "تُقرأ «an-nuuru» ومعناها: الضوء. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"an-nuuru\", which means \"the light\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "annuuru",
-   "glyph": "اَلنُّورُ",
+   "glyph": "ٱلنُّورُ",
    "nameAr": "اسم معرّف",
    "translit": "an-nuuru",
    "meaningEn": "the light",
@@ -91,7 +91,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلدِّ",
+     "text": "ٱلدِّ",
      "color": "#0c3d22"
     },
     {
@@ -106,7 +106,7 @@
    "noteAr": "تُقرأ «ad-diinu» ومعناها: العقيدة. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"ad-diinu\", which means \"the religion\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "addiinu",
-   "glyph": "اَلدِّينُ",
+   "glyph": "ٱلدِّينُ",
    "nameAr": "اسم معرّف",
    "translit": "ad-diinu",
    "meaningEn": "the religion",
@@ -129,7 +129,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلرَّ",
+     "text": "ٱلرَّ",
      "color": "#0c3d22"
     },
     {
@@ -140,7 +140,7 @@
    "noteAr": "تُقرأ «ar-rabbu» ومعناها: السيد المالك. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"ar-rabbu\", which means \"the Lord\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "arrabbu",
-   "glyph": "اَلرَّبُّ",
+   "glyph": "ٱلرَّبُّ",
    "nameAr": "اسم معرّف",
    "translit": "ar-rabbu",
    "meaningEn": "the Lord",
@@ -163,7 +163,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلسِّ",
+     "text": "ٱلسِّ",
      "color": "#0c3d22"
     },
     {
@@ -174,7 +174,7 @@
    "noteAr": "تُقرأ «as-sirru» ومعناها: ما يُخفى. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"as-sirru\", which means \"the secret\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "assirru",
-   "glyph": "اَلسِّرُّ",
+   "glyph": "ٱلسِّرُّ",
    "nameAr": "اسم معرّف",
    "translit": "as-sirru",
    "meaningEn": "the secret",
@@ -197,7 +197,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلطِّي",
+     "text": "ٱلطِّي",
      "color": "#0c3d22"
     },
     {
@@ -208,7 +208,7 @@
    "noteAr": "تُقرأ «aṭ-ṭiinu» ومعناها: التراب المبلول. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"aṭ-ṭiinu\", which means \"the clay\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "aṭṭiinu",
-   "glyph": "اَلطِّينُ",
+   "glyph": "ٱلطِّينُ",
    "nameAr": "اسم معرّف",
    "translit": "aṭ-ṭiinu",
    "meaningEn": "the clay",
@@ -231,7 +231,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلنَّا",
+     "text": "ٱلنَّا",
      "color": "#0c3d22"
     },
     {
@@ -242,7 +242,7 @@
    "noteAr": "تُقرأ «an-naaru» ومعناها: اللهب. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"an-naaru\", which means \"the fire\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "annaaru",
-   "glyph": "اَلنَّارُ",
+   "glyph": "ٱلنَّارُ",
    "nameAr": "اسم معرّف",
    "translit": "an-naaru",
    "meaningEn": "the fire",
@@ -265,7 +265,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلتِّي",
+     "text": "ٱلتِّي",
      "color": "#0c3d22"
     },
     {
@@ -276,7 +276,7 @@
    "noteAr": "تُقرأ «at-tiinu» ومعناها: ثمر التين. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"at-tiinu\", which means \"the fig\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "attiinu",
-   "glyph": "اَلتِّينُ",
+   "glyph": "ٱلتِّينُ",
    "nameAr": "اسم معرّف",
    "translit": "at-tiinu",
    "meaningEn": "the fig",
@@ -299,7 +299,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلصَّبْ",
+     "text": "ٱلصَّبْ",
      "color": "#0c3d22"
     },
     {
@@ -310,7 +310,7 @@
    "noteAr": "تُقرأ «aṣ-ṣabru» ومعناها: الصبر على الأمر. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"aṣ-ṣabru\", which means \"the patience\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "aṣṣabru",
-   "glyph": "اَلصَّبْرُ",
+   "glyph": "ٱلصَّبْرُ",
    "nameAr": "اسم معرّف",
    "translit": "aṣ-ṣabru",
    "meaningEn": "patience",
@@ -333,7 +333,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلدُّ",
+     "text": "ٱلدُّ",
      "color": "#0c3d22"
     },
     {
@@ -344,7 +344,7 @@
    "noteAr": "تُقرأ «ad-dubbu» ومعناها: الحيوان الكبير. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"ad-dubbu\", which means \"the bear\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "addubbu",
-   "glyph": "اَلدُّبُّ",
+   "glyph": "ٱلدُّبُّ",
    "nameAr": "اسم معرّف",
    "translit": "ad-dubbu",
    "meaningEn": "the bear",
@@ -367,7 +367,7 @@
    "type": "word",
    "segments": [
     {
-     "text": "اَلظُّهْ",
+     "text": "ٱلظُّهْ",
      "color": "#0c3d22"
     },
     {
@@ -378,7 +378,7 @@
    "noteAr": "تُقرأ «aẓ-ẓuhru» ومعناها: وقت منتصف النهار. لامها شمسية، لا تُنطق ويُشدد الحرف بعدها.",
    "noteEn": "Read \"aẓ-ẓuhru\", which means \"the noon\". Its laam is a sun letter, so the laam is silent and the next letter is doubled.",
    "say": "aẓẓuhru",
-   "glyph": "اَلظُّهْرُ",
+   "glyph": "ٱلظُّهْرُ",
    "nameAr": "اسم معرّف",
    "translit": "aẓ-ẓuhru",
    "meaningEn": "midday",
