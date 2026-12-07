@@ -134,7 +134,7 @@ svg.i{vertical-align:-.2em;display:inline-block}
 .mpage .v.sel{background:rgba(184,134,11,.18)}
 .mpage .v.hl{background:rgba(210,85,58,.2)}
 .mpage .v.dim{opacity:.3}
-.mpage .end{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border:1.5px solid var(--gold);border-radius:50%;font-size:.6em;color:var(--gold);vertical-align:middle;font-family:"DT Spectral","DT Cairo",sans-serif;padding:0 2px}
+.mpage .end{display:inline-block;min-width:0;height:auto;border:0;border-radius:0;background:none;font-size:.62em;color:var(--gold-text);vertical-align:middle;font-family:"DT Spectral","DT Cairo",sans-serif;padding:0 1px;line-height:1}
 .mpage .w{cursor:pointer;border-radius:4px;padding:0 1px}
 .mpage .w.hid{color:transparent!important;border:0!important;user-select:none}
 .c-purple{background:#7c5cc4}.c-sky{background:#4aa3d8}.c-mint{background:#4cb88a}.c-sand{background:#d9c08a}
@@ -437,7 +437,9 @@ label.sm select,label.sm input{text-transform:none;letter-spacing:0;font-weight:
 .qface{font-family:"DT Uthmanic HAFS","DT Amiri","Noto Naskh Arabic",serif}
 
 /* HAFS ONLY: no fallback face may take over any character on the mushaf page */
-.mpage,.mpage .w,.mpage .end,.mpage .sname,.mpage .bsm{font-family:"DT Uthmanic HAFS"!important}
+.mpage,.mpage .w,.mpage .sname,.mpage .bsm{font-family:"DT Uthmanic HAFS"!important}
+/* ayah numbers: plain digits, no rosette glyph and no ring, sitting on the same line as the words */
+.mpage .end{font-family:"DT Cairo","DT Spectral",sans-serif!important}
 
 @media(max-width:700px){.mline{line-height:1.6}}
 
